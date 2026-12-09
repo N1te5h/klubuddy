@@ -1,0 +1,119 @@
+{
+  "periods": [
+    { "period": "S1", "startTime": "7:10 AM", "endTime": "8:00 AM", "startMinutes": 430, "endMinutes": 480 },
+    { "period": "S2", "startTime": "8:00 AM", "endTime": "8:50 AM", "startMinutes": 480, "endMinutes": 530 },
+    { "period": "S3", "startTime": "9:20 AM", "endTime": "10:10 AM", "startMinutes": 560, "endMinutes": 610 },
+    { "period": "S4", "startTime": "10:10 AM", "endTime": "11:00 AM", "startMinutes": 610, "endMinutes": 660 },
+    { "period": "S5", "startTime": "11:10 AM", "endTime": "12:00 PM", "startMinutes": 670, "endMinutes": 720 },
+    { "period": "S6", "startTime": "12:00 PM", "endTime": "12:50 PM", "startMinutes": 720, "endMinutes": 770 },
+    { "period": "S7", "startTime": "1:00 PM", "endTime": "1:50 PM", "startMinutes": 780, "endMinutes": 830 }
+  ],
+  "studentTimetables": {
+    "2600033510": {
+      "regNo": "2600033510",
+      "sourceLabel": "Official Y26 Trimester-02 Student Timetable (Uploaded Schedule)",
+      "primarySection": "S-9 / S-10 / S-12 / S-41",
+      "courseSections": {
+        "26EC1202": "S-9",
+        "26UC1204": "S-10",
+        "26MT1202": "S-10",
+        "26SC1203": "S-12",
+        "26FL1002": "S-41"
+      },
+      "slots": [
+        { "id": "2600033510-mon-s1", "dayOfWeek": "Mon", "period": "S1", "subjectCode": "26EC1202", "subjectName": "Digital Design & Computer Architecture", "componentType": null, "section": "S-9", "startTime": "7:10 AM", "endTime": "8:00 AM", "room": "F208", "slotType": "lecture", "sortOrder": 1 },
+        { "id": "2600033510-mon-s2", "dayOfWeek": "Mon", "period": "S2", "subjectCode": "26EC1202", "subjectName": "Digital Design & Computer Architecture", "componentType": null, "section": "S-9", "startTime": "8:00 AM", "endTime": "8:50 AM", "room": "F208", "slotType": "lecture", "sortOrder": 2 },
+        { "id": "2600033510-mon-s3", "dayOfWeek": "Mon", "period": "S3", "subjectCode": "26UC1204", "subjectName": "Communication Skills for Engineers", "componentType": "L", "section": "S-10", "startTime": "9:20 AM", "endTime": "10:10 AM", "room": "F002", "slotType": "lecture", "sortOrder": 3 },
+        { "id": "2600033510-mon-s4", "dayOfWeek": "Mon", "period": "S4", "subjectCode": "26UC1204", "subjectName": "Communication Skills for Engineers", "componentType": "L", "section": "S-10", "startTime": "10:10 AM", "endTime": "11:00 AM", "room": "F002", "slotType": "lecture", "sortOrder": 4 },
+        { "id": "2600033510-mon-s5", "dayOfWeek": "Mon", "period": "S5", "subjectCode": "26SC1203", "subjectName": "Data Structures and Algorithms - 1", "componentType": "S", "section": "S-12", "startTime": "11:10 AM", "endTime": "12:00 PM", "room": "F306", "slotType": "lab", "sortOrder": 5 },
+        { "id": "2600033510-mon-s6", "dayOfWeek": "Mon", "period": "S6", "subjectCode": "26SC1203", "subjectName": "Data Structures and Algorithms - 1", "componentType": "S", "section": "S-12", "startTime": "12:00 PM", "endTime": "12:50 PM", "room": "F306", "slotType": "lab", "sortOrder": 6 },
+
+        { "id": "2600033510-tue-s1", "dayOfWeek": "Tue", "period": "S1", "subjectCode": "26EC1202", "subjectName": "Digital Design & Computer Architecture", "componentType": null, "section": "S-9", "startTime": "7:10 AM", "endTime": "8:00 AM", "room": "F208", "slotType": "lecture", "sortOrder": 1 },
+        { "id": "2600033510-tue-s2", "dayOfWeek": "Tue", "period": "S2", "subjectCode": "26EC1202", "subjectName": "Digital Design & Computer Architecture", "componentType": null, "section": "S-9", "startTime": "8:00 AM", "endTime": "8:50 AM", "room": "F208", "slotType": "lecture", "sortOrder": 2 },
+        { "id": "2600033510-tue-s3", "dayOfWeek": "Tue", "period": "S3", "subjectCode": "26UC1204", "subjectName": "Communication Skills for Engineers", "componentType": "L", "section": "S-10", "startTime": "9:20 AM", "endTime": "10:10 AM", "room": "F303", "slotType": "lecture", "sortOrder": 3 },
+        { "id": "2600033510-tue-s4", "dayOfWeek": "Tue", "period": "S4", "subjectCode": "26UC1204", "subjectName": "Communication Skills for Engineers", "componentType": "L", "section": "S-10", "startTime": "10:10 AM", "endTime": "11:00 AM", "room": "F303", "slotType": "lecture", "sortOrder": 4 },
+        { "id": "2600033510-tue-s5", "dayOfWeek": "Tue", "period": "S5", "subjectCode": "26MT1202", "subjectName": "Mathematics for AI", "componentType": "L", "section": "S-10", "startTime": "11:10 AM", "endTime": "12:00 PM", "room": "F209", "slotType": "lecture", "sortOrder": 5 },
+        { "id": "2600033510-tue-s6", "dayOfWeek": "Tue", "period": "S6", "subjectCode": "26MT1202", "subjectName": "Mathematics for AI", "componentType": "L", "section": "S-10", "startTime": "12:00 PM", "endTime": "12:50 PM", "room": "F209", "slotType": "lecture", "sortOrder": 6 },
+
+        { "id": "2600033510-wed-s1", "dayOfWeek": "Wed", "period": "S1", "subjectCode": "26SC1203", "subjectName": "Data Structures and Algorithms - 1", "componentType": "L", "section": "S-12", "startTime": "7:10 AM", "endTime": "8:00 AM", "room": "F306", "slotType": "lecture", "sortOrder": 1 },
+        { "id": "2600033510-wed-s2", "dayOfWeek": "Wed", "period": "S2", "subjectCode": "26SC1203", "subjectName": "Data Structures and Algorithms - 1", "componentType": "L", "section": "S-12", "startTime": "8:00 AM", "endTime": "8:50 AM", "room": "F306", "slotType": "lecture", "sortOrder": 2 },
+        { "id": "2600033510-wed-s5", "dayOfWeek": "Wed", "period": "S5", "subjectCode": "26EC1202", "subjectName": "Digital Design & Computer Architecture", "componentType": null, "section": "S-9", "startTime": "11:10 AM", "endTime": "12:00 PM", "room": "F101A", "slotType": "lecture", "sortOrder": 5 },
+        { "id": "2600033510-wed-s6", "dayOfWeek": "Wed", "period": "S6", "subjectCode": "26EC1202", "subjectName": "Digital Design & Computer Architecture", "componentType": null, "section": "S-9", "startTime": "12:00 PM", "endTime": "12:50 PM", "room": "F101A", "slotType": "lecture", "sortOrder": 6 },
+
+        { "id": "2600033510-thu-s1", "dayOfWeek": "Thu", "period": "S1", "subjectCode": "26MT1202", "subjectName": "Mathematics for AI", "componentType": "L", "section": "S-10", "startTime": "7:10 AM", "endTime": "8:00 AM", "room": "F209", "slotType": "lecture", "sortOrder": 1 },
+        { "id": "2600033510-thu-s2", "dayOfWeek": "Thu", "period": "S2", "subjectCode": "26MT1202", "subjectName": "Mathematics for AI", "componentType": "T", "section": "S-10", "startTime": "8:00 AM", "endTime": "8:50 AM", "room": "F209", "slotType": "lecture", "sortOrder": 2 },
+        { "id": "2600033510-thu-s3", "dayOfWeek": "Thu", "period": "S3", "subjectCode": "26FL1002", "subjectName": "Japanese Language Proficiency", "componentType": "P", "section": "S-41", "startTime": "9:20 AM", "endTime": "10:10 AM", "room": "F302", "slotType": "lab", "sortOrder": 3 },
+        { "id": "2600033510-thu-s4", "dayOfWeek": "Thu", "period": "S4", "subjectCode": "26FL1002", "subjectName": "Japanese Language Proficiency", "componentType": "P", "section": "S-41", "startTime": "10:10 AM", "endTime": "11:00 AM", "room": "F302", "slotType": "lab", "sortOrder": 4 },
+        { "id": "2600033510-thu-s5", "dayOfWeek": "Thu", "period": "S5", "subjectCode": "26EC1202", "subjectName": "Digital Design & Computer Architecture", "componentType": null, "section": "S-9", "startTime": "11:10 AM", "endTime": "12:00 PM", "room": "F101A", "slotType": "lecture", "sortOrder": 5 },
+        { "id": "2600033510-thu-s6", "dayOfWeek": "Thu", "period": "S6", "subjectCode": "26EC1202", "subjectName": "Digital Design & Computer Architecture", "componentType": null, "section": "S-9", "startTime": "12:00 PM", "endTime": "12:50 PM", "room": "F101A", "slotType": "lecture", "sortOrder": 6 },
+
+        { "id": "2600033510-fri-s1", "dayOfWeek": "Fri", "period": "S1", "subjectCode": "26MT1202", "subjectName": "Mathematics for AI", "componentType": "T", "section": "S-10", "startTime": "7:10 AM", "endTime": "8:00 AM", "room": "F209", "slotType": "lecture", "sortOrder": 1 },
+        { "id": "2600033510-fri-s2", "dayOfWeek": "Fri", "period": "S2", "subjectCode": "26MT1202", "subjectName": "Mathematics for AI", "componentType": "T", "section": "S-10", "startTime": "8:00 AM", "endTime": "8:50 AM", "room": "F209", "slotType": "lecture", "sortOrder": 2 },
+        { "id": "2600033510-fri-s3", "dayOfWeek": "Fri", "period": "S3", "subjectCode": "26FL1002", "subjectName": "Japanese Language Proficiency", "componentType": "P", "section": "S-41", "startTime": "9:20 AM", "endTime": "10:10 AM", "room": "F302", "slotType": "lab", "sortOrder": 3 },
+        { "id": "2600033510-fri-s4", "dayOfWeek": "Fri", "period": "S4", "subjectCode": "26FL1002", "subjectName": "Japanese Language Proficiency", "componentType": "P", "section": "S-41", "startTime": "10:10 AM", "endTime": "11:00 AM", "room": "F302", "slotType": "lab", "sortOrder": 4 },
+        { "id": "2600033510-fri-s5", "dayOfWeek": "Fri", "period": "S5", "subjectCode": "26SC1203", "subjectName": "Data Structures and Algorithms - 1", "componentType": "S", "section": "S-12", "startTime": "11:10 AM", "endTime": "12:00 PM", "room": "C118B", "slotType": "lab", "sortOrder": 5 },
+        { "id": "2600033510-fri-s6", "dayOfWeek": "Fri", "period": "S6", "subjectCode": "26SC1203", "subjectName": "Data Structures and Algorithms - 1", "componentType": "S", "section": "S-12", "startTime": "12:00 PM", "endTime": "12:50 PM", "room": "C118B", "slotType": "lab", "sortOrder": 6 },
+
+        { "id": "2600033510-sat-s1", "dayOfWeek": "Sat", "period": "S1", "subjectCode": "26SC1203", "subjectName": "Data Structures and Algorithms - 1", "componentType": "L", "section": "S-12", "startTime": "7:10 AM", "endTime": "8:00 AM", "room": "F306", "slotType": "lecture", "sortOrder": 1 },
+        { "id": "2600033510-sat-s2", "dayOfWeek": "Sat", "period": "S2", "subjectCode": "26EC1202", "subjectName": "Digital Design & Computer Architecture", "componentType": null, "section": "S-9", "startTime": "8:00 AM", "endTime": "8:50 AM", "room": "F205", "slotType": "lecture", "sortOrder": 2 },
+        { "id": "2600033510-sat-s3", "dayOfWeek": "Sat", "period": "S3", "subjectCode": "26FL1002", "subjectName": "Japanese Language Proficiency", "componentType": "P", "section": "S-41", "startTime": "9:20 AM", "endTime": "10:10 AM", "room": "F305", "slotType": "lab", "sortOrder": 3 },
+        { "id": "2600033510-sat-s4", "dayOfWeek": "Sat", "period": "S4", "subjectCode": "26FL1002", "subjectName": "Japanese Language Proficiency", "componentType": "P", "section": "S-41", "startTime": "10:10 AM", "endTime": "11:00 AM", "room": "F305", "slotType": "lab", "sortOrder": 4 },
+        { "id": "2600033510-sat-s5", "dayOfWeek": "Sat", "period": "S5", "subjectCode": "26SC1203", "subjectName": "Data Structures and Algorithms - 1", "componentType": "S", "section": "S-12", "startTime": "11:10 AM", "endTime": "12:00 PM", "room": "C118B", "slotType": "lab", "sortOrder": 5 },
+        { "id": "2600033510-sat-s6", "dayOfWeek": "Sat", "period": "S6", "subjectCode": "26SC1203", "subjectName": "Data Structures and Algorithms - 1", "componentType": "S", "section": "S-12", "startTime": "12:00 PM", "endTime": "12:50 PM", "room": "C118B", "slotType": "lab", "sortOrder": 6 }
+      ]
+    },
+    "2600033665": {
+      "regNo": "2600033665",
+      "sourceLabel": "Official Y26 Trimester-02 Student Timetable (Uploaded Schedule)",
+      "primarySection": "S-17 / S-18 / S-19 / S-20",
+      "courseSections": {
+        "26EC1202": "S-17",
+        "26MT1202": "S-18",
+        "26SC1203": "S-19",
+        "26UC1204": "S-19",
+        "26FL1002": "S-20"
+      },
+      "slots": [
+        { "id": "2600033665-mon-s1", "dayOfWeek": "Mon", "period": "S1", "subjectCode": "26MT1202", "subjectName": "Mathematics for AI", "componentType": "L", "section": "S-18", "startTime": "7:10 AM", "endTime": "8:00 AM", "room": "F205", "slotType": "lecture", "sortOrder": 1 },
+        { "id": "2600033665-mon-s2", "dayOfWeek": "Mon", "period": "S2", "subjectCode": "26MT1202", "subjectName": "Mathematics for AI", "componentType": "L", "section": "S-18", "startTime": "8:00 AM", "endTime": "8:50 AM", "room": "F205", "slotType": "lecture", "sortOrder": 2 },
+        { "id": "2600033665-mon-s3", "dayOfWeek": "Mon", "period": "S3", "subjectCode": "26EC1202", "subjectName": "Digital Design & Computer Architecture", "componentType": null, "section": "S-17", "startTime": "9:20 AM", "endTime": "10:10 AM", "room": "F101A", "slotType": "lecture", "sortOrder": 3 },
+        { "id": "2600033665-mon-s4", "dayOfWeek": "Mon", "period": "S4", "subjectCode": "26EC1202", "subjectName": "Digital Design & Computer Architecture", "componentType": null, "section": "S-17", "startTime": "10:10 AM", "endTime": "11:00 AM", "room": "F101A", "slotType": "lecture", "sortOrder": 4 },
+        { "id": "2600033665-mon-s5", "dayOfWeek": "Mon", "period": "S5", "subjectCode": "26SC1203", "subjectName": "Data Structures and Algorithms - 1", "componentType": "L", "section": "S-19", "startTime": "11:10 AM", "endTime": "12:00 PM", "room": "F407", "slotType": "lecture", "sortOrder": 5 },
+        { "id": "2600033665-mon-s6", "dayOfWeek": "Mon", "period": "S6", "subjectCode": "26EC1202", "subjectName": "Digital Design & Computer Architecture", "componentType": null, "section": "S-17", "startTime": "12:00 PM", "endTime": "12:50 PM", "room": "F308", "slotType": "lecture", "sortOrder": 6 },
+
+        { "id": "2600033665-tue-s1", "dayOfWeek": "Tue", "period": "S1", "subjectCode": "26MT1202", "subjectName": "Mathematics for AI", "componentType": "T", "section": "S-18", "startTime": "7:10 AM", "endTime": "8:00 AM", "room": "F205", "slotType": "lecture", "sortOrder": 1 },
+        { "id": "2600033665-tue-s2", "dayOfWeek": "Tue", "period": "S2", "subjectCode": "26MT1202", "subjectName": "Mathematics for AI", "componentType": "T", "section": "S-18", "startTime": "8:00 AM", "endTime": "8:50 AM", "room": "F205", "slotType": "lecture", "sortOrder": 2 },
+        { "id": "2600033665-tue-s3", "dayOfWeek": "Tue", "period": "S3", "subjectCode": "26EC1202", "subjectName": "Digital Design & Computer Architecture", "componentType": null, "section": "S-17", "startTime": "9:20 AM", "endTime": "10:10 AM", "room": "F101A", "slotType": "lecture", "sortOrder": 3 },
+        { "id": "2600033665-tue-s4", "dayOfWeek": "Tue", "period": "S4", "subjectCode": "26EC1202", "subjectName": "Digital Design & Computer Architecture", "componentType": null, "section": "S-17", "startTime": "10:10 AM", "endTime": "11:00 AM", "room": "F101A", "slotType": "lecture", "sortOrder": 4 },
+        { "id": "2600033665-tue-s5", "dayOfWeek": "Tue", "period": "S5", "subjectCode": "26FL1002", "subjectName": "Japanese Language Proficiency", "componentType": "P", "section": "S-20", "startTime": "11:10 AM", "endTime": "12:00 PM", "room": "F506", "slotType": "lab", "sortOrder": 5 },
+        { "id": "2600033665-tue-s6", "dayOfWeek": "Tue", "period": "S6", "subjectCode": "26FL1002", "subjectName": "Japanese Language Proficiency", "componentType": "P", "section": "S-20", "startTime": "12:00 PM", "endTime": "12:50 PM", "room": "F506", "slotType": "lab", "sortOrder": 6 },
+
+        { "id": "2600033665-wed-s1", "dayOfWeek": "Wed", "period": "S1", "subjectCode": "26SC1203", "subjectName": "Data Structures and Algorithms - 1", "componentType": "S", "section": "S-19", "startTime": "7:10 AM", "endTime": "8:00 AM", "room": "C118A", "slotType": "lab", "sortOrder": 1 },
+        { "id": "2600033665-wed-s2", "dayOfWeek": "Wed", "period": "S2", "subjectCode": "26SC1203", "subjectName": "Data Structures and Algorithms - 1", "componentType": "S", "section": "S-19", "startTime": "8:00 AM", "endTime": "8:50 AM", "room": "C118A", "slotType": "lab", "sortOrder": 2 },
+        { "id": "2600033665-wed-s3", "dayOfWeek": "Wed", "period": "S3", "subjectCode": "26FL1002", "subjectName": "Japanese Language Proficiency", "componentType": "P", "section": "S-20", "startTime": "9:20 AM", "endTime": "10:10 AM", "room": "F506", "slotType": "lab", "sortOrder": 3 },
+        { "id": "2600033665-wed-s4", "dayOfWeek": "Wed", "period": "S4", "subjectCode": "26FL1002", "subjectName": "Japanese Language Proficiency", "componentType": "P", "section": "S-20", "startTime": "10:10 AM", "endTime": "11:00 AM", "room": "F506", "slotType": "lab", "sortOrder": 4 },
+        { "id": "2600033665-wed-s5", "dayOfWeek": "Wed", "period": "S5", "subjectCode": "26MT1202", "subjectName": "Mathematics for AI", "componentType": "L", "section": "S-18", "startTime": "11:10 AM", "endTime": "12:00 PM", "room": "F406", "slotType": "lecture", "sortOrder": 5 },
+        { "id": "2600033665-wed-s6", "dayOfWeek": "Wed", "period": "S6", "subjectCode": "26MT1202", "subjectName": "Mathematics for AI", "componentType": "T", "section": "S-18", "startTime": "12:00 PM", "endTime": "12:50 PM", "room": "F406", "slotType": "lecture", "sortOrder": 6 },
+
+        { "id": "2600033665-thu-s1", "dayOfWeek": "Thu", "period": "S1", "subjectCode": "26SC1203", "subjectName": "Data Structures and Algorithms - 1", "componentType": "S", "section": "S-19", "startTime": "7:10 AM", "endTime": "8:00 AM", "room": "C118A", "slotType": "lab", "sortOrder": 1 },
+        { "id": "2600033665-thu-s2", "dayOfWeek": "Thu", "period": "S2", "subjectCode": "26SC1203", "subjectName": "Data Structures and Algorithms - 1", "componentType": "S", "section": "S-19", "startTime": "8:00 AM", "endTime": "8:50 AM", "room": "C118A", "slotType": "lab", "sortOrder": 2 },
+        { "id": "2600033665-thu-s3", "dayOfWeek": "Thu", "period": "S3", "subjectCode": "26FL1002", "subjectName": "Japanese Language Proficiency", "componentType": "P", "section": "S-20", "startTime": "9:20 AM", "endTime": "10:10 AM", "room": "F306", "slotType": "lab", "sortOrder": 3 },
+        { "id": "2600033665-thu-s4", "dayOfWeek": "Thu", "period": "S4", "subjectCode": "26FL1002", "subjectName": "Japanese Language Proficiency", "componentType": "P", "section": "S-20", "startTime": "10:10 AM", "endTime": "11:00 AM", "room": "F306", "slotType": "lab", "sortOrder": 4 },
+        { "id": "2600033665-thu-s5", "dayOfWeek": "Thu", "period": "S5", "subjectCode": "26EC1202", "subjectName": "Digital Design & Computer Architecture", "componentType": null, "section": "S-17", "startTime": "11:10 AM", "endTime": "12:00 PM", "room": "F208", "slotType": "lecture", "sortOrder": 5 },
+        { "id": "2600033665-thu-s6", "dayOfWeek": "Thu", "period": "S6", "subjectCode": "26EC1202", "subjectName": "Digital Design & Computer Architecture", "componentType": null, "section": "S-17", "startTime": "12:00 PM", "endTime": "12:50 PM", "room": "F208", "slotType": "lecture", "sortOrder": 6 },
+
+        { "id": "2600033665-fri-s1", "dayOfWeek": "Fri", "period": "S1", "subjectCode": "26SC1203", "subjectName": "Data Structures and Algorithms - 1", "componentType": "L", "section": "S-19", "startTime": "7:10 AM", "endTime": "8:00 AM", "room": "F205", "slotType": "lecture", "sortOrder": 1 },
+        { "id": "2600033665-fri-s2", "dayOfWeek": "Fri", "period": "S2", "subjectCode": "26SC1203", "subjectName": "Data Structures and Algorithms - 1", "componentType": "L", "section": "S-19", "startTime": "8:00 AM", "endTime": "8:50 AM", "room": "F205", "slotType": "lecture", "sortOrder": 2 },
+        { "id": "2600033665-fri-s3", "dayOfWeek": "Fri", "period": "S3", "subjectCode": "26EC1202", "subjectName": "Digital Design & Computer Architecture", "componentType": null, "section": "S-17", "startTime": "9:20 AM", "endTime": "10:10 AM", "room": "F305", "slotType": "lecture", "sortOrder": 3 },
+        { "id": "2600033665-fri-s4", "dayOfWeek": "Fri", "period": "S4", "subjectCode": "26EC1202", "subjectName": "Digital Design & Computer Architecture", "componentType": null, "section": "S-17", "startTime": "10:10 AM", "endTime": "11:00 AM", "room": "F305", "slotType": "lecture", "sortOrder": 4 },
+        { "id": "2600033665-fri-s5", "dayOfWeek": "Fri", "period": "S5", "subjectCode": "26UC1204", "subjectName": "Communication Skills for Engineers", "componentType": "L", "section": "S-19", "startTime": "11:10 AM", "endTime": "12:00 PM", "room": "F309", "slotType": "lecture", "sortOrder": 5 },
+        { "id": "2600033665-fri-s6", "dayOfWeek": "Fri", "period": "S6", "subjectCode": "26UC1204", "subjectName": "Communication Skills for Engineers", "componentType": "L", "section": "S-19", "startTime": "12:00 PM", "endTime": "12:50 PM", "room": "F309", "slotType": "lecture", "sortOrder": 6 },
+
+        { "id": "2600033665-sat-s1", "dayOfWeek": "Sat", "period": "S1", "subjectCode": "26SC1203", "subjectName": "Data Structures and Algorithms - 1", "componentType": "S", "section": "S-19", "startTime": "7:10 AM", "endTime": "8:00 AM", "room": "F506", "slotType": "lab", "sortOrder": 1 },
+        { "id": "2600033665-sat-s2", "dayOfWeek": "Sat", "period": "S2", "subjectCode": "26SC1203", "subjectName": "Data Structures and Algorithms - 1", "componentType": "S", "section": "S-19", "startTime": "8:00 AM", "endTime": "8:50 AM", "room": "F506", "slotType": "lab", "sortOrder": 2 },
+        { "id": "2600033665-sat-s5", "dayOfWeek": "Sat", "period": "S5", "subjectCode": "26UC1204", "subjectName": "Communication Skills for Engineers", "componentType": "L", "section": "S-19", "startTime": "11:10 AM", "endTime": "12:00 PM", "room": "F301A", "slotType": "lecture", "sortOrder": 5 },
+        { "id": "2600033665-sat-s6", "dayOfWeek": "Sat", "period": "S6", "subjectCode": "26UC1204", "subjectName": "Communication Skills for Engineers", "componentType": "L", "section": "S-19", "startTime": "12:00 PM", "endTime": "12:50 PM", "room": "F301A", "slotType": "lecture", "sortOrder": 6 }
+      ]
+    }
+  }
+}

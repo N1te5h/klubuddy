@@ -1,0 +1,377 @@
+{
+  "title": "Y26 I-B.Tech Trimester Program - Academic Calendar 2026-2027",
+  "sourcePdf": "Y26_B.Tech_FIRST_YEAR_Trimester_Program_Academic_Calendar__0b8ec2ee.pdf",
+  "signatories": [
+    {
+      "name": "Dr. K. RAJA SEKHARA RAO",
+      "role": "Pro-Vice Chancellor"
+    },
+    {
+      "name": "Prof. N. VENKATRAM",
+      "role": "Authority Signatory"
+    },
+    {
+      "name": "Dr. G.P.S. VARMA",
+      "role": "Vice Chancellor"
+    },
+    {
+      "name": "REGISTRAR (I/C)",
+      "role": "Koneru Lakshmaiah Education Foundation, Green Fields, Vaddeswaram-522 302"
+    }
+  ],
+  "terms": [
+    {
+      "id": "trimester-1",
+      "name": "2026-27 Trimester-1",
+      "shortName": "Trimester 1",
+      "monthsCovered": [
+        "July 2026",
+        "August 2026",
+        "September 2026",
+        "October 2026"
+      ],
+      "academicEvents": [
+        {
+          "category": "Academic",
+          "start": "2026-07-09",
+          "end": "2026-07-09",
+          "startLabel": "09-Jul-26",
+          "endLabel": "09-Jul-26",
+          "description": "T1-Orientation"
+        },
+        {
+          "category": "Academic",
+          "start": "2026-07-10",
+          "end": "2026-08-01",
+          "startLabel": "10-Jul-26",
+          "endLabel": "01-Aug-26",
+          "description": "Induction Program"
+        },
+        {
+          "category": "Academic",
+          "start": "2026-07-27",
+          "end": "2026-08-01",
+          "startLabel": "27-Jul-26",
+          "endLabel": "01-Aug-26",
+          "description": "T1-Registrations"
+        },
+        {
+          "category": "Academic",
+          "start": "2026-10-30",
+          "end": "2026-10-31",
+          "startLabel": "30-Oct-26",
+          "endLabel": "31-Oct-26",
+          "description": "Techno-Management Immersion Week"
+        },
+        {
+          "category": "SEM-IN",
+          "start": "2026-09-14",
+          "end": "2026-09-19",
+          "startLabel": "14-Sep-26",
+          "endLabel": "19-Sep-26",
+          "description": "MID Term Exams Along With Class Work"
+        },
+        {
+          "category": "LAB",
+          "start": "2026-10-05",
+          "end": "2026-10-10",
+          "startLabel": "05-Oct-26",
+          "endLabel": "10-Oct-26",
+          "description": "Term END Lab Exams Along with class work"
+        },
+        {
+          "category": "SEM-END",
+          "start": "2026-10-26",
+          "end": "2026-11-01",
+          "startLabel": "26-Oct-26",
+          "endLabel": "01-Nov-26",
+          "description": "SEM End Theory Exams+Hackathon"
+        }
+      ],
+      "keyDates": [
+        {
+          "date": "2026-08-03",
+          "dateLabel": "03-Aug-26",
+          "description": "Commencement of Classwork"
+        },
+        {
+          "date": "2026-09-24",
+          "dateLabel": "24-Sep-26",
+          "description": "Last Date to Request Re-Check for MID TERM Exams"
+        },
+        {
+          "date": "2026-10-03",
+          "dateLabel": "03-Oct-26",
+          "description": "Last Date to Pay End Exam Fee"
+        },
+        {
+          "date": "2026-10-14",
+          "dateLabel": "14-Oct-26",
+          "description": "Last Instruction Day"
+        },
+        {
+          "date": "2026-10-16",
+          "dateLabel": "16-Oct-26",
+          "description": "Declaration of Detention List"
+        }
+      ],
+      "highlightedBreaks": [
+        {
+          "start": "2026-10-18",
+          "end": "2026-10-24",
+          "startLabel": "18-Oct-26",
+          "endLabel": "24-Oct-26",
+          "note": "Shaded non-instruction break week on calendar grid (October 18–24)"
+        }
+      ]
+    },
+    {
+      "id": "trimester-2",
+      "name": "2026-27 Trimester-2",
+      "shortName": "Trimester 2",
+      "monthsCovered": [
+        "November 2026",
+        "December 2026",
+        "January 2027",
+        "February 2027"
+      ],
+      "academicEvents": [
+        {
+          "category": "Academic",
+          "start": "2026-10-12",
+          "end": "2026-10-14",
+          "startLabel": "12-Oct-26",
+          "endLabel": "14-Oct-26",
+          "description": "T2-Orientation & Registrations"
+        },
+        {
+          "category": "SEM-IN",
+          "start": "2026-12-17",
+          "end": "2026-12-23",
+          "startLabel": "17-Dec-26",
+          "endLabel": "23-Dec-26",
+          "description": "MID Term Exams Along With Class Work"
+        },
+        {
+          "category": "LAB",
+          "start": "2027-01-18",
+          "end": "2027-01-23",
+          "startLabel": "18-Jan-27",
+          "endLabel": "23-Jan-27",
+          "description": "Term END Lab Exams Along with class work"
+        },
+        {
+          "category": "SEM-END",
+          "start": "2027-02-01",
+          "end": "2027-02-07",
+          "startLabel": "01-Feb-27",
+          "endLabel": "07-Feb-27",
+          "description": "SEM End Theory Exams+Hackathon"
+        }
+      ],
+      "keyDates": [
+        {
+          "date": "2026-11-04",
+          "dateLabel": "04-Nov-26",
+          "description": "Commencement of Classwork"
+        },
+        {
+          "date": "2026-12-26",
+          "dateLabel": "26-Dec-26",
+          "description": "Last Date to Request Re-Check for MID TERM Exams"
+        },
+        {
+          "date": "2027-01-09",
+          "dateLabel": "09-Jan-27",
+          "description": "Last Date to Pay End Exam Fee"
+        },
+        {
+          "date": "2027-01-27",
+          "dateLabel": "27-Jan-27",
+          "description": "Last Instruction Day"
+        },
+        {
+          "date": "2027-01-29",
+          "dateLabel": "29-Jan-27",
+          "description": "Declaration of Detention List"
+        }
+      ],
+      "highlightedBreaks": [
+        {
+          "start": "2027-01-10",
+          "end": "2027-01-16",
+          "startLabel": "10-Jan-27",
+          "endLabel": "16-Jan-27",
+          "note": "Shaded non-instruction break week on calendar grid (January 10–16)"
+        }
+      ]
+    },
+    {
+      "id": "trimester-3",
+      "name": "2026-27 Trimester-3",
+      "shortName": "Trimester 3",
+      "monthsCovered": [
+        "February 2027",
+        "March 2027",
+        "April 2027",
+        "May 2027"
+      ],
+      "academicEvents": [
+        {
+          "category": "Academic",
+          "start": "2027-01-21",
+          "end": "2027-01-22",
+          "startLabel": "21-Jan-27",
+          "endLabel": "22-Jan-27",
+          "description": "T3-Orientation & Registrations"
+        },
+        {
+          "category": "Academic",
+          "start": "2027-03-12",
+          "end": "2027-03-13",
+          "startLabel": "12-Mar-27",
+          "endLabel": "13-Mar-27",
+          "description": "Cultural Immersion Week"
+        },
+        {
+          "category": "SEM-IN",
+          "start": "2027-03-22",
+          "end": "2027-03-27",
+          "startLabel": "22-Mar-27",
+          "endLabel": "27-Mar-27",
+          "description": "MID Term Exams Along With Class Work"
+        },
+        {
+          "category": "LAB",
+          "start": "2027-04-19",
+          "end": "2027-04-24",
+          "startLabel": "19-Apr-27",
+          "endLabel": "24-Apr-27",
+          "description": "Term END Lab Exams Along with class work"
+        },
+        {
+          "category": "SEM-END",
+          "start": "2027-05-03",
+          "end": "2027-05-09",
+          "startLabel": "03-May-27",
+          "endLabel": "09-May-27",
+          "description": "SEM End Theory Exams+Hackathon"
+        }
+      ],
+      "keyDates": [
+        {
+          "date": "2027-02-09",
+          "dateLabel": "09-Feb-27",
+          "description": "Commencement of Classwork"
+        },
+        {
+          "date": "2027-03-31",
+          "dateLabel": "31-Mar-27",
+          "description": "Last Date to Request Re-Check for MID TERM Exams"
+        },
+        {
+          "date": "2027-04-10",
+          "dateLabel": "10-Apr-27",
+          "description": "Last Date to Pay End Exam Fee"
+        },
+        {
+          "date": "2027-04-28",
+          "dateLabel": "28-Apr-27",
+          "description": "Last Instruction Day"
+        },
+        {
+          "date": "2027-04-30",
+          "dateLabel": "30-Apr-27",
+          "description": "Declaration of Detention List"
+        }
+      ],
+      "highlightedBreaks": []
+    },
+    {
+      "id": "summer-term",
+      "name": "2026-27 SUMMER TERM",
+      "shortName": "Summer Term",
+      "monthsCovered": [
+        "May 2027",
+        "June 2027",
+        "July 2027"
+      ],
+      "academicEvents": [
+        {
+          "category": "Academic",
+          "start": "2027-05-10",
+          "end": "2027-06-05",
+          "startLabel": "10-May-27",
+          "endLabel": "05-Jun-27",
+          "description": "4-Week Summer Social Internship"
+        },
+        {
+          "category": "Academic",
+          "start": "2027-05-10",
+          "end": "2027-07-03",
+          "startLabel": "10-May-27",
+          "endLabel": "03-Jul-27",
+          "description": "8-Week Summer Internship"
+        },
+        {
+          "category": "Academic",
+          "start": "2027-05-28",
+          "end": "2027-05-29",
+          "startLabel": "28-May-27",
+          "endLabel": "29-May-27",
+          "description": "Summer Term Orientation & Registrations"
+        },
+        {
+          "category": "Academic",
+          "start": "2027-06-28",
+          "end": "2027-07-03",
+          "startLabel": "28-Jun-27",
+          "endLabel": "03-Jul-27",
+          "description": "2027-28 ODD Semester Registrations"
+        },
+        {
+          "category": "SEM-IN",
+          "start": "2027-06-18",
+          "end": "2027-06-19",
+          "startLabel": "18-Jun-27",
+          "endLabel": "19-Jun-27",
+          "description": "MID TERM Exams Along with Class Work"
+        },
+        {
+          "category": "LAB",
+          "start": "2027-06-29",
+          "end": "2027-06-30",
+          "startLabel": "29-Jun-27",
+          "endLabel": "30-Jun-27",
+          "description": "Term END Lab Exams"
+        },
+        {
+          "category": "SEM-END",
+          "start": "2027-07-08",
+          "end": "2027-07-11",
+          "startLabel": "08-Jul-27",
+          "endLabel": "11-Jul-27",
+          "description": "SEM End Theory Exams+Hackathon"
+        }
+      ],
+      "keyDates": [
+        {
+          "date": "2027-05-31",
+          "dateLabel": "31-May-27",
+          "description": "Commencement of Summer Term Classwork"
+        },
+        {
+          "date": "2027-07-07",
+          "dateLabel": "07-Jul-27",
+          "description": "Last Instruction Day"
+        },
+        {
+          "date": "2027-07-13",
+          "dateLabel": "13-Jul-27",
+          "description": "2027-28 Academic Year Commencement"
+        }
+      ],
+      "highlightedBreaks": []
+    }
+  ]
+}

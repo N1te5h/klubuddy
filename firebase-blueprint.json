@@ -1,0 +1,169 @@
+{
+  "entities": {
+    "UserProfile": {
+      "title": "UserProfile",
+      "description": "Student profile anchored to official Y26 Student ID / Registration Number with classmate permissions.",
+      "type": "object",
+      "properties": {
+        "uid": { "type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "name": { "type": "string", "minLength": 1, "maxLength": 120 },
+        "email": { "type": "string", "format": "email", "maxLength": 120 },
+        "regNo": { "type": "string", "minLength": 4, "maxLength": 20, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "branch": { "type": "string", "minLength": 2, "maxLength": 40 },
+        "program": { "type": "string", "enum": ["Regular", "Honors"] },
+        "tokenNumber": { "type": ["number", "null"] },
+        "yearBatch": { "type": "string", "minLength": 2, "maxLength": 12 },
+        "trimester": { "type": "string", "maxLength": 24 },
+        "academicYear": { "type": "string", "maxLength": 16 },
+        "section": { "type": ["string", "null"], "maxLength": 36 },
+        "selectedSectionId": { "type": ["string", "null"], "maxLength": 48 },
+        "studentType": { "type": "string", "enum": ["Day Scholars", "Hosteler", "All", "Not Set"] },
+        "erpConnected": { "type": "boolean" },
+        "erpUsername": { "type": "string", "maxLength": 60 },
+        "notificationsEnabled": { "type": "boolean" },
+        "attendanceGoal": { "type": "number" },
+        "allowProfileView": { "type": "boolean" },
+        "allowSectionView": { "type": "boolean" },
+        "allowTimetableView": { "type": "boolean" },
+        "allowAttendanceView": { "type": "boolean" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": [
+        "uid",
+        "name",
+        "regNo",
+        "branch",
+        "program",
+        "yearBatch",
+        "erpConnected",
+        "createdAt",
+        "updatedAt"
+      ]
+    },
+    "SharedStudentProfile": {
+      "title": "SharedStudentProfile",
+      "description": "Permission-gated classmate directory profile keyed by Registration Number.",
+      "type": "object",
+      "properties": {
+        "ownerId": { "type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "regNo": { "type": "string", "minLength": 4, "maxLength": 20, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "name": { "type": "string", "minLength": 1, "maxLength": 120 },
+        "branch": { "type": "string", "maxLength": 40 },
+        "program": { "type": "string", "enum": ["Regular", "Honors"] },
+        "section": { "type": ["string", "null"], "maxLength": 36 },
+        "overallAttendance": { "type": ["number", "null"] },
+        "allowProfileView": { "type": "boolean" },
+        "allowSectionView": { "type": "boolean" },
+        "allowTimetableView": { "type": "boolean" },
+        "allowAttendanceView": { "type": "boolean" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["ownerId", "regNo", "name", "allowProfileView", "updatedAt"]
+    },
+    "Subject": {
+      "title": "Subject",
+      "description": "Enrolled academic course with optional attendance counts.",
+      "type": "object",
+      "properties": {
+        "ownerId": { "type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "code": { "type": "string", "minLength": 2, "maxLength": 20 },
+        "name": { "type": "string", "minLength": 2, "maxLength": 120 },
+        "faculty": { "type": "string", "maxLength": 120 },
+        "room": { "type": ["string", "null"], "maxLength": 32 },
+        "credits": { "type": ["number", "null"] },
+        "presentCount": { "type": "number" },
+        "absentCount": { "type": "number" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["ownerId", "code", "name", "presentCount", "absentCount", "createdAt", "updatedAt"]
+    },
+    "TimetableSlot": {
+      "title": "TimetableSlot",
+      "description": "Scheduled daily or weekly class or break slot.",
+      "type": "object",
+      "properties": {
+        "ownerId": { "type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "dayOfWeek": { "type": "string", "enum": ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat"] },
+        "period": { "type": "string", "enum": ["S1", "S2", "S3", "S4", "S5", "S6", "S7"] },
+        "subjectCode": { "type": "string", "maxLength": 20 },
+        "subjectName": { "type": "string", "minLength": 2, "maxLength": 120 },
+        "componentType": { "type": ["string", "null"], "enum": ["L", "T", "P", "S", null] },
+        "section": { "type": ["string", "null"], "maxLength": 12 },
+        "faculty": { "type": ["string", "null"], "maxLength": 120 },
+        "startTime": { "type": "string", "maxLength": 20 },
+        "endTime": { "type": "string", "maxLength": 20 },
+        "room": { "type": "string", "maxLength": 32 },
+        "slotType": { "type": "string", "enum": ["lecture", "lab", "break"] },
+        "sortOrder": { "type": "number" },
+        "isCurrent": { "type": "boolean" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["ownerId", "dayOfWeek", "subjectName", "startTime", "endTime", "slotType", "sortOrder", "createdAt", "updatedAt"]
+    },
+    "FriendRecord": {
+      "title": "FriendRecord",
+      "description": "Connected classmate reference keyed by Registration Number.",
+      "type": "object",
+      "properties": {
+        "ownerId": { "type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "friendRegNo": { "type": "string", "minLength": 4, "maxLength": 20, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "name": { "type": "string", "minLength": 1, "maxLength": 120 },
+        "branch": { "type": "string", "maxLength": 40 },
+        "program": { "type": "string", "enum": ["Regular", "Honors"] },
+        "tokenNumber": { "type": ["number", "null"] },
+        "yearBatch": { "type": "string", "maxLength": 12 },
+        "section": { "type": ["string", "null"], "maxLength": 36 },
+        "overallAttendance": { "type": ["number", "null"] },
+        "statusTone": { "type": "string", "enum": ["green", "olive", "amber", "neutral"] },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["ownerId", "friendRegNo", "name", "statusTone", "createdAt", "updatedAt"]
+    },
+    "NotificationItem": {
+      "title": "NotificationItem",
+      "description": "Read-state tracker for Academic Calendar events & circulars.",
+      "type": "object",
+      "properties": {
+        "ownerId": { "type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "title": { "type": "string", "minLength": 2, "maxLength": 140 },
+        "subtitle": { "type": "string", "minLength": 2, "maxLength": 180 },
+        "category": { "type": "string", "enum": ["Academic", "Exam", "Circular"] },
+        "timeLabel": { "type": "string", "maxLength": 32 },
+        "unread": { "type": "boolean" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["ownerId", "title", "subtitle", "category", "timeLabel", "unread", "createdAt", "updatedAt"]
+    }
+  },
+  "firestore": {
+    "/users/{userId}": {
+      "schema": { "$ref": "#/entities/UserProfile" },
+      "description": "Private student profile owned by userId."
+    },
+    "/sharedStudentProfiles/{regNo}": {
+      "schema": { "$ref": "#/entities/SharedStudentProfile" },
+      "description": "Permission-gated shared classmate profile indexed by regNo."
+    },
+    "/users/{userId}/subjects/{subjectId}": {
+      "schema": { "$ref": "#/entities/Subject" },
+      "description": "Student enrolled courses and user-tracked attendance."
+    },
+    "/users/{userId}/timetable/{slotId}": {
+      "schema": { "$ref": "#/entities/TimetableSlot" },
+      "description": "Student timetable slots."
+    },
+    "/users/{userId}/friends/{friendId}": {
+      "schema": { "$ref": "#/entities/FriendRecord" },
+      "description": "Saved classmates list."
+    },
+    "/users/{userId}/notifications/{notifId}": {
+      "schema": { "$ref": "#/entities/NotificationItem" },
+      "description": "Student notification read flags."
+    }
+  }
+}

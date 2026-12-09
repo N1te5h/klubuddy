@@ -1,0 +1,8 @@
+{
+  "name": "KLU Buddy",
+  "description": "KL University Student Hub for timetables, attendance tracking, subjects, circulars, and friends.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

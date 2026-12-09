@@ -1,0 +1,6218 @@
+[
+  {
+    "id": "reg-cse-day-S-01",
+    "section": "S-01",
+    "program": "Regular",
+    "applicableBranches": [
+      "CSE",
+      "AI&DS",
+      "CS&IT",
+      "ECE"
+    ],
+    "branchLabel": "CSE, AI&DS, CS&IT, ECE",
+    "studentType": "Day Scholars",
+    "trimester": "Trimester-02",
+    "academicYear": "2026-27",
+    "sourcePdf": "teacher2_0f881107.pdf",
+    "courses": [
+      {
+        "courseCode": "26SC1203",
+        "courseName": "Data Structures & Algorithms-1",
+        "shortName": "DSA-1",
+        "faculty": {
+          "name": "Dr. P.SivaKumar",
+          "empId": "3973",
+          "language": null,
+          "raw": "Dr. P.SivaKumar-3973"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26MT1202",
+        "courseName": "Mathematics for AI",
+        "shortName": "MTAI",
+        "faculty": {
+          "name": "DR Y. BHARGAVI",
+          "empId": "4643",
+          "language": null,
+          "raw": "DR Y. BHARGAVI-4643"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26UC1204",
+        "courseName": "Communication Skills For Engineers",
+        "shortName": "CSFE",
+        "faculty": {
+          "name": "Dr.K.Vishnu Divya",
+          "empId": "2746",
+          "language": null,
+          "raw": "Dr.K.Vishnu Divya -2746"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26EC1202",
+        "courseName": "Digital Design & Computer Architecture",
+        "shortName": "DDCA",
+        "faculty": {
+          "name": "Dr. T SREELATHA",
+          "empId": "8364",
+          "language": null,
+          "raw": "Dr. T SREELATHA 8364"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26UC1137",
+        "courseName": "Design Thinking For Innovation & Entrepreneurship",
+        "shortName": "DTIE",
+        "faculty": {
+          "name": "Dr.VIKRANT CHANDRAKAR",
+          "empId": "9304",
+          "language": null,
+          "raw": "Dr.VIKRANT CHANDRAKAR-9304"
+        },
+        "secondaryFaculty": null
+      }
+    ]
+  },
+  {
+    "id": "reg-cse-day-S-02",
+    "section": "S-02",
+    "program": "Regular",
+    "applicableBranches": [
+      "CSE",
+      "AI&DS",
+      "CS&IT",
+      "ECE"
+    ],
+    "branchLabel": "CSE, AI&DS, CS&IT, ECE",
+    "studentType": "Day Scholars",
+    "trimester": "Trimester-02",
+    "academicYear": "2026-27",
+    "sourcePdf": "teacher2_0f881107.pdf",
+    "courses": [
+      {
+        "courseCode": "26SC1203",
+        "courseName": "Data Structures & Algorithms-1",
+        "shortName": "DSA-1",
+        "faculty": {
+          "name": "Dr. M.Anusha",
+          "empId": "5890",
+          "language": null,
+          "raw": "Dr. M.Anusha-5890"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26MT1202",
+        "courseName": "Mathematics for AI",
+        "shortName": "MTAI",
+        "faculty": {
+          "name": "DR S. RAGAMAYI",
+          "empId": "3244",
+          "language": null,
+          "raw": "DR S. RAGAMAYI-3244"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26UC1204",
+        "courseName": "Communication Skills For Engineers",
+        "shortName": "CSFE",
+        "faculty": {
+          "name": "Dr Dhanyamol C.T",
+          "empId": "8239",
+          "language": null,
+          "raw": "Dr Dhanyamol C.T-8239"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26EC1202",
+        "courseName": "Digital Design & Computer Architecture",
+        "shortName": "DDCA",
+        "faculty": {
+          "name": "Dr N SIDDAIAH",
+          "empId": "3066",
+          "language": null,
+          "raw": "Dr N SIDDAIAH 3066"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26UC1137",
+        "courseName": "Design Thinking For Innovation & Entrepreneurship",
+        "shortName": "DTIE",
+        "faculty": {
+          "name": "DR.BURTHI LOVESWARA RAO",
+          "empId": "1000",
+          "language": null,
+          "raw": "DR.BURTHI LOVESWARA RAO-1000"
+        },
+        "secondaryFaculty": null
+      }
+    ]
+  },
+  {
+    "id": "reg-cse-day-S-03",
+    "section": "S-03",
+    "program": "Regular",
+    "applicableBranches": [
+      "CSE",
+      "AI&DS",
+      "CS&IT",
+      "ECE"
+    ],
+    "branchLabel": "CSE, AI&DS, CS&IT, ECE",
+    "studentType": "Day Scholars",
+    "trimester": "Trimester-02",
+    "academicYear": "2026-27",
+    "sourcePdf": "teacher2_0f881107.pdf",
+    "courses": [
+      {
+        "courseCode": "26SC1203",
+        "courseName": "Data Structures & Algorithms-1",
+        "shortName": "DSA-1",
+        "faculty": {
+          "name": "Ms. A. Manasa",
+          "empId": "7770",
+          "language": null,
+          "raw": "Ms. A. Manasa-7770"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26MT1202",
+        "courseName": "Mathematics for AI",
+        "shortName": "MTAI",
+        "faculty": {
+          "name": "DR B.V. APPARAO",
+          "empId": "1779",
+          "language": null,
+          "raw": "DR B.V. APPARAO-1779"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26UC1204",
+        "courseName": "Communication Skills For Engineers",
+        "shortName": "CSFE",
+        "faculty": {
+          "name": "Dr .T. S. Rajeshwari",
+          "empId": "4624",
+          "language": null,
+          "raw": "Dr .T. S. Rajeshwari -4624"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26EC1202",
+        "courseName": "Digital Design & Computer Architecture",
+        "shortName": "DDCA",
+        "faculty": {
+          "name": "Dr. SK.HASANE AHAMMAD",
+          "empId": "6454",
+          "language": null,
+          "raw": "Dr. SK.HASANE AHAMMAD 6454"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26UC1137",
+        "courseName": "Design Thinking For Innovation & Entrepreneurship",
+        "shortName": "DTIE",
+        "faculty": {
+          "name": "Dr. Diplesh Gautham",
+          "empId": "9776",
+          "language": null,
+          "raw": "Dr. Diplesh Gautham-9776"
+        },
+        "secondaryFaculty": null
+      }
+    ]
+  },
+  {
+    "id": "reg-cse-day-S-04",
+    "section": "S-04",
+    "program": "Regular",
+    "applicableBranches": [
+      "CSE",
+      "AI&DS",
+      "CS&IT",
+      "ECE"
+    ],
+    "branchLabel": "CSE, AI&DS, CS&IT, ECE",
+    "studentType": "Day Scholars",
+    "trimester": "Trimester-02",
+    "academicYear": "2026-27",
+    "sourcePdf": "teacher2_0f881107.pdf",
+    "courses": [
+      {
+        "courseCode": "26SC1203",
+        "courseName": "Data Structures & Algorithms-1",
+        "shortName": "DSA-1",
+        "faculty": {
+          "name": "Mr. Padyala Priyadarsan",
+          "empId": "7886",
+          "language": null,
+          "raw": "Mr. Padyala Priyadarsan-7886"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26MT1202",
+        "courseName": "Mathematics for AI",
+        "shortName": "MTAI",
+        "faculty": {
+          "name": "DR TSR-2",
+          "empId": "1509",
+          "language": null,
+          "raw": "DR TSR-2-1509"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26UC1204",
+        "courseName": "Communication Skills For Engineers",
+        "shortName": "CSFE",
+        "faculty": {
+          "name": "Dr.K.B.Glory",
+          "empId": "3564",
+          "language": null,
+          "raw": "Dr.K.B.Glory-3564"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26EC1202",
+        "courseName": "Digital Design & Computer Architecture",
+        "shortName": "DDCA",
+        "faculty": {
+          "name": "Mrs.SHIVANI",
+          "empId": "8212",
+          "language": null,
+          "raw": "Mrs.SHIVANI 8212"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26UC1137",
+        "courseName": "Design Thinking For Innovation & Entrepreneurship",
+        "shortName": "DTIE",
+        "faculty": {
+          "name": "Ms. P. Sai Laukya",
+          "empId": "9886",
+          "language": null,
+          "raw": "Ms. P. Sai Laukya-9886"
+        },
+        "secondaryFaculty": null
+      }
+    ]
+  },
+  {
+    "id": "reg-cse-day-S-05",
+    "section": "S-05",
+    "program": "Regular",
+    "applicableBranches": [
+      "CSE",
+      "AI&DS",
+      "CS&IT",
+      "ECE"
+    ],
+    "branchLabel": "CSE, AI&DS, CS&IT, ECE",
+    "studentType": "Day Scholars",
+    "trimester": "Trimester-02",
+    "academicYear": "2026-27",
+    "sourcePdf": "teacher2_0f881107.pdf",
+    "courses": [
+      {
+        "courseCode": "26SC1203",
+        "courseName": "Data Structures & Algorithms-1",
+        "shortName": "DSA-1",
+        "faculty": {
+          "name": "Dr. N.Sreeram",
+          "empId": "4368",
+          "language": null,
+          "raw": "Dr. N.Sreeram-4368"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26MT1202",
+        "courseName": "Mathematics for AI",
+        "shortName": "MTAI",
+        "faculty": {
+          "name": "DR Y. BHARGAVI",
+          "empId": "4643",
+          "language": null,
+          "raw": "DR Y. BHARGAVI-4643"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26UC1204",
+        "courseName": "Communication Skills For Engineers",
+        "shortName": "CSFE",
+        "faculty": {
+          "name": "Dr.M.Madhusudhan Ra0",
+          "empId": "5502",
+          "language": null,
+          "raw": "Dr.M.Madhusudhan Ra0-5502"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26EC1202",
+        "courseName": "Digital Design & Computer Architecture",
+        "shortName": "DDCA",
+        "faculty": {
+          "name": "Dr A PHANI KUMAR",
+          "empId": "8379",
+          "language": null,
+          "raw": "Dr A PHANI KUMAR 8379"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26UC1137",
+        "courseName": "Design Thinking For Innovation & Entrepreneurship",
+        "shortName": "DTIE",
+        "faculty": {
+          "name": "Dr.BURAGADDA KIRAN KUMAR",
+          "empId": "4059",
+          "language": null,
+          "raw": "Dr.BURAGADDA KIRAN KUMAR-4059"
+        },
+        "secondaryFaculty": null
+      }
+    ]
+  },
+  {
+    "id": "reg-cse-day-S-06",
+    "section": "S-06",
+    "program": "Regular",
+    "applicableBranches": [
+      "CSE",
+      "AI&DS",
+      "CS&IT",
+      "ECE"
+    ],
+    "branchLabel": "CSE, AI&DS, CS&IT, ECE",
+    "studentType": "Day Scholars",
+    "trimester": "Trimester-02",
+    "academicYear": "2026-27",
+    "sourcePdf": "teacher2_0f881107.pdf",
+    "courses": [
+      {
+        "courseCode": "26SC1203",
+        "courseName": "Data Structures & Algorithms-1",
+        "shortName": "DSA-1",
+        "faculty": {
+          "name": "Ms. G. Rajani Reddy",
+          "empId": "7840",
+          "language": null,
+          "raw": "Ms. G. Rajani Reddy-7840"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26MT1202",
+        "courseName": "Mathematics for AI",
+        "shortName": "MTAI",
+        "faculty": {
+          "name": "DR S. RAGAMAYI",
+          "empId": "3244",
+          "language": null,
+          "raw": "DR S. RAGAMAYI-3244"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26UC1204",
+        "courseName": "Communication Skills For Engineers",
+        "shortName": "CSFE",
+        "faculty": {
+          "name": "Dr .T. S. Rajeshwari",
+          "empId": "4624",
+          "language": null,
+          "raw": "Dr .T. S. Rajeshwari -4624"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26EC1202",
+        "courseName": "Digital Design & Computer Architecture",
+        "shortName": "DDCA",
+        "faculty": {
+          "name": "Dr R GANESH BABU",
+          "empId": "9082",
+          "language": null,
+          "raw": "Dr R GANESH BABU 9082"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26UC1137",
+        "courseName": "Design Thinking For Innovation & Entrepreneurship",
+        "shortName": "DTIE",
+        "faculty": {
+          "name": "Mr Karimulla Syed",
+          "empId": "4189",
+          "language": null,
+          "raw": "Mr Karimulla Syed-4189"
+        },
+        "secondaryFaculty": {
+          "name": "Dr. Vikram Singh",
+          "empId": "9756",
+          "language": null,
+          "raw": "Dr. Vikram Singh-9756"
+        }
+      }
+    ]
+  },
+  {
+    "id": "reg-cse-day-S-07",
+    "section": "S-07",
+    "program": "Regular",
+    "applicableBranches": [
+      "CSE",
+      "AI&DS",
+      "CS&IT",
+      "ECE"
+    ],
+    "branchLabel": "CSE, AI&DS, CS&IT, ECE",
+    "studentType": "Day Scholars",
+    "trimester": "Trimester-02",
+    "academicYear": "2026-27",
+    "sourcePdf": "teacher2_0f881107.pdf",
+    "courses": [
+      {
+        "courseCode": "26SC1203",
+        "courseName": "Data Structures & Algorithms-1",
+        "shortName": "DSA-1",
+        "faculty": {
+          "name": "Dr. D.Haritha",
+          "empId": "1481",
+          "language": null,
+          "raw": "Dr. D.Haritha-1481"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26MT1202",
+        "courseName": "Mathematics for AI",
+        "shortName": "MTAI",
+        "faculty": {
+          "name": "DR ANKITA TIWARI",
+          "empId": "5149",
+          "language": null,
+          "raw": "DR ANKITA TIWARI-5149"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26UC1204",
+        "courseName": "Communication Skills For Engineers",
+        "shortName": "CSFE",
+        "faculty": {
+          "name": "Dr. R. Kumara Swamy",
+          "empId": "4280",
+          "language": null,
+          "raw": "Dr. R. Kumara Swamy-4280"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26EC1202",
+        "courseName": "Digital Design & Computer Architecture",
+        "shortName": "DDCA",
+        "faculty": {
+          "name": "Dr. RANJAN KUMAR MAHAPATRA",
+          "empId": "8507",
+          "language": null,
+          "raw": "Dr. RANJAN KUMAR MAHAPATRA 8507"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26UC1137",
+        "courseName": "Design Thinking For Innovation & Entrepreneurship",
+        "shortName": "DTIE",
+        "faculty": {
+          "name": "Debabrata Bej",
+          "empId": "9757",
+          "language": null,
+          "raw": "Debabrata Bej-9757"
+        },
+        "secondaryFaculty": null
+      }
+    ]
+  },
+  {
+    "id": "reg-cse-day-S-08",
+    "section": "S-08",
+    "program": "Regular",
+    "applicableBranches": [
+      "CSE",
+      "AI&DS",
+      "CS&IT",
+      "ECE"
+    ],
+    "branchLabel": "CSE, AI&DS, CS&IT, ECE",
+    "studentType": "Day Scholars",
+    "trimester": "Trimester-02",
+    "academicYear": "2026-27",
+    "sourcePdf": "teacher2_0f881107.pdf",
+    "courses": [
+      {
+        "courseCode": "26SC1203",
+        "courseName": "Data Structures & Algorithms-1",
+        "shortName": "DSA-1",
+        "faculty": {
+          "name": "Dr. P. Dharmendra Kumar",
+          "empId": "7791",
+          "language": null,
+          "raw": "Dr. P. Dharmendra Kumar-7791"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26MT1202",
+        "courseName": "Mathematics for AI",
+        "shortName": "MTAI",
+        "faculty": {
+          "name": "DR P. BINDU",
+          "empId": "5110",
+          "language": null,
+          "raw": "DR P. BINDU-5110"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26UC1204",
+        "courseName": "Communication Skills For Engineers",
+        "shortName": "CSFE",
+        "faculty": {
+          "name": "Dr A.Rama Devi",
+          "empId": "6058",
+          "language": null,
+          "raw": "Dr A.Rama Devi-6058"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26EC1202",
+        "courseName": "Digital Design & Computer Architecture",
+        "shortName": "DDCA",
+        "faculty": {
+          "name": "Dr.CHANDAN KUMAR",
+          "empId": "9577",
+          "language": null,
+          "raw": "Dr.CHANDAN KUMAR 9577"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26UC1137",
+        "courseName": "Design Thinking For Innovation & Entrepreneurship",
+        "shortName": "DTIE",
+        "faculty": {
+          "name": "Dr. NEERAJ CHANDNANI",
+          "empId": "9715",
+          "language": null,
+          "raw": "Dr. NEERAJ CHANDNANI-9715"
+        },
+        "secondaryFaculty": null
+      }
+    ]
+  },
+  {
+    "id": "reg-cse-day-S-09",
+    "section": "S-09",
+    "program": "Regular",
+    "applicableBranches": [
+      "CSE",
+      "AI&DS",
+      "CS&IT",
+      "ECE"
+    ],
+    "branchLabel": "CSE, AI&DS, CS&IT, ECE",
+    "studentType": "Day Scholars",
+    "trimester": "Trimester-02",
+    "academicYear": "2026-27",
+    "sourcePdf": "teacher2_0f881107.pdf",
+    "courses": [
+      {
+        "courseCode": "26SC1203",
+        "courseName": "Data Structures & Algorithms-1",
+        "shortName": "DSA-1",
+        "faculty": {
+          "name": "Dr. E.Rajesh Kumar",
+          "empId": "4437",
+          "language": null,
+          "raw": "Dr. E.Rajesh Kumar-4437"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26MT1202",
+        "courseName": "Mathematics for AI",
+        "shortName": "MTAI",
+        "faculty": {
+          "name": "DR S.V. SUBRAHMANYAM",
+          "empId": "2841",
+          "language": null,
+          "raw": "DR S.V. SUBRAHMANYAM-2841"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26UC1204",
+        "courseName": "Communication Skills For Engineers",
+        "shortName": "CSFE",
+        "faculty": {
+          "name": "Dr.S.Farhad",
+          "empId": "6672",
+          "language": null,
+          "raw": "Dr.S.Farhad-6672"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26EC1202",
+        "courseName": "Digital Design & Computer Architecture",
+        "shortName": "DDCA",
+        "faculty": {
+          "name": "Dr.K. SWAPNA",
+          "empId": null,
+          "language": null,
+          "raw": "Dr.K. SWAPNA"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26UC1137",
+        "courseName": "Design Thinking For Innovation & Entrepreneurship",
+        "shortName": "DTIE",
+        "faculty": {
+          "name": "Mr. Puttam Sreenivasa Rao",
+          "empId": "8987",
+          "language": null,
+          "raw": "Mr. Puttam Sreenivasa Rao-8987"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": null,
+        "courseName": "Foreign Language Proficiency",
+        "shortName": "FLP",
+        "faculty": null,
+        "secondaryFaculty": null
+      }
+    ]
+  },
+  {
+    "id": "reg-cse-day-S-10",
+    "section": "S-10",
+    "program": "Regular",
+    "applicableBranches": [
+      "CSE",
+      "AI&DS",
+      "CS&IT",
+      "ECE"
+    ],
+    "branchLabel": "CSE, AI&DS, CS&IT, ECE",
+    "studentType": "Day Scholars",
+    "trimester": "Trimester-02",
+    "academicYear": "2026-27",
+    "sourcePdf": "teacher2_0f881107.pdf",
+    "courses": [
+      {
+        "courseCode": "26SC1203",
+        "courseName": "Data Structures & Algorithms-1",
+        "shortName": "DSA-1",
+        "faculty": {
+          "name": "Mr. Ch.Anil",
+          "empId": "7629",
+          "language": null,
+          "raw": "Mr. Ch.Anil-7629"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26MT1202",
+        "courseName": "Mathematics for AI",
+        "shortName": "MTAI",
+        "faculty": {
+          "name": "DR S. MD. IBRAHIM",
+          "empId": "7355",
+          "language": null,
+          "raw": "DR S. MD. IBRAHIM -7355"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26UC1204",
+        "courseName": "Communication Skills For Engineers",
+        "shortName": "CSFE",
+        "faculty": {
+          "name": "Dr.K.K.Sunalini",
+          "empId": "9073",
+          "language": null,
+          "raw": "Dr.K.K.Sunalini-9073"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26EC1202",
+        "courseName": "Digital Design & Computer Architecture",
+        "shortName": "DDCA",
+        "faculty": {
+          "name": "Dr R GANESH BABU",
+          "empId": "9082",
+          "language": null,
+          "raw": "Dr R GANESH BABU 9082"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26UC1137",
+        "courseName": "Design Thinking For Innovation & Entrepreneurship",
+        "shortName": "DTIE",
+        "faculty": {
+          "name": "Dr. K. Narsimha Rao",
+          "empId": "4476",
+          "language": null,
+          "raw": "Dr. K. Narsimha Rao-4476"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": null,
+        "courseName": "Foreign Language Proficiency",
+        "shortName": "FLP",
+        "faculty": null,
+        "secondaryFaculty": null
+      }
+    ]
+  },
+  {
+    "id": "reg-cse-day-S-11",
+    "section": "S-11",
+    "program": "Regular",
+    "applicableBranches": [
+      "CSE",
+      "AI&DS",
+      "CS&IT",
+      "ECE"
+    ],
+    "branchLabel": "CSE, AI&DS, CS&IT, ECE",
+    "studentType": "Day Scholars",
+    "trimester": "Trimester-02",
+    "academicYear": "2026-27",
+    "sourcePdf": "teacher2_0f881107.pdf",
+    "courses": [
+      {
+        "courseCode": "26SC1203",
+        "courseName": "Data Structures & Algorithms-1",
+        "shortName": "DSA-1",
+        "faculty": {
+          "name": "Mr. M Ramesh",
+          "empId": "7416",
+          "language": null,
+          "raw": "Mr. M Ramesh-7416"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26MT1202",
+        "courseName": "Mathematics for AI",
+        "shortName": "MTAI",
+        "faculty": {
+          "name": "DR T. ESWARLAL",
+          "empId": "3035",
+          "language": null,
+          "raw": "DR T. ESWARLAL-3035"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26UC1204",
+        "courseName": "Communication Skills For Engineers",
+        "shortName": "CSFE",
+        "faculty": {
+          "name": "Dr N.Sethunarayanan",
+          "empId": "8413",
+          "language": null,
+          "raw": "Dr N.Sethunarayanan-8413"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26EC1202",
+        "courseName": "Digital Design & Computer Architecture",
+        "shortName": "DDCA",
+        "faculty": {
+          "name": "Dr. RANJAN KUMAR MAHAPATRA",
+          "empId": "8507",
+          "language": null,
+          "raw": "Dr. RANJAN KUMAR MAHAPATRA 8507"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26UC1137",
+        "courseName": "Design Thinking For Innovation & Entrepreneurship",
+        "shortName": "DTIE",
+        "faculty": null,
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": null,
+        "courseName": "Foreign Language Proficiency",
+        "shortName": "FLP",
+        "faculty": {
+          "name": "VASIM AKRAM",
+          "empId": "9272",
+          "language": "Japanese (PDF: JAPANEES)",
+          "raw": "VASIM AKRAM-9272(JAPANEES)"
+        },
+        "secondaryFaculty": null
+      }
+    ]
+  },
+  {
+    "id": "reg-cse-day-S-12",
+    "section": "S-12",
+    "program": "Regular",
+    "applicableBranches": [
+      "CSE",
+      "AI&DS",
+      "CS&IT",
+      "ECE"
+    ],
+    "branchLabel": "CSE, AI&DS, CS&IT, ECE",
+    "studentType": "Day Scholars",
+    "trimester": "Trimester-02",
+    "academicYear": "2026-27",
+    "sourcePdf": "teacher2_0f881107.pdf",
+    "courses": [
+      {
+        "courseCode": "26SC1203",
+        "courseName": "Data Structures & Algorithms-1",
+        "shortName": "DSA-1",
+        "faculty": {
+          "name": "Dr.Suresh Sundaradasu",
+          "empId": "10209",
+          "language": null,
+          "raw": "Dr.Suresh Sundaradasu-10209"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26MT1202",
+        "courseName": "Mathematics for AI",
+        "shortName": "MTAI",
+        "faculty": {
+          "name": "DR Y. BHARGAVI",
+          "empId": "4643",
+          "language": null,
+          "raw": "DR Y. BHARGAVI-4643"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26UC1204",
+        "courseName": "Communication Skills For Engineers",
+        "shortName": "CSFE",
+        "faculty": {
+          "name": "Dr.M.Suresh",
+          "empId": "5124",
+          "language": null,
+          "raw": "Dr.M.Suresh-5124"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26EC1202",
+        "courseName": "Digital Design & Computer Architecture",
+        "shortName": "DDCA",
+        "faculty": {
+          "name": "Dr.CHANDAN KUMAR",
+          "empId": "9577",
+          "language": null,
+          "raw": "Dr.CHANDAN KUMAR 9577"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26UC1137",
+        "courseName": "Design Thinking For Innovation & Entrepreneurship",
+        "shortName": "DTIE",
+        "faculty": null,
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": null,
+        "courseName": "Foreign Language Proficiency",
+        "shortName": "FLP",
+        "faculty": {
+          "name": "IRFAN MOHAMMAD",
+          "empId": "8594",
+          "language": "Japanese (PDF: JAPANEES)",
+          "raw": "IRFAN MOHAMMAD-8594(JAPANEES)"
+        },
+        "secondaryFaculty": null
+      }
+    ]
+  },
+  {
+    "id": "reg-cse-day-S-13",
+    "section": "S-13",
+    "program": "Regular",
+    "applicableBranches": [
+      "CSE",
+      "AI&DS",
+      "CS&IT",
+      "ECE"
+    ],
+    "branchLabel": "CSE, AI&DS, CS&IT, ECE",
+    "studentType": "Day Scholars",
+    "trimester": "Trimester-02",
+    "academicYear": "2026-27",
+    "sourcePdf": "teacher2_0f881107.pdf",
+    "courses": [
+      {
+        "courseCode": "26SC1203",
+        "courseName": "Data Structures & Algorithms-1",
+        "shortName": "DSA-1",
+        "faculty": {
+          "name": "Dr. Syed Karimunnisa",
+          "empId": "4469",
+          "language": null,
+          "raw": "Dr. Syed Karimunnisa-4469"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26MT1202",
+        "courseName": "Mathematics for AI",
+        "shortName": "MTAI",
+        "faculty": {
+          "name": "DR B. SRINIVASA KUMAR",
+          "empId": "1567",
+          "language": null,
+          "raw": "DR B. SRINIVASA KUMAR-1567"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26UC1204",
+        "courseName": "Communication Skills For Engineers",
+        "shortName": "CSFE",
+        "faculty": {
+          "name": "Dr. D.Surendra",
+          "empId": "4379",
+          "language": null,
+          "raw": "Dr. D.Surendra-4379"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26EC1202",
+        "courseName": "Digital Design & Computer Architecture",
+        "shortName": "DDCA",
+        "faculty": {
+          "name": "Dr. T SREELATHA",
+          "empId": "8364",
+          "language": null,
+          "raw": "Dr. T SREELATHA 8364"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": null,
+        "courseName": "Foreign Language Proficiency",
+        "shortName": "FLP",
+        "faculty": {
+          "name": "AHMAD",
+          "empId": "9991",
+          "language": "GERMAN",
+          "raw": "AHMAD-9991(GERMAN)"
+        },
+        "secondaryFaculty": null
+      }
+    ]
+  },
+  {
+    "id": "reg-cse-day-S-14",
+    "section": "S-14",
+    "program": "Regular",
+    "applicableBranches": [
+      "CSE",
+      "AI&DS",
+      "CS&IT",
+      "ECE"
+    ],
+    "branchLabel": "CSE, AI&DS, CS&IT, ECE",
+    "studentType": "Day Scholars",
+    "trimester": "Trimester-02",
+    "academicYear": "2026-27",
+    "sourcePdf": "teacher2_0f881107.pdf",
+    "courses": [
+      {
+        "courseCode": "26SC1203",
+        "courseName": "Data Structures & Algorithms-1",
+        "shortName": "DSA-1",
+        "faculty": {
+          "name": "Dr. D.Anand",
+          "empId": "3950",
+          "language": null,
+          "raw": "Dr. D.Anand-3950"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26MT1202",
+        "courseName": "Mathematics for AI",
+        "shortName": "MTAI",
+        "faculty": {
+          "name": "DR T. SRINIVASA RAO",
+          "empId": "1343",
+          "language": null,
+          "raw": "DR T. SRINIVASA RAO-1343"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26UC1204",
+        "courseName": "Communication Skills For Engineers",
+        "shortName": "CSFE",
+        "faculty": {
+          "name": "Dr A.Rama Devi",
+          "empId": "6058",
+          "language": null,
+          "raw": "Dr A.Rama Devi-6058"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26EC1202",
+        "courseName": "Digital Design & Computer Architecture",
+        "shortName": "DDCA",
+        "faculty": {
+          "name": "Dr N SIDDAIAH",
+          "empId": "3066",
+          "language": null,
+          "raw": "Dr N SIDDAIAH 3066"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": null,
+        "courseName": "Foreign Language Proficiency",
+        "shortName": "FLP",
+        "faculty": {
+          "name": "SK. ANAND",
+          "empId": "10017",
+          "language": "KOREAN",
+          "raw": "SK. ANAND-10017(KOREAN)"
+        },
+        "secondaryFaculty": null
+      }
+    ]
+  },
+  {
+    "id": "reg-cse-day-S-15",
+    "section": "S-15",
+    "program": "Regular",
+    "applicableBranches": [
+      "CSE",
+      "AI&DS",
+      "CS&IT",
+      "ECE"
+    ],
+    "branchLabel": "CSE, AI&DS, CS&IT, ECE",
+    "studentType": "Day Scholars",
+    "trimester": "Trimester-02",
+    "academicYear": "2026-27",
+    "sourcePdf": "teacher2_0f881107.pdf",
+    "courses": [
+      {
+        "courseCode": "26SC1203",
+        "courseName": "Data Structures & Algorithms-1",
+        "shortName": "DSA-1",
+        "faculty": {
+          "name": "Ms. Ch Gowthami",
+          "empId": "7704",
+          "language": null,
+          "raw": "Ms. Ch Gowthami-7704"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26MT1202",
+        "courseName": "Mathematics for AI",
+        "shortName": "MTAI",
+        "faculty": {
+          "name": "DR TSR-2",
+          "empId": "1509",
+          "language": null,
+          "raw": "DR TSR-2-1509"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26UC1204",
+        "courseName": "Communication Skills For Engineers",
+        "shortName": "CSFE",
+        "faculty": {
+          "name": "Dr. Ganpath Sadhu Bansode",
+          "empId": "7303",
+          "language": null,
+          "raw": "Dr. Ganpath Sadhu Bansode-7303"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26EC1202",
+        "courseName": "Digital Design & Computer Architecture",
+        "shortName": "DDCA",
+        "faculty": {
+          "name": "Dr. SK.HASANE AHAMMAD",
+          "empId": "6454",
+          "language": null,
+          "raw": "Dr. SK.HASANE AHAMMAD 6454"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": null,
+        "courseName": "Foreign Language Proficiency",
+        "shortName": "FLP",
+        "faculty": {
+          "name": "ASWIN CHANDRA",
+          "empId": "10020",
+          "language": "Japanese (PDF: JAPANEES)",
+          "raw": "ASWIN CHANDRA-10020(JAPANEES)"
+        },
+        "secondaryFaculty": null
+      }
+    ]
+  },
+  {
+    "id": "reg-cse-day-S-16",
+    "section": "S-16",
+    "program": "Regular",
+    "applicableBranches": [
+      "CSE",
+      "AI&DS",
+      "CS&IT",
+      "ECE"
+    ],
+    "branchLabel": "CSE, AI&DS, CS&IT, ECE",
+    "studentType": "Day Scholars",
+    "trimester": "Trimester-02",
+    "academicYear": "2026-27",
+    "sourcePdf": "teacher2_0f881107.pdf",
+    "courses": [
+      {
+        "courseCode": "26SC1203",
+        "courseName": "Data Structures & Algorithms-1",
+        "shortName": "DSA-1",
+        "faculty": {
+          "name": "Ms. A Kumuda",
+          "empId": "8723",
+          "language": null,
+          "raw": "Ms. A Kumuda-8723"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26MT1202",
+        "courseName": "Mathematics for AI",
+        "shortName": "MTAI",
+        "faculty": {
+          "name": "DR R. LEELAVATHI",
+          "empId": "8623",
+          "language": null,
+          "raw": "DR R. LEELAVATHI-8623"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26UC1204",
+        "courseName": "Communication Skills For Engineers",
+        "shortName": "CSFE",
+        "faculty": {
+          "name": "Dr N.Sethunarayanan",
+          "empId": "8413",
+          "language": null,
+          "raw": "Dr N.Sethunarayanan-8413"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26EC1202",
+        "courseName": "Digital Design & Computer Architecture",
+        "shortName": "DDCA",
+        "faculty": {
+          "name": "Mrs.SHIVANI",
+          "empId": "8212",
+          "language": null,
+          "raw": "Mrs.SHIVANI 8212"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": null,
+        "courseName": "Foreign Language Proficiency",
+        "shortName": "FLP",
+        "faculty": {
+          "name": "JYOTHIKA SHARMA",
+          "empId": "9543",
+          "language": "Japanese (PDF: JAPANEES)",
+          "raw": "JYOTHIKA SHARMA-9543(JAPANEES)"
+        },
+        "secondaryFaculty": null
+      }
+    ]
+  },
+  {
+    "id": "reg-cse-day-S-17",
+    "section": "S-17",
+    "program": "Regular",
+    "applicableBranches": [
+      "CSE",
+      "AI&DS",
+      "CS&IT",
+      "ECE"
+    ],
+    "branchLabel": "CSE, AI&DS, CS&IT, ECE",
+    "studentType": "Day Scholars",
+    "trimester": "Trimester-02",
+    "academicYear": "2026-27",
+    "sourcePdf": "teacher2_0f881107.pdf",
+    "courses": [
+      {
+        "courseCode": "26SC1203",
+        "courseName": "Data Structures & Algorithms-1",
+        "shortName": "DSA-1",
+        "faculty": {
+          "name": "Dr. E.Sridevi",
+          "empId": "1495",
+          "language": null,
+          "raw": "Dr. E.Sridevi-1495"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26MT1202",
+        "courseName": "Mathematics for AI",
+        "shortName": "MTAI",
+        "faculty": {
+          "name": "DR S. SUNITHA DEVI",
+          "empId": "8670",
+          "language": null,
+          "raw": "DR S. SUNITHA DEVI-8670"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26UC1204",
+        "courseName": "Communication Skills For Engineers",
+        "shortName": "CSFE",
+        "faculty": {
+          "name": "Dr. Ganpath Sadhu Bansode",
+          "empId": "7303",
+          "language": null,
+          "raw": "Dr. Ganpath Sadhu Bansode-7303"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26EC1202",
+        "courseName": "Digital Design & Computer Architecture",
+        "shortName": "DDCA",
+        "faculty": {
+          "name": "Dr. HABIBULLA KHAN",
+          "empId": "6362",
+          "language": null,
+          "raw": "Dr. HABIBULLA KHAN 6362"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": null,
+        "courseName": "Foreign Language Proficiency",
+        "shortName": "FLP",
+        "faculty": {
+          "name": "BUDDIGA JAMINDAR",
+          "empId": "6803",
+          "language": "GERMAN",
+          "raw": "BUDDIGA JAMINDAR-6803(GERMAN)"
+        },
+        "secondaryFaculty": null
+      }
+    ]
+  },
+  {
+    "id": "reg-cse-day-S-18",
+    "section": "S-18",
+    "program": "Regular",
+    "applicableBranches": [
+      "CSE",
+      "AI&DS",
+      "CS&IT",
+      "ECE"
+    ],
+    "branchLabel": "CSE, AI&DS, CS&IT, ECE",
+    "studentType": "Day Scholars",
+    "trimester": "Trimester-02",
+    "academicYear": "2026-27",
+    "sourcePdf": "teacher2_0f881107.pdf",
+    "courses": [
+      {
+        "courseCode": "26SC1203",
+        "courseName": "Data Structures & Algorithms-1",
+        "shortName": "DSA-1",
+        "faculty": {
+          "name": "Mr Dhanesh Kumar",
+          "empId": "7831",
+          "language": null,
+          "raw": "Mr Dhanesh Kumar-7831"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26MT1202",
+        "courseName": "Mathematics for AI",
+        "shortName": "MTAI",
+        "faculty": {
+          "name": "DR SHILPEE",
+          "empId": "9603",
+          "language": null,
+          "raw": "DR SHILPEE-9603"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26UC1204",
+        "courseName": "Communication Skills For Engineers",
+        "shortName": "CSFE",
+        "faculty": {
+          "name": "Dr.E.S.Sharmila Sigamany",
+          "empId": "6918",
+          "language": null,
+          "raw": "Dr.E.S.Sharmila Sigamany-6918"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26EC1202",
+        "courseName": "Digital Design & Computer Architecture",
+        "shortName": "DDCA",
+        "faculty": {
+          "name": "Dr.M. SRIDHAR",
+          "empId": "2469",
+          "language": null,
+          "raw": "Dr.M. SRIDHAR 2469"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": null,
+        "courseName": "Foreign Language Proficiency",
+        "shortName": "FLP",
+        "faculty": {
+          "name": "NEHA PATHAK",
+          "empId": "9370",
+          "language": "KOREAN",
+          "raw": "NEHA PATHAK-9370(KOREAN)"
+        },
+        "secondaryFaculty": null
+      }
+    ]
+  },
+  {
+    "id": "reg-cse-day-S-19",
+    "section": "S-19",
+    "program": "Regular",
+    "applicableBranches": [
+      "CSE",
+      "AI&DS",
+      "CS&IT",
+      "ECE"
+    ],
+    "branchLabel": "CSE, AI&DS, CS&IT, ECE",
+    "studentType": "Day Scholars",
+    "trimester": "Trimester-02",
+    "academicYear": "2026-27",
+    "sourcePdf": "teacher2_0f881107.pdf",
+    "courses": [
+      {
+        "courseCode": "26SC1203",
+        "courseName": "Data Structures & Algorithms-1",
+        "shortName": "DSA-1",
+        "faculty": {
+          "name": "Ms. K. Radha",
+          "empId": "7881",
+          "language": null,
+          "raw": "Ms. K. Radha-7881"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26MT1202",
+        "courseName": "Mathematics for AI",
+        "shortName": "MTAI",
+        "faculty": {
+          "name": "DR B.V. APPARAO",
+          "empId": "1779",
+          "language": null,
+          "raw": "DR B.V. APPARAO-1779"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26UC1204",
+        "courseName": "Communication Skills For Engineers",
+        "shortName": "CSFE",
+        "faculty": {
+          "name": "Dr.B.Rajesh Kumar",
+          "empId": "6677",
+          "language": null,
+          "raw": "Dr.B.Rajesh Kumar-6677"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26EC1202",
+        "courseName": "Digital Design & Computer Architecture",
+        "shortName": "DDCA",
+        "faculty": {
+          "name": "Dr. TEJA SRINU",
+          "empId": "2847",
+          "language": null,
+          "raw": "Dr. TEJA SRINU 2847"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": null,
+        "courseName": "Foreign Language Proficiency",
+        "shortName": "FLP",
+        "faculty": {
+          "name": "MD SALMAN",
+          "empId": "7955",
+          "language": "Japanese (PDF: JAPANEES)",
+          "raw": "MD SALMAN-7955(JAPANEES)"
+        },
+        "secondaryFaculty": null
+      }
+    ]
+  },
+  {
+    "id": "reg-cse-day-S-20",
+    "section": "S-20",
+    "program": "Regular",
+    "applicableBranches": [
+      "CSE",
+      "AI&DS",
+      "CS&IT",
+      "ECE"
+    ],
+    "branchLabel": "CSE, AI&DS, CS&IT, ECE",
+    "studentType": "Day Scholars",
+    "trimester": "Trimester-02",
+    "academicYear": "2026-27",
+    "sourcePdf": "teacher2_0f881107.pdf",
+    "courses": [
+      {
+        "courseCode": "26SC1203",
+        "courseName": "Data Structures & Algorithms-1",
+        "shortName": "DSA-1",
+        "faculty": {
+          "name": "Dr. B.Lal",
+          "empId": "7446",
+          "language": null,
+          "raw": "Dr. B.Lal-7446"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26MT1202",
+        "courseName": "Mathematics for AI",
+        "shortName": "MTAI",
+        "faculty": {
+          "name": "DR A. SUHASINI",
+          "empId": "9819",
+          "language": null,
+          "raw": "DR A. SUHASINI-9819"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26UC1204",
+        "courseName": "Communication Skills For Engineers",
+        "shortName": "CSFE",
+        "faculty": {
+          "name": "Dr Dhanyamol C.T",
+          "empId": "8239",
+          "language": null,
+          "raw": "Dr Dhanyamol C.T-8239"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26EC1202",
+        "courseName": "Digital Design & Computer Architecture",
+        "shortName": "DDCA",
+        "faculty": {
+          "name": "Dr. E. SUNEETHA",
+          "empId": "8321",
+          "language": null,
+          "raw": "Dr. E. SUNEETHA 8321"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": null,
+        "courseName": "Foreign Language Proficiency",
+        "shortName": "FLP",
+        "faculty": {
+          "name": "JYOTHIKA SHARMA",
+          "empId": "9543",
+          "language": "Japanese (PDF: JAPANEES)",
+          "raw": "JYOTHIKA SHARMA-9543(JAPANEES)"
+        },
+        "secondaryFaculty": null
+      }
+    ]
+  },
+  {
+    "id": "reg-cse-day-S-21",
+    "section": "S-21",
+    "program": "Regular",
+    "applicableBranches": [
+      "CSE",
+      "AI&DS",
+      "CS&IT",
+      "ECE"
+    ],
+    "branchLabel": "CSE, AI&DS, CS&IT, ECE",
+    "studentType": "Day Scholars",
+    "trimester": "Trimester-02",
+    "academicYear": "2026-27",
+    "sourcePdf": "teacher2_0f881107.pdf",
+    "courses": [
+      {
+        "courseCode": "26SC1203",
+        "courseName": "Data Structures & Algorithms-1",
+        "shortName": "DSA-1",
+        "faculty": {
+          "name": "Dr. U.Haritha",
+          "empId": "4697",
+          "language": null,
+          "raw": "Dr. U.Haritha-4697"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26MT1202",
+        "courseName": "Mathematics for AI",
+        "shortName": "MTAI",
+        "faculty": {
+          "name": "DR S.V. SUBRAHMANYAM",
+          "empId": "2841",
+          "language": null,
+          "raw": "DR S.V. SUBRAHMANYAM-2841"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26UC1204",
+        "courseName": "Communication Skills For Engineers",
+        "shortName": "CSFE",
+        "faculty": {
+          "name": "Dr.B.Rajesh Kumar",
+          "empId": "6677",
+          "language": null,
+          "raw": "Dr.B.Rajesh Kumar-6677"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26EC1202",
+        "courseName": "Digital Design & Computer Architecture",
+        "shortName": "DDCA",
+        "faculty": {
+          "name": "DR. KALI VARA PRASAD",
+          "empId": "2484",
+          "language": null,
+          "raw": "DR. KALI VARA PRASAD 2484"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": null,
+        "courseName": "Foreign Language Proficiency",
+        "shortName": "FLP",
+        "faculty": {
+          "name": "MD SALMAN",
+          "empId": "7955",
+          "language": "Japanese (PDF: JAPANEES)",
+          "raw": "MD SALMAN-7955(JAPANEES)"
+        },
+        "secondaryFaculty": null
+      }
+    ]
+  },
+  {
+    "id": "reg-cse-day-S-22",
+    "section": "S-22",
+    "program": "Regular",
+    "applicableBranches": [
+      "CSE",
+      "AI&DS",
+      "CS&IT",
+      "ECE"
+    ],
+    "branchLabel": "CSE, AI&DS, CS&IT, ECE",
+    "studentType": "Day Scholars",
+    "trimester": "Trimester-02",
+    "academicYear": "2026-27",
+    "sourcePdf": "teacher2_0f881107.pdf",
+    "courses": [
+      {
+        "courseCode": "26SC1203",
+        "courseName": "Data Structures & Algorithms-1",
+        "shortName": "DSA-1",
+        "faculty": {
+          "name": "Ms.M.Manjusha",
+          "empId": "7680",
+          "language": null,
+          "raw": "Ms.M.Manjusha-7680"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26MT1202",
+        "courseName": "Mathematics for AI",
+        "shortName": "MTAI",
+        "faculty": {
+          "name": "DR S. MD. IBRAHIM",
+          "empId": "7355",
+          "language": null,
+          "raw": "DR S. MD. IBRAHIM -7355"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26UC1204",
+        "courseName": "Communication Skills For Engineers",
+        "shortName": "CSFE",
+        "faculty": {
+          "name": "Dr. D.Surendra",
+          "empId": "4379",
+          "language": null,
+          "raw": "Dr. D.Surendra-4379"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26EC1202",
+        "courseName": "Digital Design & Computer Architecture",
+        "shortName": "DDCA",
+        "faculty": {
+          "name": "Dr.BTP MADHAV",
+          "empId": "1737",
+          "language": null,
+          "raw": "Dr.BTP MADHAV 1737"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": null,
+        "courseName": "Foreign Language Proficiency",
+        "shortName": "FLP",
+        "faculty": {
+          "name": "ASWIN CHANDRA",
+          "empId": "10020",
+          "language": "Japanese (PDF: JAPANEES)",
+          "raw": "ASWIN CHANDRA-10020(JAPANEES)"
+        },
+        "secondaryFaculty": null
+      }
+    ]
+  },
+  {
+    "id": "reg-cse-day-S-23",
+    "section": "S-23",
+    "program": "Regular",
+    "applicableBranches": [
+      "CSE",
+      "AI&DS",
+      "CS&IT",
+      "ECE"
+    ],
+    "branchLabel": "CSE, AI&DS, CS&IT, ECE",
+    "studentType": "Day Scholars",
+    "trimester": "Trimester-02",
+    "academicYear": "2026-27",
+    "sourcePdf": "teacher2_0f881107.pdf",
+    "courses": [
+      {
+        "courseCode": "26SC1203",
+        "courseName": "Data Structures & Algorithms-1",
+        "shortName": "DSA-1",
+        "faculty": {
+          "name": "Mr. E. Sai Krishna",
+          "empId": "8345",
+          "language": null,
+          "raw": "Mr. E. Sai Krishna-8345"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26MT1202",
+        "courseName": "Mathematics for AI",
+        "shortName": "MTAI",
+        "faculty": {
+          "name": "DR T. ESWARLAL",
+          "empId": "3035",
+          "language": null,
+          "raw": "DR T. ESWARLAL-3035"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26UC1204",
+        "courseName": "Communication Skills For Engineers",
+        "shortName": "CSFE",
+        "faculty": {
+          "name": "Dr A.Rama Devi",
+          "empId": "6058",
+          "language": null,
+          "raw": "Dr A.Rama Devi-6058"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26EC1202",
+        "courseName": "Digital Design & Computer Architecture",
+        "shortName": "DDCA",
+        "faculty": {
+          "name": "Dr. M V D PRASAD",
+          "empId": "2812",
+          "language": null,
+          "raw": "Dr. M V D PRASAD 2812"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": null,
+        "courseName": "Foreign Language Proficiency",
+        "shortName": "FLP",
+        "faculty": {
+          "name": "SK. ANAND",
+          "empId": "10017",
+          "language": "KOREAN",
+          "raw": "SK. ANAND-10017(KOREAN)"
+        },
+        "secondaryFaculty": null
+      }
+    ]
+  },
+  {
+    "id": "reg-cse-hostel-S-25",
+    "section": "S-25",
+    "program": "Regular",
+    "applicableBranches": [
+      "CSE",
+      "AI&DS",
+      "CS&IT",
+      "ECE"
+    ],
+    "branchLabel": "CSE, AI&DS, CS&IT, ECE",
+    "studentType": "Hosteler",
+    "trimester": "Trimester-02",
+    "academicYear": "2026-27",
+    "sourcePdf": "teacher_9a93425f.pdf",
+    "courses": [
+      {
+        "courseCode": "26SC1203",
+        "courseName": "Data Structures & Algorithms-1",
+        "shortName": "DSA-1",
+        "faculty": {
+          "name": "Mr. Krishna Suresh B V N V",
+          "empId": "7878",
+          "language": null,
+          "raw": "Mr. Krishna Suresh B V N V-7878"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26MT1202",
+        "courseName": "Mathematics for AI",
+        "shortName": "MTAI",
+        "faculty": {
+          "name": "DR S.V. SUBRAHMANYAM",
+          "empId": "2841",
+          "language": null,
+          "raw": "DR S.V. SUBRAHMANYAM-2841"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26UC1204",
+        "courseName": "Communication Skills For Engineers",
+        "shortName": "CSFE",
+        "faculty": {
+          "name": "Dr.K.Vishnu Divya",
+          "empId": "2746",
+          "language": null,
+          "raw": "Dr.K.Vishnu Divya -2746"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26EC1202",
+        "courseName": "Digital Design & Computer Architecture",
+        "shortName": "DDCA",
+        "faculty": {
+          "name": "Mr. B. SAI SANDEEP",
+          "empId": "4106",
+          "language": null,
+          "raw": "Mr. B. SAI SANDEEP 4106"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26UC1137",
+        "courseName": "Design Thinking For Innovation & Entrepreneurship",
+        "shortName": "DTIE",
+        "faculty": {
+          "name": "Dr Sireesha Koneru",
+          "empId": "4568",
+          "language": null,
+          "raw": "Dr Sireesha Koneru -4568"
+        },
+        "secondaryFaculty": null
+      }
+    ]
+  },
+  {
+    "id": "reg-cse-hostel-S-26",
+    "section": "S-26",
+    "program": "Regular",
+    "applicableBranches": [
+      "CSE",
+      "AI&DS",
+      "CS&IT",
+      "ECE"
+    ],
+    "branchLabel": "CSE, AI&DS, CS&IT, ECE",
+    "studentType": "Hosteler",
+    "trimester": "Trimester-02",
+    "academicYear": "2026-27",
+    "sourcePdf": "teacher_9a93425f.pdf",
+    "courses": [
+      {
+        "courseCode": "26SC1203",
+        "courseName": "Data Structures & Algorithms-1",
+        "shortName": "DSA-1",
+        "faculty": {
+          "name": "Dr. Sireesha G",
+          "empId": "8455",
+          "language": null,
+          "raw": "Dr. Sireesha G-8455"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26MT1202",
+        "courseName": "Mathematics for AI",
+        "shortName": "MTAI",
+        "faculty": {
+          "name": "DR S. MD. IBRAHIM",
+          "empId": "7355",
+          "language": null,
+          "raw": "DR S. MD. IBRAHIM -7355"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26UC1204",
+        "courseName": "Communication Skills For Engineers",
+        "shortName": "CSFE",
+        "faculty": {
+          "name": "Dr.K.B.Glory",
+          "empId": "3564",
+          "language": null,
+          "raw": "Dr.K.B.Glory-3564"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26EC1202",
+        "courseName": "Digital Design & Computer Architecture",
+        "shortName": "DDCA",
+        "faculty": {
+          "name": "Dr LEBAKA SIVAPRASAD",
+          "empId": "8365",
+          "language": null,
+          "raw": "Dr LEBAKA SIVAPRASAD 8365"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26UC1137",
+        "courseName": "Design Thinking For Innovation & Entrepreneurship",
+        "shortName": "DTIE",
+        "faculty": {
+          "name": "DR.SHANKAR RAJENDRAN",
+          "empId": "6285",
+          "language": null,
+          "raw": "DR.SHANKAR RAJENDRAN-6285"
+        },
+        "secondaryFaculty": null
+      }
+    ]
+  },
+  {
+    "id": "reg-cse-hostel-S-27",
+    "section": "S-27",
+    "program": "Regular",
+    "applicableBranches": [
+      "CSE",
+      "AI&DS",
+      "CS&IT",
+      "ECE"
+    ],
+    "branchLabel": "CSE, AI&DS, CS&IT, ECE",
+    "studentType": "Hosteler",
+    "trimester": "Trimester-02",
+    "academicYear": "2026-27",
+    "sourcePdf": "teacher_9a93425f.pdf",
+    "courses": [
+      {
+        "courseCode": "26SC1203",
+        "courseName": "Data Structures & Algorithms-1",
+        "shortName": "DSA-1",
+        "faculty": {
+          "name": "Mr. Arumalla Nagaraju",
+          "empId": "7751",
+          "language": null,
+          "raw": "Mr. Arumalla Nagaraju-7751"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26MT1202",
+        "courseName": "Mathematics for AI",
+        "shortName": "MTAI",
+        "faculty": {
+          "name": "DR S. RAGAMAYI",
+          "empId": "3244",
+          "language": null,
+          "raw": "DR S. RAGAMAYI-3244"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26UC1204",
+        "courseName": "Communication Skills For Engineers",
+        "shortName": "CSFE",
+        "faculty": {
+          "name": "Dr. R. Kumara Swamy",
+          "empId": "4280",
+          "language": null,
+          "raw": "Dr. R. Kumara Swamy-4280"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26EC1202",
+        "courseName": "Digital Design & Computer Architecture",
+        "shortName": "DDCA",
+        "faculty": {
+          "name": "Dr.J.SOMLAL",
+          "empId": "2463",
+          "language": null,
+          "raw": "Dr.J.SOMLAL 2463"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26UC1137",
+        "courseName": "Design Thinking For Innovation & Entrepreneurship",
+        "shortName": "DTIE",
+        "faculty": {
+          "name": "Dr. G.Yedukondalu",
+          "empId": "1745",
+          "language": null,
+          "raw": "Dr. G.Yedukondalu- 1745"
+        },
+        "secondaryFaculty": null
+      }
+    ]
+  },
+  {
+    "id": "reg-cse-hostel-S-28",
+    "section": "S-28",
+    "program": "Regular",
+    "applicableBranches": [
+      "CSE",
+      "AI&DS",
+      "CS&IT",
+      "ECE"
+    ],
+    "branchLabel": "CSE, AI&DS, CS&IT, ECE",
+    "studentType": "Hosteler",
+    "trimester": "Trimester-02",
+    "academicYear": "2026-27",
+    "sourcePdf": "teacher_9a93425f.pdf",
+    "courses": [
+      {
+        "courseCode": "26SC1203",
+        "courseName": "Data Structures & Algorithms-1",
+        "shortName": "DSA-1",
+        "faculty": {
+          "name": "Mr Repudi Pitchiah",
+          "empId": "8667",
+          "language": null,
+          "raw": "Mr Repudi Pitchiah-8667"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26MT1202",
+        "courseName": "Mathematics for AI",
+        "shortName": "MTAI",
+        "faculty": {
+          "name": "DR T. ESWARLAL",
+          "empId": "3035",
+          "language": null,
+          "raw": "DR T. ESWARLAL-3035"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26UC1204",
+        "courseName": "Communication Skills For Engineers",
+        "shortName": "CSFE",
+        "faculty": {
+          "name": "Dr.E.S.Sharmila Sigamany",
+          "empId": "6918",
+          "language": null,
+          "raw": "Dr.E.S.Sharmila Sigamany-6918"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26EC1202",
+        "courseName": "Digital Design & Computer Architecture",
+        "shortName": "DDCA",
+        "faculty": {
+          "name": "Dr. E. SUNEETHA",
+          "empId": "8321",
+          "language": null,
+          "raw": "Dr. E. SUNEETHA 8321"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26UC1137",
+        "courseName": "Design Thinking For Innovation & Entrepreneurship",
+        "shortName": "DTIE",
+        "faculty": {
+          "name": "DR. G. Suresh Kumar",
+          "empId": "2038",
+          "language": null,
+          "raw": "DR. G. Suresh Kumar-2038"
+        },
+        "secondaryFaculty": null
+      }
+    ]
+  },
+  {
+    "id": "reg-cse-hostel-S-29",
+    "section": "S-29",
+    "program": "Regular",
+    "applicableBranches": [
+      "CSE",
+      "AI&DS",
+      "CS&IT",
+      "ECE"
+    ],
+    "branchLabel": "CSE, AI&DS, CS&IT, ECE",
+    "studentType": "Hosteler",
+    "trimester": "Trimester-02",
+    "academicYear": "2026-27",
+    "sourcePdf": "teacher_9a93425f.pdf",
+    "courses": [
+      {
+        "courseCode": "26SC1203",
+        "courseName": "Data Structures & Algorithms-1",
+        "shortName": "DSA-1",
+        "faculty": {
+          "name": "Dr. N.V.S.PavanKumar",
+          "empId": "1998",
+          "language": null,
+          "raw": "Dr. N.V.S.PavanKumar-1998"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26MT1202",
+        "courseName": "Mathematics for AI",
+        "shortName": "MTAI",
+        "faculty": {
+          "name": "DR SHILPEE",
+          "empId": "9603",
+          "language": null,
+          "raw": "DR SHILPEE-9603"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26UC1204",
+        "courseName": "Communication Skills For Engineers",
+        "shortName": "CSFE",
+        "faculty": {
+          "name": "Dr.S.Farhad",
+          "empId": "6672",
+          "language": null,
+          "raw": "Dr.S.Farhad-6672"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26EC1202",
+        "courseName": "Digital Design & Computer Architecture",
+        "shortName": "DDCA",
+        "faculty": {
+          "name": "DR. KALI VARA PRASAD",
+          "empId": "2484",
+          "language": null,
+          "raw": "DR. KALI VARA PRASAD 2484"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": null,
+        "courseName": "Foreign Language Proficiency",
+        "shortName": "FLP",
+        "faculty": {
+          "name": "AHMAD",
+          "empId": "9991",
+          "language": "GERMAN",
+          "raw": "AHMAD-9991(GERMAN)"
+        },
+        "secondaryFaculty": null
+      }
+    ]
+  },
+  {
+    "id": "reg-cse-hostel-S-30",
+    "section": "S-30",
+    "program": "Regular",
+    "applicableBranches": [
+      "CSE",
+      "AI&DS",
+      "CS&IT",
+      "ECE"
+    ],
+    "branchLabel": "CSE, AI&DS, CS&IT, ECE",
+    "studentType": "Hosteler",
+    "trimester": "Trimester-02",
+    "academicYear": "2026-27",
+    "sourcePdf": "teacher_9a93425f.pdf",
+    "courses": [
+      {
+        "courseCode": "26SC1203",
+        "courseName": "Data Structures & Algorithms-1",
+        "shortName": "DSA-1",
+        "faculty": {
+          "name": "Dr. B Hanumantha Rao",
+          "empId": "7726",
+          "language": null,
+          "raw": "Dr. B Hanumantha Rao-7726"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26MT1202",
+        "courseName": "Mathematics for AI",
+        "shortName": "MTAI",
+        "faculty": {
+          "name": "DR P. BINDU",
+          "empId": "5110",
+          "language": null,
+          "raw": "DR P. BINDU-5110"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26UC1204",
+        "courseName": "Communication Skills For Engineers",
+        "shortName": "CSFE",
+        "faculty": {
+          "name": "Dr.K.K.Sunalini",
+          "empId": "9073",
+          "language": null,
+          "raw": "Dr.K.K.Sunalini-9073"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26EC1202",
+        "courseName": "Digital Design & Computer Architecture",
+        "shortName": "DDCA",
+        "faculty": {
+          "name": "Dr. M. KASI PRASAD",
+          "empId": "4958",
+          "language": null,
+          "raw": "Dr. M. KASI PRASAD 4958"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": null,
+        "courseName": "Foreign Language Proficiency",
+        "shortName": "FLP",
+        "faculty": {
+          "name": "NEHA PATHAK",
+          "empId": "9370",
+          "language": "KOREAN",
+          "raw": "NEHA PATHAK-9370(KOREAN)"
+        },
+        "secondaryFaculty": null
+      }
+    ]
+  },
+  {
+    "id": "reg-cse-hostel-S-31",
+    "section": "S-31",
+    "program": "Regular",
+    "applicableBranches": [
+      "CSE",
+      "AI&DS",
+      "CS&IT",
+      "ECE"
+    ],
+    "branchLabel": "CSE, AI&DS, CS&IT, ECE",
+    "studentType": "Hosteler",
+    "trimester": "Trimester-02",
+    "academicYear": "2026-27",
+    "sourcePdf": "teacher_9a93425f.pdf",
+    "courses": [
+      {
+        "courseCode": "26SC1203",
+        "courseName": "Data Structures & Algorithms-1",
+        "shortName": "DSA-1",
+        "faculty": {
+          "name": "Mr. K Chiranjeevi",
+          "empId": "9054",
+          "language": null,
+          "raw": "Mr. K Chiranjeevi-9054"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26MT1202",
+        "courseName": "Mathematics for AI",
+        "shortName": "MTAI",
+        "faculty": {
+          "name": "DR ANKITA TIWARI",
+          "empId": "5149",
+          "language": null,
+          "raw": "DR ANKITA TIWARI-5149"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26UC1204",
+        "courseName": "Communication Skills For Engineers",
+        "shortName": "CSFE",
+        "faculty": {
+          "name": "Dr N.Sethunarayanan",
+          "empId": "8413",
+          "language": null,
+          "raw": "Dr N.Sethunarayanan-8413"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26EC1202",
+        "courseName": "Digital Design & Computer Architecture",
+        "shortName": "DDCA",
+        "faculty": {
+          "name": "Dr. B. VENKATA SAI SAILAJA",
+          "empId": "8109",
+          "language": null,
+          "raw": "Dr. B. VENKATA SAI SAILAJA 8109"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": null,
+        "courseName": "Foreign Language Proficiency",
+        "shortName": "FLP",
+        "faculty": {
+          "name": "IRFAN MOHAMMAD",
+          "empId": "8594",
+          "language": "Japanese (PDF: JAPANEES)",
+          "raw": "IRFAN MOHAMMAD-8594(JAPANEES)"
+        },
+        "secondaryFaculty": null
+      }
+    ]
+  },
+  {
+    "id": "reg-cse-hostel-S-32",
+    "section": "S-32",
+    "program": "Regular",
+    "applicableBranches": [
+      "CSE",
+      "AI&DS",
+      "CS&IT",
+      "ECE"
+    ],
+    "branchLabel": "CSE, AI&DS, CS&IT, ECE",
+    "studentType": "Hosteler",
+    "trimester": "Trimester-02",
+    "academicYear": "2026-27",
+    "sourcePdf": "teacher_9a93425f.pdf",
+    "courses": [
+      {
+        "courseCode": "26SC1203",
+        "courseName": "Data Structures & Algorithms-1",
+        "shortName": "DSA-1",
+        "faculty": {
+          "name": "Mr. P. Ravi Kumar",
+          "empId": "7939",
+          "language": null,
+          "raw": "Mr. P. Ravi Kumar-7939"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26MT1202",
+        "courseName": "Mathematics for AI",
+        "shortName": "MTAI",
+        "faculty": {
+          "name": "DR S. SUNITHA DEVI",
+          "empId": "8670",
+          "language": null,
+          "raw": "DR S. SUNITHA DEVI-8670"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26UC1204",
+        "courseName": "Communication Skills For Engineers",
+        "shortName": "CSFE",
+        "faculty": {
+          "name": "Dr. Ganpath Sadhu Bansode",
+          "empId": "7303",
+          "language": null,
+          "raw": "Dr. Ganpath Sadhu Bansode-7303"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26EC1202",
+        "courseName": "Digital Design & Computer Architecture",
+        "shortName": "DDCA",
+        "faculty": {
+          "name": "Dr. KRISHNA MOHAN",
+          "empId": "9653",
+          "language": null,
+          "raw": "Dr. KRISHNA MOHAN 9653"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": null,
+        "courseName": "Foreign Language Proficiency",
+        "shortName": "FLP",
+        "faculty": {
+          "name": "RAVI RANJAN",
+          "empId": "9302",
+          "language": "Japanese (PDF: JAPANEES)",
+          "raw": "RAVI RANJAN-9302(JAPANEES)"
+        },
+        "secondaryFaculty": null
+      }
+    ]
+  },
+  {
+    "id": "reg-cse-hostel-S-33",
+    "section": "S-33",
+    "program": "Regular",
+    "applicableBranches": [
+      "CSE",
+      "AI&DS",
+      "CS&IT",
+      "ECE"
+    ],
+    "branchLabel": "CSE, AI&DS, CS&IT, ECE",
+    "studentType": "Hosteler",
+    "trimester": "Trimester-02",
+    "academicYear": "2026-27",
+    "sourcePdf": "teacher_9a93425f.pdf",
+    "courses": [
+      {
+        "courseCode": "26SC1203",
+        "courseName": "Data Structures & Algorithms-1",
+        "shortName": "DSA-1",
+        "faculty": {
+          "name": "Dr. Alangudi Balaji",
+          "empId": "7324",
+          "language": null,
+          "raw": "Dr. Alangudi Balaji-7324"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26MT1202",
+        "courseName": "Mathematics for AI",
+        "shortName": "MTAI",
+        "faculty": {
+          "name": "DR T. SRINIVASA RAO",
+          "empId": "1343",
+          "language": null,
+          "raw": "DR T. SRINIVASA RAO-1343"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26UC1204",
+        "courseName": "Communication Skills For Engineers",
+        "shortName": "CSFE",
+        "faculty": {
+          "name": "Dr Dhanyamol C.T",
+          "empId": "8239",
+          "language": null,
+          "raw": "Dr Dhanyamol C.T-8239"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26EC1202",
+        "courseName": "Digital Design & Computer Architecture",
+        "shortName": "DDCA",
+        "faculty": {
+          "name": "Dr. S KUMAR SWAIN",
+          "empId": "9647",
+          "language": null,
+          "raw": "Dr. S KUMAR SWAIN (9647)"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": null,
+        "courseName": "Foreign Language Proficiency",
+        "shortName": "FLP",
+        "faculty": {
+          "name": "JYOTHIKA SHARMA",
+          "empId": "9543",
+          "language": "Japanese (PDF: JAPANEES)",
+          "raw": "JYOTHIKA SHARMA-9543(JAPANEES)"
+        },
+        "secondaryFaculty": null
+      }
+    ]
+  },
+  {
+    "id": "reg-cse-hostel-S-34",
+    "section": "S-34",
+    "program": "Regular",
+    "applicableBranches": [
+      "CSE",
+      "AI&DS",
+      "CS&IT",
+      "ECE"
+    ],
+    "branchLabel": "CSE, AI&DS, CS&IT, ECE",
+    "studentType": "Hosteler",
+    "trimester": "Trimester-02",
+    "academicYear": "2026-27",
+    "sourcePdf": "teacher_9a93425f.pdf",
+    "courses": [
+      {
+        "courseCode": "26SC1203",
+        "courseName": "Data Structures & Algorithms-1",
+        "shortName": "DSA-1",
+        "faculty": {
+          "name": "Mr. B.Surendra Babu",
+          "empId": "7979",
+          "language": null,
+          "raw": "Mr. B.Surendra Babu-7979"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26MT1202",
+        "courseName": "Mathematics for AI",
+        "shortName": "MTAI",
+        "faculty": {
+          "name": "DR R. LEELAVATHI",
+          "empId": "8623",
+          "language": null,
+          "raw": "DR R. LEELAVATHI-8623"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26UC1204",
+        "courseName": "Communication Skills For Engineers",
+        "shortName": "CSFE",
+        "faculty": {
+          "name": "Dr.M.Madhusudhan Rao",
+          "empId": "5502",
+          "language": null,
+          "raw": "Dr.M.Madhusudhan Rao-5502"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26EC1202",
+        "courseName": "Digital Design & Computer Architecture",
+        "shortName": "DDCA",
+        "faculty": {
+          "name": "DR. PRATAP DAKHU",
+          "empId": "9696",
+          "language": null,
+          "raw": "DR. PRATAP DAKHU 9696"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": null,
+        "courseName": "Foreign Language Proficiency",
+        "shortName": "FLP",
+        "faculty": {
+          "name": "NEHA PATHAK",
+          "empId": "9370",
+          "language": "KOREAN",
+          "raw": "NEHA PATHAK-9370(KOREAN)"
+        },
+        "secondaryFaculty": null
+      }
+    ]
+  },
+  {
+    "id": "reg-cse-hostel-S-35",
+    "section": "S-35",
+    "program": "Regular",
+    "applicableBranches": [
+      "CSE",
+      "AI&DS",
+      "CS&IT",
+      "ECE"
+    ],
+    "branchLabel": "CSE, AI&DS, CS&IT, ECE",
+    "studentType": "Hosteler",
+    "trimester": "Trimester-02",
+    "academicYear": "2026-27",
+    "sourcePdf": "teacher_9a93425f.pdf",
+    "courses": [
+      {
+        "courseCode": "26SC1203",
+        "courseName": "Data Structures & Algorithms-1",
+        "shortName": "DSA-1",
+        "faculty": {
+          "name": "Dr. MK. Prakash",
+          "empId": "9256",
+          "language": null,
+          "raw": "Dr. MK. Prakash-9256"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26MT1202",
+        "courseName": "Mathematics for AI",
+        "shortName": "MTAI",
+        "faculty": {
+          "name": "DR AMIT KUMAR",
+          "empId": "9506",
+          "language": null,
+          "raw": "DR AMIT KUMAR-9506"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26UC1204",
+        "courseName": "Communication Skills For Engineers",
+        "shortName": "CSFE",
+        "faculty": {
+          "name": "Dr.E.S.Sharmila Sigamany",
+          "empId": "6918",
+          "language": null,
+          "raw": "Dr.E.S.Sharmila Sigamany-6918"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26EC1202",
+        "courseName": "Digital Design & Computer Architecture",
+        "shortName": "DDCA",
+        "faculty": {
+          "name": "DR. M. RAVI KUMAR",
+          "empId": "9824",
+          "language": null,
+          "raw": "DR. M. RAVI KUMAR 9824"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": null,
+        "courseName": "Foreign Language Proficiency",
+        "shortName": "FLP",
+        "faculty": {
+          "name": "IRFAN MOHAMMAD",
+          "empId": "8594",
+          "language": "Japanese (PDF: JAPANEES)",
+          "raw": "IRFAN MOHAMMAD-8594(JAPANEES)"
+        },
+        "secondaryFaculty": null
+      }
+    ]
+  },
+  {
+    "id": "reg-cse-hostel-S-36",
+    "section": "S-36",
+    "program": "Regular",
+    "applicableBranches": [
+      "CSE",
+      "AI&DS",
+      "CS&IT",
+      "ECE"
+    ],
+    "branchLabel": "CSE, AI&DS, CS&IT, ECE",
+    "studentType": "Hosteler",
+    "trimester": "Trimester-02",
+    "academicYear": "2026-27",
+    "sourcePdf": "teacher_9a93425f.pdf",
+    "courses": [
+      {
+        "courseCode": "26SC1203",
+        "courseName": "Data Structures & Algorithms-1",
+        "shortName": "DSA-1",
+        "faculty": {
+          "name": "Ms. A Smitha Kranthi",
+          "empId": "7727",
+          "language": null,
+          "raw": "Ms. A Smitha Kranthi-7727"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26MT1202",
+        "courseName": "Mathematics for AI",
+        "shortName": "MTAI",
+        "faculty": {
+          "name": "DR B. SRINIVASA KUMAR",
+          "empId": "1567",
+          "language": null,
+          "raw": "DR B. SRINIVASA KUMAR-1567"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26UC1204",
+        "courseName": "Communication Skills For Engineers",
+        "shortName": "CSFE",
+        "faculty": {
+          "name": "Dr.B.Rajesh Kumar",
+          "empId": "6677",
+          "language": null,
+          "raw": "Dr.B.Rajesh Kumar-6677"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26EC1202",
+        "courseName": "Digital Design & Computer Architecture",
+        "shortName": "DDCA",
+        "faculty": {
+          "name": "DR. R.VENKATESWARLU",
+          "empId": "9682",
+          "language": null,
+          "raw": "DR. R.VENKATESWARLU 9682"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": null,
+        "courseName": "Foreign Language Proficiency",
+        "shortName": "FLP",
+        "faculty": {
+          "name": "RAVI RANJAN",
+          "empId": "9302",
+          "language": "Japanese (PDF: JAPANEES)",
+          "raw": "RAVI RANJAN-9302(JAPANEES)"
+        },
+        "secondaryFaculty": null
+      }
+    ]
+  },
+  {
+    "id": "reg-cse-hostel-S-37",
+    "section": "S-37",
+    "program": "Regular",
+    "applicableBranches": [
+      "CSE",
+      "AI&DS",
+      "CS&IT",
+      "ECE"
+    ],
+    "branchLabel": "CSE, AI&DS, CS&IT, ECE",
+    "studentType": "Hosteler",
+    "trimester": "Trimester-02",
+    "academicYear": "2026-27",
+    "sourcePdf": "teacher_9a93425f.pdf",
+    "courses": [
+      {
+        "courseCode": "26SC1203",
+        "courseName": "Data Structures & Algorithms-1",
+        "shortName": "DSA-1",
+        "faculty": {
+          "name": "Ms. D Manasa",
+          "empId": "7730",
+          "language": null,
+          "raw": "Ms. D Manasa -7730"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26MT1202",
+        "courseName": "Mathematics for AI",
+        "shortName": "MTAI",
+        "faculty": {
+          "name": "DR R. LEELAVATHI",
+          "empId": "8623",
+          "language": null,
+          "raw": "DR R. LEELAVATHI-8623"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26UC1204",
+        "courseName": "Communication Skills For Engineers",
+        "shortName": "CSFE",
+        "faculty": {
+          "name": "Dr.M.Suresh",
+          "empId": "5124",
+          "language": null,
+          "raw": "Dr.M.Suresh-5124"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26EC1202",
+        "courseName": "Digital Design & Computer Architecture",
+        "shortName": "DDCA",
+        "faculty": {
+          "name": "Dr. S KUMAR SWAIN",
+          "empId": "9647",
+          "language": null,
+          "raw": "Dr. S KUMAR SWAIN (9647)"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": null,
+        "courseName": "Foreign Language Proficiency",
+        "shortName": "FLP",
+        "faculty": {
+          "name": "MD SALMAN",
+          "empId": "7955",
+          "language": "Japanese (PDF: JAPANEES)",
+          "raw": "MD SALMAN-7955(JAPANEES)"
+        },
+        "secondaryFaculty": null
+      }
+    ]
+  },
+  {
+    "id": "reg-cse-hostel-S-38",
+    "section": "S-38",
+    "program": "Regular",
+    "applicableBranches": [
+      "CSE",
+      "AI&DS",
+      "CS&IT",
+      "ECE"
+    ],
+    "branchLabel": "CSE, AI&DS, CS&IT, ECE",
+    "studentType": "Hosteler",
+    "trimester": "Trimester-02",
+    "academicYear": "2026-27",
+    "sourcePdf": "teacher_9a93425f.pdf",
+    "courses": [
+      {
+        "courseCode": "26SC1203",
+        "courseName": "Data Structures & Algorithms-1",
+        "shortName": "DSA-1",
+        "faculty": {
+          "name": "Mr. Komatigunta Nagaraju",
+          "empId": "8107",
+          "language": null,
+          "raw": "Mr. Komatigunta Nagaraju-8107"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26MT1202",
+        "courseName": "Mathematics for AI",
+        "shortName": "MTAI",
+        "faculty": {
+          "name": "DR A. SUHASINI",
+          "empId": "9819",
+          "language": null,
+          "raw": "DR A. SUHASINI-9819"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26UC1204",
+        "courseName": "Communication Skills For Engineers",
+        "shortName": "CSFE",
+        "faculty": {
+          "name": "Dr.M.Madhusudhan Ra0",
+          "empId": "5502",
+          "language": null,
+          "raw": "Dr.M.Madhusudhan Ra0-5502"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26EC1202",
+        "courseName": "Digital Design & Computer Architecture",
+        "shortName": "DDCA",
+        "faculty": {
+          "name": "DR. PRATAP DAKHU",
+          "empId": "9696",
+          "language": null,
+          "raw": "DR. PRATAP DAKHU 9696"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": null,
+        "courseName": "Foreign Language Proficiency",
+        "shortName": "FLP",
+        "faculty": {
+          "name": "ASWIN CHANDRA",
+          "empId": "10020",
+          "language": "Japanese (PDF: JAPANEES)",
+          "raw": "ASWIN CHANDRA-10020(JAPANEES)"
+        },
+        "secondaryFaculty": null
+      }
+    ]
+  },
+  {
+    "id": "reg-cse-hostel-S-39",
+    "section": "S-39",
+    "program": "Regular",
+    "applicableBranches": [
+      "CSE",
+      "AI&DS",
+      "CS&IT",
+      "ECE"
+    ],
+    "branchLabel": "CSE, AI&DS, CS&IT, ECE",
+    "studentType": "Hosteler",
+    "trimester": "Trimester-02",
+    "academicYear": "2026-27",
+    "sourcePdf": "teacher_9a93425f.pdf",
+    "courses": [
+      {
+        "courseCode": "26SC1203",
+        "courseName": "Data Structures & Algorithms-1",
+        "shortName": "DSA-1",
+        "faculty": {
+          "name": "Ms. V. Lalitha",
+          "empId": "7823",
+          "language": null,
+          "raw": "Ms. V. Lalitha-7823"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26MT1202",
+        "courseName": "Mathematics for AI",
+        "shortName": "MTAI",
+        "faculty": {
+          "name": "DR B.V. APPARAO",
+          "empId": "1779",
+          "language": null,
+          "raw": "DR B.V. APPARAO-1779"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26UC1204",
+        "courseName": "Communication Skills For Engineers",
+        "shortName": "CSFE",
+        "faculty": {
+          "name": "Dr. D.Surendra",
+          "empId": "4379",
+          "language": null,
+          "raw": "Dr. D.Surendra-4379"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26EC1202",
+        "courseName": "Digital Design & Computer Architecture",
+        "shortName": "DDCA",
+        "faculty": {
+          "name": "DR. M. RAVI KUMAR",
+          "empId": "9824",
+          "language": null,
+          "raw": "DR. M. RAVI KUMAR 9824"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": null,
+        "courseName": "Foreign Language Proficiency",
+        "shortName": "FLP",
+        "faculty": {
+          "name": "VASIM AKRAM",
+          "empId": "9272",
+          "language": "Japanese (PDF: JAPANEES)",
+          "raw": "VASIM AKRAM- 9272(JAPANEES)"
+        },
+        "secondaryFaculty": null
+      }
+    ]
+  },
+  {
+    "id": "reg-cse-hostel-S-40",
+    "section": "S-40",
+    "program": "Regular",
+    "applicableBranches": [
+      "CSE",
+      "AI&DS",
+      "CS&IT",
+      "ECE"
+    ],
+    "branchLabel": "CSE, AI&DS, CS&IT, ECE",
+    "studentType": "Hosteler",
+    "trimester": "Trimester-02",
+    "academicYear": "2026-27",
+    "sourcePdf": "teacher_9a93425f.pdf",
+    "courses": [
+      {
+        "courseCode": "26SC1203",
+        "courseName": "Data Structures & Algorithms-1",
+        "shortName": "DSA-1",
+        "faculty": {
+          "name": "Dr. ASALG Gopal Guptha",
+          "empId": "4334",
+          "language": null,
+          "raw": "Dr. ASALG Gopal Guptha-4334"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26MT1202",
+        "courseName": "Mathematics for AI",
+        "shortName": "MTAI",
+        "faculty": {
+          "name": "DR TSR-2",
+          "empId": "1509",
+          "language": null,
+          "raw": "DR TSR-2-1509"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26UC1204",
+        "courseName": "Communication Skills For Engineers",
+        "shortName": "CSFE",
+        "faculty": {
+          "name": "Dr .T. S. Rajeshwari",
+          "empId": "4624",
+          "language": null,
+          "raw": "Dr .T. S. Rajeshwari -4624"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26EC1202",
+        "courseName": "Digital Design & Computer Architecture",
+        "shortName": "DDCA",
+        "faculty": {
+          "name": "DR. R.VENKATESWARLU",
+          "empId": "9682",
+          "language": null,
+          "raw": "DR. R.VENKATESWARLU 9682"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": null,
+        "courseName": "Foreign Language Proficiency",
+        "shortName": "FLP",
+        "faculty": {
+          "name": "SK. ANAND",
+          "empId": "10017",
+          "language": "KOREAN",
+          "raw": "SK. ANAND-10017(KOREAN)"
+        },
+        "secondaryFaculty": null
+      }
+    ]
+  },
+  {
+    "id": "reg-eee-iot-S-21",
+    "section": "S-21",
+    "program": "Regular",
+    "applicableBranches": [
+      "EEE",
+      "IoT"
+    ],
+    "branchLabel": "EEE & IoT",
+    "studentType": "All",
+    "trimester": "Trimester-02",
+    "academicYear": "2026-27",
+    "sourcePdf": "teacher_5_2303d5a4.pdf",
+    "courses": [
+      {
+        "courseCode": "26SC1203",
+        "courseName": "Data Structures & Algorithms-1",
+        "shortName": "DSA-1",
+        "faculty": {
+          "name": "Dr. U.Haritha",
+          "empId": "4697",
+          "language": null,
+          "raw": "Dr. U.Haritha-4697"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26MT1202",
+        "courseName": "Mathematics for AI",
+        "shortName": "MTAI",
+        "faculty": {
+          "name": "DR S.V. SUBRAHMANYAM",
+          "empId": "2841",
+          "language": null,
+          "raw": "DR S.V. SUBRAHMANYAM-2841"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26UC1204",
+        "courseName": "Communication Skills For Engineers",
+        "shortName": "CSFE",
+        "faculty": {
+          "name": "Dr.B.Rajesh Kumar",
+          "empId": "6677",
+          "language": null,
+          "raw": "Dr.B.Rajesh Kumar-6677"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26EC1202",
+        "courseName": "Digital Design & Computer Architecture",
+        "shortName": "DDCA",
+        "faculty": {
+          "name": "DR. KALI VARA PRASAD",
+          "empId": "2484",
+          "language": null,
+          "raw": "DR. KALI VARA PRASAD 2484"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": null,
+        "courseName": "Foreign Language Proficiency",
+        "shortName": "FLP",
+        "faculty": {
+          "name": "MD SALMAN",
+          "empId": "7955",
+          "language": "Japanese (PDF: JAPANEES)",
+          "raw": "MD SALMAN-7955(JAPANEES)"
+        },
+        "secondaryFaculty": null
+      }
+    ]
+  },
+  {
+    "id": "reg-eee-iot-S-22",
+    "section": "S-22",
+    "program": "Regular",
+    "applicableBranches": [
+      "EEE",
+      "IoT"
+    ],
+    "branchLabel": "EEE & IoT",
+    "studentType": "All",
+    "trimester": "Trimester-02",
+    "academicYear": "2026-27",
+    "sourcePdf": "teacher_5_2303d5a4.pdf",
+    "courses": [
+      {
+        "courseCode": "26SC1203",
+        "courseName": "Data Structures & Algorithms-1",
+        "shortName": "DSA-1",
+        "faculty": {
+          "name": "Ms.M.Manjusha",
+          "empId": "7680",
+          "language": null,
+          "raw": "Ms.M.Manjusha-7680"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26MT1202",
+        "courseName": "Mathematics for AI",
+        "shortName": "MTAI",
+        "faculty": {
+          "name": "DR S. MD. IBRAHIM",
+          "empId": "7355",
+          "language": null,
+          "raw": "DR S. MD. IBRAHIM -7355"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26UC1204",
+        "courseName": "Communication Skills For Engineers",
+        "shortName": "CSFE",
+        "faculty": {
+          "name": "Dr. D.Surendra",
+          "empId": "4379",
+          "language": null,
+          "raw": "Dr. D.Surendra-4379"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26EC1202",
+        "courseName": "Digital Design & Computer Architecture",
+        "shortName": "DDCA",
+        "faculty": {
+          "name": "Dr.BTP MADHAV",
+          "empId": "1737",
+          "language": null,
+          "raw": "Dr.BTP MADHAV 1737"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": null,
+        "courseName": "Foreign Language Proficiency",
+        "shortName": "FLP",
+        "faculty": {
+          "name": "ASWIN CHANDRA",
+          "empId": "10020",
+          "language": "Japanese (PDF: JAPANEES)",
+          "raw": "ASWIN CHANDRA-10020(JAPANEES)"
+        },
+        "secondaryFaculty": null
+      }
+    ]
+  },
+  {
+    "id": "reg-eee-iot-S-23",
+    "section": "S-23",
+    "program": "Regular",
+    "applicableBranches": [
+      "EEE",
+      "IoT"
+    ],
+    "branchLabel": "EEE & IoT",
+    "studentType": "All",
+    "trimester": "Trimester-02",
+    "academicYear": "2026-27",
+    "sourcePdf": "teacher_5_2303d5a4.pdf",
+    "courses": [
+      {
+        "courseCode": "26SC1203",
+        "courseName": "Data Structures & Algorithms-1",
+        "shortName": "DSA-1",
+        "faculty": {
+          "name": "Mr. E. Sai Krishna",
+          "empId": "8345",
+          "language": null,
+          "raw": "Mr. E. Sai Krishna-8345"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26MT1202",
+        "courseName": "Mathematics for AI",
+        "shortName": "MTAI",
+        "faculty": {
+          "name": "DR T. ESWARLAL",
+          "empId": "3035",
+          "language": null,
+          "raw": "DR T. ESWARLAL-3035"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26UC1204",
+        "courseName": "Communication Skills For Engineers",
+        "shortName": "CSFE",
+        "faculty": {
+          "name": "Dr A.Rama Devi",
+          "empId": "6058",
+          "language": null,
+          "raw": "Dr A.Rama Devi-6058"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26EC1202",
+        "courseName": "Digital Design & Computer Architecture",
+        "shortName": "DDCA",
+        "faculty": {
+          "name": "Dr. M V D PRASAD",
+          "empId": "2812",
+          "language": null,
+          "raw": "Dr. M V D PRASAD 2812"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": null,
+        "courseName": "Foreign Language Proficiency",
+        "shortName": "FLP",
+        "faculty": {
+          "name": "SK. ANAND",
+          "empId": "10017",
+          "language": "KOREAN",
+          "raw": "SK. ANAND-10017(KOREAN)"
+        },
+        "secondaryFaculty": null
+      }
+    ]
+  },
+  {
+    "id": "reg-bt-S-41",
+    "section": "S-41",
+    "program": "Regular",
+    "applicableBranches": [
+      "BT"
+    ],
+    "branchLabel": "BT",
+    "studentType": "All",
+    "trimester": "Trimester-02",
+    "academicYear": "2026-27",
+    "sourcePdf": "teacher_4_28a3e945.pdf",
+    "courses": [
+      {
+        "courseCode": "26SC1203",
+        "courseName": "Data Structures & Algorithms-1",
+        "shortName": "DSA-1",
+        "faculty": {
+          "name": "Ms. Ushasree Linginedi",
+          "empId": "7778",
+          "language": null,
+          "raw": "Ms. Ushasree Linginedi -7778"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26MT1202",
+        "courseName": "Mathematics for AI",
+        "shortName": "MTAI",
+        "faculty": {
+          "name": "DR ANKITA TIWARI",
+          "empId": "5149",
+          "language": null,
+          "raw": "DR ANKITA TIWARI-5149"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26UC1204",
+        "courseName": "Communication Skills For Engineers",
+        "shortName": "CSFE",
+        "faculty": {
+          "name": "Dr. R. Kumara Swamy",
+          "empId": "4280",
+          "language": null,
+          "raw": "Dr. R. Kumara Swamy-4280"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26BT1101",
+        "courseName": "Cell Biology & Molecular Foundations",
+        "shortName": "CBMF",
+        "faculty": {
+          "name": "Dr.Md Arifullah",
+          "empId": "9253",
+          "language": null,
+          "raw": "Dr.Md Arifullah-9253"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": null,
+        "courseName": "Foreign Language Proficiency",
+        "shortName": "FLP",
+        "faculty": {
+          "name": "AHMAD",
+          "empId": "9991",
+          "language": "GERMAN",
+          "raw": "AHMAD-9991(GERMAN)"
+        },
+        "secondaryFaculty": null
+      }
+    ]
+  },
+  {
+    "id": "reg-bt-S-42",
+    "section": "S-42",
+    "program": "Regular",
+    "applicableBranches": [
+      "BT"
+    ],
+    "branchLabel": "BT",
+    "studentType": "All",
+    "trimester": "Trimester-02",
+    "academicYear": "2026-27",
+    "sourcePdf": "teacher_4_28a3e945.pdf",
+    "courses": [
+      {
+        "courseCode": "26SC1203",
+        "courseName": "Data Structures & Algorithms-1",
+        "shortName": "DSA-1",
+        "faculty": {
+          "name": "Ms. Ch.Lavanya",
+          "empId": "7106",
+          "language": null,
+          "raw": "Ms. Ch.Lavanya-7106"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26MT1202",
+        "courseName": "Mathematics for AI",
+        "shortName": "MTAI",
+        "faculty": {
+          "name": "DR S. SUNITHA DEVI",
+          "empId": "8670",
+          "language": null,
+          "raw": "DR S. SUNITHA DEVI-8670"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26UC1204",
+        "courseName": "Communication Skills For Engineers",
+        "shortName": "CSFE",
+        "faculty": {
+          "name": "Dr.S.Farhad",
+          "empId": "6672",
+          "language": null,
+          "raw": "Dr.S.Farhad-6672"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26BT1101",
+        "courseName": "Cell Biology & Molecular Foundations",
+        "shortName": "CBMF",
+        "faculty": {
+          "name": "Dr.M.Nageswara Rao",
+          "empId": "9279",
+          "language": null,
+          "raw": "Dr.M.Nageswara Rao-9279"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": null,
+        "courseName": "Foreign Language Proficiency",
+        "shortName": "FLP",
+        "faculty": {
+          "name": "RAVI RANJAN",
+          "empId": "9302",
+          "language": "Japanese (PDF: JAPANEES)",
+          "raw": "RAVI RANJAN-9302(JAPANEES)"
+        },
+        "secondaryFaculty": null
+      }
+    ]
+  },
+  {
+    "id": "reg-ce-S-44",
+    "section": "S-44",
+    "program": "Regular",
+    "applicableBranches": [
+      "CE"
+    ],
+    "branchLabel": "CE",
+    "studentType": "All",
+    "trimester": "Trimester-02",
+    "academicYear": "2026-27",
+    "sourcePdf": "teacher3_f5c75fda.pdf",
+    "courses": [
+      {
+        "courseCode": "26SC1203",
+        "courseName": "Data Structures & Algorithms-1",
+        "shortName": "DSA-1",
+        "faculty": {
+          "name": "Dr.M.Venkateswarlu",
+          "empId": "10190",
+          "language": null,
+          "raw": "Dr.M.Venkateswarlu -10190"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26MT1202",
+        "courseName": "Mathematics for AI",
+        "shortName": "MTAI",
+        "faculty": {
+          "name": "DR SHILPEE",
+          "empId": "9603",
+          "language": null,
+          "raw": "DR SHILPEE-9603"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26UC1204",
+        "courseName": "Communication Skills For Engineers",
+        "shortName": "CSFE",
+        "faculty": {
+          "name": "Dr N.Sethunarayanan",
+          "empId": "8413",
+          "language": null,
+          "raw": "Dr N.Sethunarayanan-8413"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26ME1202",
+        "courseName": "Engineering Mechanics",
+        "shortName": "ENME",
+        "faculty": {
+          "name": "Dr.Atul Bhattad",
+          "empId": "6072",
+          "language": null,
+          "raw": "Dr.Atul Bhattad-6072"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26ME1101",
+        "courseName": "Civil Engineering Workshop",
+        "shortName": "CEWS",
+        "faculty": {
+          "name": "Dr.Brahma chari",
+          "empId": "4502",
+          "language": null,
+          "raw": "Dr.Brahma chari-4502"
+        },
+        "secondaryFaculty": null
+      }
+    ]
+  },
+  {
+    "id": "hon-cse-day-S-01",
+    "section": "S-01",
+    "program": "Honors",
+    "applicableBranches": [
+      "CSE",
+      "AI&DS",
+      "CS&IT"
+    ],
+    "branchLabel": "CSE, AI&DS, CS&IT",
+    "studentType": "Day Scholars",
+    "trimester": "Trimester-02",
+    "academicYear": "2026-27",
+    "sourcePdf": "t9_94010a65.pdf",
+    "courses": [
+      {
+        "courseCode": "26SC1203E",
+        "courseName": "Data Structures & Algorithms-1",
+        "shortName": "DSA-1",
+        "faculty": {
+          "name": "Dr. V.PremaLatha",
+          "empId": "4028",
+          "language": null,
+          "raw": "Dr. V.PremaLatha-4028"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26EC1101E",
+        "courseName": "Fundamental of IOT & Sensors",
+        "shortName": "FOIS",
+        "faculty": {
+          "name": "Dr. A.Chandra sekhara Sastry",
+          "empId": "3388",
+          "language": null,
+          "raw": "Dr. A.Chandra sekhara Sastry-3388"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26MT1202E",
+        "courseName": "Mathematics for AI",
+        "shortName": "MTAI",
+        "faculty": {
+          "name": "Dr D SATISH KUMAR",
+          "empId": "2999",
+          "language": null,
+          "raw": "Dr D SATISH KUMAR -2999"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26UC1204E",
+        "courseName": "Communication Skills For Engineers",
+        "shortName": "CSFE",
+        "faculty": {
+          "name": "Dr.K.Vishnu Divya",
+          "empId": "2746",
+          "language": null,
+          "raw": "Dr.K.Vishnu Divya -2746"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26SC1204E",
+        "courseName": "Full Stack Development - Front End Framework",
+        "shortName": "FSFE",
+        "faculty": {
+          "name": "Dr. S. SRITHAR (CC)",
+          "empId": "6684",
+          "language": null,
+          "raw": "Dr. S. SRITHAR (CC)6684"
+        },
+        "secondaryFaculty": null
+      }
+    ]
+  },
+  {
+    "id": "hon-cse-day-S-02",
+    "section": "S-02",
+    "program": "Honors",
+    "applicableBranches": [
+      "CSE",
+      "AI&DS",
+      "CS&IT"
+    ],
+    "branchLabel": "CSE, AI&DS, CS&IT",
+    "studentType": "Day Scholars",
+    "trimester": "Trimester-02",
+    "academicYear": "2026-27",
+    "sourcePdf": "t9_94010a65.pdf",
+    "courses": [
+      {
+        "courseCode": "26SC1203E",
+        "courseName": "Data Structures & Algorithms-1",
+        "shortName": "DSA-1",
+        "faculty": {
+          "name": "Ms. T.Yamini",
+          "empId": "6017",
+          "language": null,
+          "raw": "Ms. T.Yamini-6017"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26EC1101E",
+        "courseName": "Fundamental of IOT & Sensors",
+        "shortName": "FOIS",
+        "faculty": {
+          "name": "Dr.MLN NAIDU",
+          "empId": "8503",
+          "language": null,
+          "raw": "Dr.MLN NAIDU-8503"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26MT1202E",
+        "courseName": "Mathematics for AI",
+        "shortName": "MTAI",
+        "faculty": {
+          "name": "Dr N SRIMANNARAYANA",
+          "empId": "4351",
+          "language": null,
+          "raw": "Dr N SRIMANNARAYANA-4351"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26UC1204E",
+        "courseName": "Communication Skills For Engineers",
+        "shortName": "CSFE",
+        "faculty": {
+          "name": "Dr.K.B.Glory",
+          "empId": "3564",
+          "language": null,
+          "raw": "Dr.K.B.Glory-3564"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26SC1204E",
+        "courseName": "Full Stack Development - Front End Framework",
+        "shortName": "FSFE",
+        "faculty": {
+          "name": "Dr.SAJJA TULASI KRISHNA",
+          "empId": "7122",
+          "language": null,
+          "raw": "Dr.SAJJA TULASI KRISHNA7122"
+        },
+        "secondaryFaculty": null
+      }
+    ]
+  },
+  {
+    "id": "hon-cse-day-S-03",
+    "section": "S-03",
+    "program": "Honors",
+    "applicableBranches": [
+      "CSE",
+      "AI&DS",
+      "CS&IT"
+    ],
+    "branchLabel": "CSE, AI&DS, CS&IT",
+    "studentType": "Day Scholars",
+    "trimester": "Trimester-02",
+    "academicYear": "2026-27",
+    "sourcePdf": "t9_94010a65.pdf",
+    "courses": [
+      {
+        "courseCode": "26SC1203E",
+        "courseName": "Data Structures & Algorithms-1",
+        "shortName": "DSA-1",
+        "faculty": {
+          "name": "Mr. K Sai Sandeep",
+          "empId": "7808",
+          "language": null,
+          "raw": "Mr. K Sai Sandeep-7808"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26EC1101E",
+        "courseName": "Fundamental of IOT & Sensors",
+        "shortName": "FOIS",
+        "faculty": {
+          "name": "Mr NAMGIRI SURESH",
+          "empId": "2389",
+          "language": null,
+          "raw": "Mr NAMGIRI SURESH 2389"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26MT1202E",
+        "courseName": "Mathematics for AI",
+        "shortName": "MTAI",
+        "faculty": {
+          "name": "Dr W SRIDHAR",
+          "empId": "3906",
+          "language": null,
+          "raw": "Dr W SRIDHAR-3906"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26UC1204E",
+        "courseName": "Communication Skills For Engineers",
+        "shortName": "CSFE",
+        "faculty": {
+          "name": "Dr.M.Raja Ambethkar",
+          "empId": "2040",
+          "language": null,
+          "raw": "Dr.M.Raja Ambethkar-2040"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26SC1204E",
+        "courseName": "Full Stack Development - Front End Framework",
+        "shortName": "FSFE",
+        "faculty": {
+          "name": "Mr. Nichenametla Rajesh",
+          "empId": "3908",
+          "language": null,
+          "raw": "Mr. Nichenametla Rajesh3908"
+        },
+        "secondaryFaculty": null
+      }
+    ]
+  },
+  {
+    "id": "hon-cse-day-S-04",
+    "section": "S-04",
+    "program": "Honors",
+    "applicableBranches": [
+      "CSE",
+      "AI&DS",
+      "CS&IT"
+    ],
+    "branchLabel": "CSE, AI&DS, CS&IT",
+    "studentType": "Day Scholars",
+    "trimester": "Trimester-02",
+    "academicYear": "2026-27",
+    "sourcePdf": "t9_94010a65.pdf",
+    "courses": [
+      {
+        "courseCode": "26SC1203E",
+        "courseName": "Data Structures & Algorithms-1",
+        "shortName": "DSA-1",
+        "faculty": {
+          "name": "Mr.Akshith Nag. V",
+          "empId": "10032",
+          "language": null,
+          "raw": "Mr.Akshith Nag. V-10032"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26EC1101E",
+        "courseName": "Fundamental of IOT & Sensors",
+        "shortName": "FOIS",
+        "faculty": {
+          "name": "Dr SRINIVASA RAO ALLURI",
+          "empId": "8402",
+          "language": null,
+          "raw": "Dr SRINIVASA RAO ALLURI 8402"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26MT1202E",
+        "courseName": "Mathematics for AI",
+        "shortName": "MTAI",
+        "faculty": {
+          "name": "Dr G V RAMANA REDDY",
+          "empId": "3155",
+          "language": null,
+          "raw": "Dr G V RAMANA REDDY-3155"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26UC1204E",
+        "courseName": "Communication Skills For Engineers",
+        "shortName": "CSFE",
+        "faculty": {
+          "name": "Dr T. Marchina N. Sangma",
+          "empId": "8640",
+          "language": null,
+          "raw": "Dr T. Marchina N. Sangma-8640"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26SC1204E",
+        "courseName": "Full Stack Development - Front End Framework",
+        "shortName": "FSFE",
+        "faculty": null,
+        "secondaryFaculty": null
+      }
+    ]
+  },
+  {
+    "id": "hon-cse-day-S-05",
+    "section": "S-05",
+    "program": "Honors",
+    "applicableBranches": [
+      "CSE",
+      "AI&DS",
+      "CS&IT"
+    ],
+    "branchLabel": "CSE, AI&DS, CS&IT",
+    "studentType": "Day Scholars",
+    "trimester": "Trimester-02",
+    "academicYear": "2026-27",
+    "sourcePdf": "t9_94010a65.pdf",
+    "courses": [
+      {
+        "courseCode": "26SC1203E",
+        "courseName": "Data Structures & Algorithms-1",
+        "shortName": "DSA-1",
+        "faculty": {
+          "name": "Dr. V.PremaLatha",
+          "empId": "4028",
+          "language": null,
+          "raw": "Dr. V.PremaLatha-4028"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26EC1101E",
+        "courseName": "Fundamental of IOT & Sensors",
+        "shortName": "FOIS",
+        "faculty": {
+          "name": "Dr. LAKSHMI KURUGUNTLA",
+          "empId": "8343",
+          "language": null,
+          "raw": "Dr. LAKSHMI KURUGUNTLA 8343"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26MT1202E",
+        "courseName": "Mathematics for AI",
+        "shortName": "MTAI",
+        "faculty": {
+          "name": "Dr K V CHANDRA SEKHAR",
+          "empId": "1394",
+          "language": null,
+          "raw": "Dr K V CHANDRA SEKHAR-1394"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26UC1204E",
+        "courseName": "Communication Skills For Engineers",
+        "shortName": "CSFE",
+        "faculty": {
+          "name": "Dr.M.Suresh",
+          "empId": "5124",
+          "language": null,
+          "raw": "Dr.M.Suresh-5124"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26SC1204E",
+        "courseName": "Full Stack Development - Front End Framework",
+        "shortName": "FSFE",
+        "faculty": {
+          "name": "Dr. P. V. VARA PRASAD",
+          "empId": "1498",
+          "language": null,
+          "raw": "Dr. P. V. VARA PRASAD1498"
+        },
+        "secondaryFaculty": null
+      }
+    ]
+  },
+  {
+    "id": "hon-cse-day-S-06",
+    "section": "S-06",
+    "program": "Honors",
+    "applicableBranches": [
+      "CSE",
+      "AI&DS",
+      "CS&IT"
+    ],
+    "branchLabel": "CSE, AI&DS, CS&IT",
+    "studentType": "Day Scholars",
+    "trimester": "Trimester-02",
+    "academicYear": "2026-27",
+    "sourcePdf": "t9_94010a65.pdf",
+    "courses": [
+      {
+        "courseCode": "26SC1203E",
+        "courseName": "Data Structures & Algorithms-1",
+        "shortName": "DSA-1",
+        "faculty": {
+          "name": "Ms. T.Yamini",
+          "empId": "6017",
+          "language": null,
+          "raw": "Ms. T.Yamini-6017"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26EC1101E",
+        "courseName": "Fundamental of IOT & Sensors",
+        "shortName": "FOIS",
+        "faculty": {
+          "name": "Dr K N MOHAN",
+          "empId": "5413",
+          "language": null,
+          "raw": "Dr K N MOHAN 5413"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26MT1202E",
+        "courseName": "Mathematics for AI",
+        "shortName": "MTAI",
+        "faculty": {
+          "name": "Dr M RADHA MADHAVI",
+          "empId": "4840",
+          "language": null,
+          "raw": "Dr M RADHA MADHAVI-4840"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26UC1204E",
+        "courseName": "Communication Skills For Engineers",
+        "shortName": "CSFE",
+        "faculty": {
+          "name": "Dr.M.Raja Ambethkar",
+          "empId": "2040",
+          "language": null,
+          "raw": "Dr.M.Raja Ambethkar-2040"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26SC1204E",
+        "courseName": "Full Stack Development - Front End Framework",
+        "shortName": "FSFE",
+        "faculty": {
+          "name": "Dr. G. VEERRAJU",
+          "empId": "6280",
+          "language": null,
+          "raw": "Dr. G. VEERRAJU6280"
+        },
+        "secondaryFaculty": null
+      }
+    ]
+  },
+  {
+    "id": "hon-cse-day-S-07",
+    "section": "S-07",
+    "program": "Honors",
+    "applicableBranches": [
+      "CSE",
+      "AI&DS",
+      "CS&IT"
+    ],
+    "branchLabel": "CSE, AI&DS, CS&IT",
+    "studentType": "Day Scholars",
+    "trimester": "Trimester-02",
+    "academicYear": "2026-27",
+    "sourcePdf": "t9_94010a65.pdf",
+    "courses": [
+      {
+        "courseCode": "26SC1203E",
+        "courseName": "Data Structures & Algorithms-1",
+        "shortName": "DSA-1",
+        "faculty": {
+          "name": "Mr. K Sai Sandeep",
+          "empId": "7808",
+          "language": null,
+          "raw": "Mr. K Sai Sandeep-7808"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26EC1101E",
+        "courseName": "Fundamental of IOT & Sensors",
+        "shortName": "FOIS",
+        "faculty": {
+          "name": "Dr.M.Nagesh",
+          "empId": "7982",
+          "language": null,
+          "raw": "Dr.M.Nagesh-7982"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26MT1202E",
+        "courseName": "Mathematics for AI",
+        "shortName": "MTAI",
+        "faculty": {
+          "name": "Dr N VIJAYA",
+          "empId": "5141",
+          "language": null,
+          "raw": "Dr N VIJAYA-5141"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26UC1204E",
+        "courseName": "Communication Skills For Engineers",
+        "shortName": "CSFE",
+        "faculty": {
+          "name": "Dr.A.Amutha",
+          "empId": "9580",
+          "language": null,
+          "raw": "Dr.A.Amutha-9580"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26SC1204E",
+        "courseName": "Full Stack Development - Front End Framework",
+        "shortName": "FSFE",
+        "faculty": {
+          "name": "Dr. B L N Phaneendra Kumar",
+          "empId": "8215",
+          "language": null,
+          "raw": "Dr. B L N Phaneendra Kumar-8215"
+        },
+        "secondaryFaculty": null
+      }
+    ]
+  },
+  {
+    "id": "hon-cse-day-S-08",
+    "section": "S-08",
+    "program": "Honors",
+    "applicableBranches": [
+      "CSE",
+      "AI&DS",
+      "CS&IT"
+    ],
+    "branchLabel": "CSE, AI&DS, CS&IT",
+    "studentType": "Day Scholars",
+    "trimester": "Trimester-02",
+    "academicYear": "2026-27",
+    "sourcePdf": "t9_94010a65.pdf",
+    "courses": [
+      {
+        "courseCode": "26SC1203E",
+        "courseName": "Data Structures & Algorithms-1",
+        "shortName": "DSA-1",
+        "faculty": {
+          "name": "Mr.Akshith Nag. V",
+          "empId": "10032",
+          "language": null,
+          "raw": "Mr.Akshith Nag. V-10032"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26EC1101E",
+        "courseName": "Fundamental of IOT & Sensors",
+        "shortName": "FOIS",
+        "faculty": {
+          "name": "Dr. CH. GOPI CHAND",
+          "empId": "7690",
+          "language": null,
+          "raw": "Dr. CH. GOPI CHAND 7690"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26MT1202E",
+        "courseName": "Mathematics for AI",
+        "shortName": "MTAI",
+        "faculty": {
+          "name": "Dr IMRAN ALI",
+          "empId": "7829",
+          "language": null,
+          "raw": "Dr IMRAN ALI-7829"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26UC1204E",
+        "courseName": "Communication Skills For Engineers",
+        "shortName": "CSFE",
+        "faculty": {
+          "name": "Dr. M. Sandra Carmel Sophia",
+          "empId": "7488",
+          "language": null,
+          "raw": "Dr. M. Sandra Carmel Sophia-7488"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26SC1204E",
+        "courseName": "Full Stack Development - Front End Framework",
+        "shortName": "FSFE",
+        "faculty": {
+          "name": "Dr. B. VENKATESWARLU",
+          "empId": "5420",
+          "language": null,
+          "raw": "Dr. B. VENKATESWARLU-5420"
+        },
+        "secondaryFaculty": null
+      }
+    ]
+  },
+  {
+    "id": "hon-cse-day-S-09",
+    "section": "S-09",
+    "program": "Honors",
+    "applicableBranches": [
+      "CSE",
+      "AI&DS",
+      "CS&IT"
+    ],
+    "branchLabel": "CSE, AI&DS, CS&IT",
+    "studentType": "Day Scholars",
+    "trimester": "Trimester-02",
+    "academicYear": "2026-27",
+    "sourcePdf": "t9_94010a65.pdf",
+    "courses": [
+      {
+        "courseCode": "26SC1203E",
+        "courseName": "Data Structures & Algorithms-1",
+        "shortName": "DSA-1",
+        "faculty": {
+          "name": "Dr. Sudarsa Dorababu",
+          "empId": "3968",
+          "language": null,
+          "raw": "Dr. Sudarsa Dorababu-3968"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26EC1101E",
+        "courseName": "Fundamental of IOT & Sensors",
+        "shortName": "FOIS",
+        "faculty": {
+          "name": "Dr. R. AGILESH SARAVANAN",
+          "empId": "5136",
+          "language": null,
+          "raw": "Dr. R. AGILESH SARAVANAN 5136"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26MT1202E",
+        "courseName": "Mathematics for AI",
+        "shortName": "MTAI",
+        "faculty": {
+          "name": "Dr K V CHANDRA SEKHAR",
+          "empId": "1394",
+          "language": null,
+          "raw": "Dr K V CHANDRA SEKHAR-1394"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26UC1204E",
+        "courseName": "Communication Skills For Engineers",
+        "shortName": "CSFE",
+        "faculty": {
+          "name": "Dr. M. Sandra Carmel Sophia",
+          "empId": "7488",
+          "language": null,
+          "raw": "Dr. M. Sandra Carmel Sophia-7488"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26SC1204E",
+        "courseName": "Full Stack Development - Front End Framework",
+        "shortName": "FSFE",
+        "faculty": {
+          "name": "Dr.K.V.G.Naidu",
+          "empId": "8301",
+          "language": null,
+          "raw": "Dr.K.V.G.Naidu8301"
+        },
+        "secondaryFaculty": null
+      }
+    ]
+  },
+  {
+    "id": "hon-cse-day-S-10",
+    "section": "S-10",
+    "program": "Honors",
+    "applicableBranches": [
+      "CSE",
+      "AI&DS",
+      "CS&IT"
+    ],
+    "branchLabel": "CSE, AI&DS, CS&IT",
+    "studentType": "Day Scholars",
+    "trimester": "Trimester-02",
+    "academicYear": "2026-27",
+    "sourcePdf": "t9_94010a65.pdf",
+    "courses": [
+      {
+        "courseCode": "26SC1203E",
+        "courseName": "Data Structures & Algorithms-1",
+        "shortName": "DSA-1",
+        "faculty": {
+          "name": "Ms.P.Hymavathi",
+          "empId": "7568",
+          "language": null,
+          "raw": "Ms.P.Hymavathi-7568"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26EC1101E",
+        "courseName": "Fundamental of IOT & Sensors",
+        "shortName": "FOIS",
+        "faculty": {
+          "name": "Dr.MLN NAIDU",
+          "empId": "8503",
+          "language": null,
+          "raw": "Dr.MLN NAIDU-8503"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26MT1202E",
+        "courseName": "Mathematics for AI",
+        "shortName": "MTAI",
+        "faculty": {
+          "name": "Dr M RADHA MADHAVI",
+          "empId": "4840",
+          "language": null,
+          "raw": "Dr M RADHA MADHAVI-4840"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26UC1204E",
+        "courseName": "Communication Skills For Engineers",
+        "shortName": "CSFE",
+        "faculty": {
+          "name": "Dr.K.B.Glory",
+          "empId": "3564",
+          "language": null,
+          "raw": "Dr.K.B.Glory-3564"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26SC1204E",
+        "courseName": "Full Stack Development - Front End Framework",
+        "shortName": "FSFE",
+        "faculty": {
+          "name": "Dr. M BHASKAR",
+          "empId": "7367",
+          "language": null,
+          "raw": "Dr. M BHASKAR7367"
+        },
+        "secondaryFaculty": null
+      }
+    ]
+  },
+  {
+    "id": "hon-cse-day-S-11",
+    "section": "S-11",
+    "program": "Honors",
+    "applicableBranches": [
+      "CSE",
+      "AI&DS",
+      "CS&IT"
+    ],
+    "branchLabel": "CSE, AI&DS, CS&IT",
+    "studentType": "Day Scholars",
+    "trimester": "Trimester-02",
+    "academicYear": "2026-27",
+    "sourcePdf": "t9_94010a65.pdf",
+    "courses": [
+      {
+        "courseCode": "26SC1203E",
+        "courseName": "Data Structures & Algorithms-1",
+        "shortName": "DSA-1",
+        "faculty": {
+          "name": "Dr. Myhtrayee Duraisamy",
+          "empId": "8875",
+          "language": null,
+          "raw": "Dr. Myhtrayee Duraisamy-8875"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26EC1101E",
+        "courseName": "Fundamental of IOT & Sensors",
+        "shortName": "FOIS",
+        "faculty": {
+          "name": "Mr NAMGIRI SURESH",
+          "empId": "2389",
+          "language": null,
+          "raw": "Mr NAMGIRI SURESH 2389"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26MT1202E",
+        "courseName": "Mathematics for AI",
+        "shortName": "MTAI",
+        "faculty": {
+          "name": "Dr N VIJAYA",
+          "empId": "5141",
+          "language": null,
+          "raw": "Dr N VIJAYA-5141"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26UC1204E",
+        "courseName": "Communication Skills For Engineers",
+        "shortName": "CSFE",
+        "faculty": {
+          "name": "Dr.A.Amutha",
+          "empId": "9580",
+          "language": null,
+          "raw": "Dr.A.Amutha-9580"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26SC1204E",
+        "courseName": "Full Stack Development - Front End Framework",
+        "shortName": "FSFE",
+        "faculty": {
+          "name": "S Sandeep Kumar",
+          "empId": "3915",
+          "language": null,
+          "raw": "S Sandeep Kumar3915"
+        },
+        "secondaryFaculty": null
+      }
+    ]
+  },
+  {
+    "id": "hon-cse-day-S-12",
+    "section": "S-12",
+    "program": "Honors",
+    "applicableBranches": [
+      "CSE",
+      "AI&DS",
+      "CS&IT"
+    ],
+    "branchLabel": "CSE, AI&DS, CS&IT",
+    "studentType": "Day Scholars",
+    "trimester": "Trimester-02",
+    "academicYear": "2026-27",
+    "sourcePdf": "t9_94010a65.pdf",
+    "courses": [
+      {
+        "courseCode": "26SC1203E",
+        "courseName": "Data Structures & Algorithms-1",
+        "shortName": "DSA-1",
+        "faculty": {
+          "name": "Mr. L. Nageswar Rao",
+          "empId": "8108",
+          "language": null,
+          "raw": "Mr. L. Nageswar Rao-8108"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26EC1101E",
+        "courseName": "Fundamental of IOT & Sensors",
+        "shortName": "FOIS",
+        "faculty": {
+          "name": "Dr SRINIVASA RAO ALLURI",
+          "empId": "8402",
+          "language": null,
+          "raw": "Dr SRINIVASA RAO ALLURI 8402"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26MT1202E",
+        "courseName": "Mathematics for AI",
+        "shortName": "MTAI",
+        "faculty": {
+          "name": "Dr IMRAN ALI",
+          "empId": "7829",
+          "language": null,
+          "raw": "Dr IMRAN ALI-7829"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26UC1204E",
+        "courseName": "Communication Skills For Engineers",
+        "shortName": "CSFE",
+        "faculty": {
+          "name": "Dr.R.Retna Mony",
+          "empId": "9536",
+          "language": null,
+          "raw": "Dr.R.Retna Mony-9536"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26SC1204E",
+        "courseName": "Full Stack Development - Front End Framework",
+        "shortName": "FSFE",
+        "faculty": {
+          "name": "DR. VELMURUGAN A K",
+          "empId": "5849",
+          "language": null,
+          "raw": "DR. VELMURUGAN A K5849"
+        },
+        "secondaryFaculty": null
+      }
+    ]
+  },
+  {
+    "id": "hon-cse-hostel-S-13",
+    "section": "S-13",
+    "program": "Honors",
+    "applicableBranches": [
+      "CSE",
+      "AI&DS",
+      "CS&IT"
+    ],
+    "branchLabel": "CSE, AI&DS, CS&IT",
+    "studentType": "Hosteler",
+    "trimester": "Trimester-02",
+    "academicYear": "2026-27",
+    "sourcePdf": "t8_a5ccd90b.pdf",
+    "courses": [
+      {
+        "courseCode": "26SC1203E",
+        "courseName": "Data Structures & Algorithms-1",
+        "shortName": "DSA-1",
+        "faculty": {
+          "name": "Dr. Sudarsa Dorababu",
+          "empId": "3968",
+          "language": null,
+          "raw": "Dr. Sudarsa Dorababu-3968"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26EC1101E",
+        "courseName": "Fundamental of IOT & Sensors",
+        "shortName": "FOIS",
+        "faculty": {
+          "name": "Dr. LAKSHMI KURUGUNTLA",
+          "empId": "8343",
+          "language": null,
+          "raw": "Dr. LAKSHMI KURUGUNTLA 8343"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26MT1202E",
+        "courseName": "Mathematics for AI",
+        "shortName": "MTAI",
+        "faculty": {
+          "name": "Dr D SATISH KUMAR",
+          "empId": "2999",
+          "language": null,
+          "raw": "Dr D SATISH KUMAR -2999"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26UC1204E",
+        "courseName": "Communication Skills For Engineers",
+        "shortName": "CSFE",
+        "faculty": {
+          "name": "Dr.M.Ltha",
+          "empId": "2921",
+          "language": null,
+          "raw": "Dr.M.Ltha-2921"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26SC1204E",
+        "courseName": "Full Stack Development - Front End Framework",
+        "shortName": "FSFE",
+        "faculty": {
+          "name": "A. Pavan Kumar",
+          "empId": "6283",
+          "language": null,
+          "raw": "A. Pavan Kumar6283"
+        },
+        "secondaryFaculty": null
+      }
+    ]
+  },
+  {
+    "id": "hon-cse-hostel-S-14",
+    "section": "S-14",
+    "program": "Honors",
+    "applicableBranches": [
+      "CSE",
+      "AI&DS",
+      "CS&IT"
+    ],
+    "branchLabel": "CSE, AI&DS, CS&IT",
+    "studentType": "Hosteler",
+    "trimester": "Trimester-02",
+    "academicYear": "2026-27",
+    "sourcePdf": "t8_a5ccd90b.pdf",
+    "courses": [
+      {
+        "courseCode": "26SC1203E",
+        "courseName": "Data Structures & Algorithms-1",
+        "shortName": "DSA-1",
+        "faculty": {
+          "name": "Mr.H.Gautam",
+          "empId": "8052",
+          "language": null,
+          "raw": "Mr.H.Gautam-8052"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26EC1101E",
+        "courseName": "Fundamental of IOT & Sensors",
+        "shortName": "FOIS",
+        "faculty": {
+          "name": "Dr K N MOHAN",
+          "empId": "5413",
+          "language": null,
+          "raw": "Dr K N MOHAN 5413"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26MT1202E",
+        "courseName": "Mathematics for AI",
+        "shortName": "MTAI",
+        "faculty": {
+          "name": "Dr N SRIMANNARAYANA",
+          "empId": "4351",
+          "language": null,
+          "raw": "Dr N SRIMANNARAYANA-4351"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26UC1204E",
+        "courseName": "Communication Skills For Engineers",
+        "shortName": "CSFE",
+        "faculty": {
+          "name": "Dr.M.K.Padma Lata",
+          "empId": "8722",
+          "language": null,
+          "raw": "Dr.M.K.Padma Lata-8722"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26SC1204E",
+        "courseName": "Full Stack Development - Front End Framework",
+        "shortName": "FSFE",
+        "faculty": {
+          "name": "Dr. KUNDA VENKATA PRASAD",
+          "empId": "5886",
+          "language": null,
+          "raw": "Dr. KUNDA VENKATA PRASAD 5886"
+        },
+        "secondaryFaculty": null
+      }
+    ]
+  },
+  {
+    "id": "hon-cse-hostel-S-15",
+    "section": "S-15",
+    "program": "Honors",
+    "applicableBranches": [
+      "CSE",
+      "AI&DS",
+      "CS&IT"
+    ],
+    "branchLabel": "CSE, AI&DS, CS&IT",
+    "studentType": "Hosteler",
+    "trimester": "Trimester-02",
+    "academicYear": "2026-27",
+    "sourcePdf": "t8_a5ccd90b.pdf",
+    "courses": [
+      {
+        "courseCode": "26SC1203E",
+        "courseName": "Data Structures & Algorithms-1",
+        "shortName": "DSA-1",
+        "faculty": {
+          "name": "Mr. L. Nageswar Rao",
+          "empId": "8108",
+          "language": null,
+          "raw": "Mr. L. Nageswar Rao-8108"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26EC1101E",
+        "courseName": "Fundamental of IOT & Sensors",
+        "shortName": "FOIS",
+        "faculty": {
+          "name": "Dr.M.Nagesh",
+          "empId": "7982",
+          "language": null,
+          "raw": "Dr.M.Nagesh-7982"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26MT1202E",
+        "courseName": "Mathematics for AI",
+        "shortName": "MTAI",
+        "faculty": {
+          "name": "Dr W SRIDHAR",
+          "empId": "3906",
+          "language": null,
+          "raw": "Dr W SRIDHAR-3906"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26UC1204E",
+        "courseName": "Communication Skills For Engineers",
+        "shortName": "CSFE",
+        "faculty": {
+          "name": "Dr. A.V.Padmavathi",
+          "empId": "7725",
+          "language": null,
+          "raw": "Dr. A.V.Padmavathi-7725"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26SC1204E",
+        "courseName": "Full Stack Development - Front End Framework",
+        "shortName": "FSFE",
+        "faculty": {
+          "name": "Mr. AREPALLI GOPI",
+          "empId": "6620",
+          "language": null,
+          "raw": "Mr. AREPALLI GOPI6620"
+        },
+        "secondaryFaculty": null
+      }
+    ]
+  },
+  {
+    "id": "hon-cse-hostel-S-16",
+    "section": "S-16",
+    "program": "Honors",
+    "applicableBranches": [
+      "CSE",
+      "AI&DS",
+      "CS&IT"
+    ],
+    "branchLabel": "CSE, AI&DS, CS&IT",
+    "studentType": "Hosteler",
+    "trimester": "Trimester-02",
+    "academicYear": "2026-27",
+    "sourcePdf": "t8_a5ccd90b.pdf",
+    "courses": [
+      {
+        "courseCode": "26SC1203E",
+        "courseName": "Data Structures & Algorithms-1",
+        "shortName": "DSA-1",
+        "faculty": {
+          "name": "Dr. Myhtrayee Duraisamy",
+          "empId": "8875",
+          "language": null,
+          "raw": "Dr. Myhtrayee Duraisamy-8875"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26EC1101E",
+        "courseName": "Fundamental of IOT & Sensors",
+        "shortName": "FOIS",
+        "faculty": {
+          "name": "Dr. CH. GOPI CHAND",
+          "empId": "7690",
+          "language": null,
+          "raw": "Dr. CH. GOPI CHAND 7690"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26MT1202E",
+        "courseName": "Mathematics for AI",
+        "shortName": "MTAI",
+        "faculty": {
+          "name": "Dr G V RAMANA REDDY",
+          "empId": "3155",
+          "language": null,
+          "raw": "Dr G V RAMANA REDDY-3155"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26UC1204E",
+        "courseName": "Communication Skills For Engineers",
+        "shortName": "CSFE",
+        "faculty": {
+          "name": "Dr.R.Retna Mony",
+          "empId": "9536",
+          "language": null,
+          "raw": "Dr.R.Retna Mony-9536"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26SC1204E",
+        "courseName": "Full Stack Development - Front End Framework",
+        "shortName": "FSFE",
+        "faculty": null,
+        "secondaryFaculty": null
+      }
+    ]
+  },
+  {
+    "id": "hon-cse-hostel-S-17",
+    "section": "S-17",
+    "program": "Honors",
+    "applicableBranches": [
+      "CSE",
+      "AI&DS",
+      "CS&IT"
+    ],
+    "branchLabel": "CSE, AI&DS, CS&IT",
+    "studentType": "Hosteler",
+    "trimester": "Trimester-02",
+    "academicYear": "2026-27",
+    "sourcePdf": "t8_a5ccd90b.pdf",
+    "courses": [
+      {
+        "courseCode": "26SC1203E",
+        "courseName": "Data Structures & Algorithms-1",
+        "shortName": "DSA-1",
+        "faculty": {
+          "name": "Dr. Sk.Razia",
+          "empId": "1229",
+          "language": null,
+          "raw": "Dr. Sk.Razia-1229"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26EC1101E",
+        "courseName": "Fundamental of IOT & Sensors",
+        "shortName": "FOIS",
+        "faculty": {
+          "name": "Dr MERIGALA RAJANIDEVI",
+          "empId": "8489",
+          "language": null,
+          "raw": "Dr MERIGALA RAJANIDEVI 8489"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26MT1202E",
+        "courseName": "Mathematics for AI",
+        "shortName": "MTAI",
+        "faculty": {
+          "name": "Dr D SATISH KUMAR",
+          "empId": "2999",
+          "language": null,
+          "raw": "Dr D SATISH KUMAR -2999"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26UC1204E",
+        "courseName": "Communication Skills For Engineers",
+        "shortName": "CSFE",
+        "faculty": {
+          "name": "Dr.M.K.Padma Lata",
+          "empId": "8722",
+          "language": null,
+          "raw": "Dr.M.K.Padma Lata-8722"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26SC1204E",
+        "courseName": "Full Stack Development - Front End Framework",
+        "shortName": "FSFE",
+        "faculty": {
+          "name": "Mrs.P SUPRIYA",
+          "empId": "7145",
+          "language": null,
+          "raw": "Mrs.P SUPRIYA7145"
+        },
+        "secondaryFaculty": null
+      }
+    ]
+  },
+  {
+    "id": "hon-cse-hostel-S-18",
+    "section": "S-18",
+    "program": "Honors",
+    "applicableBranches": [
+      "CSE",
+      "AI&DS",
+      "CS&IT"
+    ],
+    "branchLabel": "CSE, AI&DS, CS&IT",
+    "studentType": "Hosteler",
+    "trimester": "Trimester-02",
+    "academicYear": "2026-27",
+    "sourcePdf": "t8_a5ccd90b.pdf",
+    "courses": [
+      {
+        "courseCode": "26SC1203E",
+        "courseName": "Data Structures & Algorithms-1",
+        "shortName": "DSA-1",
+        "faculty": {
+          "name": "Dr. S.Aravindan",
+          "empId": "6878",
+          "language": null,
+          "raw": "Dr. S.Aravindan-6878"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26EC1101E",
+        "courseName": "Fundamental of IOT & Sensors",
+        "shortName": "FOIS",
+        "faculty": {
+          "name": "Dr. K. V. VINEETHA",
+          "empId": "9061",
+          "language": null,
+          "raw": "Dr. K. V. VINEETHA 9061"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26MT1202E",
+        "courseName": "Mathematics for AI",
+        "shortName": "MTAI",
+        "faculty": {
+          "name": "Dr N SRIMANNARAYANA",
+          "empId": "4351",
+          "language": null,
+          "raw": "Dr N SRIMANNARAYANA-4351"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26UC1204E",
+        "courseName": "Communication Skills For Engineers",
+        "shortName": "CSFE",
+        "faculty": {
+          "name": "Dr T. Marchina N. Sangma",
+          "empId": "8640",
+          "language": null,
+          "raw": "Dr T. Marchina N. Sangma-8640"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26SC1204E",
+        "courseName": "Full Stack Development - Front End Framework",
+        "shortName": "FSFE",
+        "faculty": {
+          "name": "DR.CH SAIBABA",
+          "empId": "3909",
+          "language": null,
+          "raw": "DR.CH SAIBABA-3909"
+        },
+        "secondaryFaculty": null
+      }
+    ]
+  },
+  {
+    "id": "hon-cse-hostel-S-19",
+    "section": "S-19",
+    "program": "Honors",
+    "applicableBranches": [
+      "CSE",
+      "AI&DS",
+      "CS&IT"
+    ],
+    "branchLabel": "CSE, AI&DS, CS&IT",
+    "studentType": "Hosteler",
+    "trimester": "Trimester-02",
+    "academicYear": "2026-27",
+    "sourcePdf": "t8_a5ccd90b.pdf",
+    "courses": [
+      {
+        "courseCode": "26SC1203E",
+        "courseName": "Data Structures & Algorithms-1",
+        "shortName": "DSA-1",
+        "faculty": {
+          "name": "Dr. Arunabhaskar",
+          "empId": "7449",
+          "language": null,
+          "raw": "Dr. Arunabhaskar-7449"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26EC1101E",
+        "courseName": "Fundamental of IOT & Sensors",
+        "shortName": "FOIS",
+        "faculty": {
+          "name": "Mrs.CH.MANJUSHA",
+          "empId": "8298",
+          "language": null,
+          "raw": "Mrs.CH.MANJUSHA 8298"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26MT1202E",
+        "courseName": "Mathematics for AI",
+        "shortName": "MTAI",
+        "faculty": {
+          "name": "Dr W SRIDHAR",
+          "empId": "3906",
+          "language": null,
+          "raw": "Dr W SRIDHAR-3906"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26UC1204E",
+        "courseName": "Communication Skills For Engineers",
+        "shortName": "CSFE",
+        "faculty": {
+          "name": "Dr.M.Raja Ambethkar",
+          "empId": "2040",
+          "language": null,
+          "raw": "Dr.M.Raja Ambethkar-2040"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26SC1204E",
+        "courseName": "Full Stack Development - Front End Framework",
+        "shortName": "FSFE",
+        "faculty": {
+          "name": "Dr Satish Thatavarti",
+          "empId": "6850",
+          "language": null,
+          "raw": "Dr Satish Thatavarti6850"
+        },
+        "secondaryFaculty": null
+      }
+    ]
+  },
+  {
+    "id": "hon-cse-hostel-S-20",
+    "section": "S-20",
+    "program": "Honors",
+    "applicableBranches": [
+      "CSE",
+      "AI&DS",
+      "CS&IT"
+    ],
+    "branchLabel": "CSE, AI&DS, CS&IT",
+    "studentType": "Hosteler",
+    "trimester": "Trimester-02",
+    "academicYear": "2026-27",
+    "sourcePdf": "t8_a5ccd90b.pdf",
+    "courses": [
+      {
+        "courseCode": "26SC1203E",
+        "courseName": "Data Structures & Algorithms-1",
+        "shortName": "DSA-1",
+        "faculty": {
+          "name": "Dr. Jeevan",
+          "empId": "7935",
+          "language": null,
+          "raw": "Dr. Jeevan-7935"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26EC1101E",
+        "courseName": "Fundamental of IOT & Sensors",
+        "shortName": "FOIS",
+        "faculty": {
+          "name": "DR.VIPUL AGARWAL",
+          "empId": "5041",
+          "language": null,
+          "raw": "DR.VIPUL AGARWAL 5041"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26MT1202E",
+        "courseName": "Mathematics for AI",
+        "shortName": "MTAI",
+        "faculty": {
+          "name": "Dr G V RAMANA REDDY",
+          "empId": "3155",
+          "language": null,
+          "raw": "Dr G V RAMANA REDDY-3155"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26UC1204E",
+        "courseName": "Communication Skills For Engineers",
+        "shortName": "CSFE",
+        "faculty": {
+          "name": "Dr.M.Ltha",
+          "empId": "2921",
+          "language": null,
+          "raw": "Dr.M.Ltha-2921"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26SC1204E",
+        "courseName": "Full Stack Development - Front End Framework",
+        "shortName": "FSFE",
+        "faculty": null,
+        "secondaryFaculty": null
+      }
+    ]
+  },
+  {
+    "id": "hon-cse-hostel-S-21",
+    "section": "S-21",
+    "program": "Honors",
+    "applicableBranches": [
+      "CSE",
+      "AI&DS",
+      "CS&IT"
+    ],
+    "branchLabel": "CSE, AI&DS, CS&IT",
+    "studentType": "Hosteler",
+    "trimester": "Trimester-02",
+    "academicYear": "2026-27",
+    "sourcePdf": "t8_a5ccd90b.pdf",
+    "courses": [
+      {
+        "courseCode": "26SC1203E",
+        "courseName": "Data Structures & Algorithms-1",
+        "shortName": "DSA-1",
+        "faculty": {
+          "name": "Mr. CMAK ZeelanBasha",
+          "empId": "3846",
+          "language": null,
+          "raw": "Mr. CMAK ZeelanBasha-3846"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26EC1101E",
+        "courseName": "Fundamental of IOT & Sensors",
+        "shortName": "FOIS",
+        "faculty": {
+          "name": "Dr MERIGALA RAJANIDEVI",
+          "empId": "8489",
+          "language": null,
+          "raw": "Dr MERIGALA RAJANIDEVI 8489"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26MT1202E",
+        "courseName": "Mathematics for AI",
+        "shortName": "MTAI",
+        "faculty": {
+          "name": "Dr K V CHANDRA SEKHAR",
+          "empId": "1394",
+          "language": null,
+          "raw": "Dr K V CHANDRA SEKHAR-1394"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26UC1204E",
+        "courseName": "Communication Skills For Engineers",
+        "shortName": "CSFE",
+        "faculty": {
+          "name": "Dr.M.K.Padma Lata",
+          "empId": "8722",
+          "language": null,
+          "raw": "Dr.M.K.Padma Lata-8722"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26SC1204E",
+        "courseName": "Full Stack Development - Front End Framework",
+        "shortName": "FSFE",
+        "faculty": {
+          "name": "Dr. A. DINESH KUMAR",
+          "empId": "5448",
+          "language": null,
+          "raw": "Dr. A. DINESH KUMAR- 5448"
+        },
+        "secondaryFaculty": null
+      }
+    ]
+  },
+  {
+    "id": "hon-cse-hostel-S-22",
+    "section": "S-22",
+    "program": "Honors",
+    "applicableBranches": [
+      "CSE",
+      "AI&DS",
+      "CS&IT"
+    ],
+    "branchLabel": "CSE, AI&DS, CS&IT",
+    "studentType": "Hosteler",
+    "trimester": "Trimester-02",
+    "academicYear": "2026-27",
+    "sourcePdf": "t8_a5ccd90b.pdf",
+    "courses": [
+      {
+        "courseCode": "26SC1203E",
+        "courseName": "Data Structures & Algorithms-1",
+        "shortName": "DSA-1",
+        "faculty": {
+          "name": "Dr. S.Aravindan",
+          "empId": "6878",
+          "language": null,
+          "raw": "Dr. S.Aravindan-6878"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26EC1101E",
+        "courseName": "Fundamental of IOT & Sensors",
+        "shortName": "FOIS",
+        "faculty": {
+          "name": "Dr. K. V. VINEETHA",
+          "empId": "9061",
+          "language": null,
+          "raw": "Dr. K. V. VINEETHA 9061"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26MT1202E",
+        "courseName": "Mathematics for AI",
+        "shortName": "MTAI",
+        "faculty": {
+          "name": "Dr M RADHA MADHAVI",
+          "empId": "4840",
+          "language": null,
+          "raw": "Dr M RADHA MADHAVI-4840"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26UC1204E",
+        "courseName": "Communication Skills For Engineers",
+        "shortName": "CSFE",
+        "faculty": {
+          "name": "Dr.M.Ltha",
+          "empId": "2921",
+          "language": null,
+          "raw": "Dr.M.Ltha-2921"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26SC1204E",
+        "courseName": "Full Stack Development - Front End Framework",
+        "shortName": "FSFE",
+        "faculty": {
+          "name": "A. Thanulja",
+          "empId": "8076",
+          "language": null,
+          "raw": "A. Thanulja-8076"
+        },
+        "secondaryFaculty": null
+      }
+    ]
+  },
+  {
+    "id": "hon-cse-hostel-S-23",
+    "section": "S-23",
+    "program": "Honors",
+    "applicableBranches": [
+      "CSE",
+      "AI&DS",
+      "CS&IT"
+    ],
+    "branchLabel": "CSE, AI&DS, CS&IT",
+    "studentType": "Hosteler",
+    "trimester": "Trimester-02",
+    "academicYear": "2026-27",
+    "sourcePdf": "t8_a5ccd90b.pdf",
+    "courses": [
+      {
+        "courseCode": "26SC1203E",
+        "courseName": "Data Structures & Algorithms-1",
+        "shortName": "DSA-1",
+        "faculty": {
+          "name": "Dr. T. Ganesan",
+          "empId": "4490",
+          "language": null,
+          "raw": "Dr. T. Ganesan-4490"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26EC1101E",
+        "courseName": "Fundamental of IOT & Sensors",
+        "shortName": "FOIS",
+        "faculty": {
+          "name": "Mrs.CH.MANJUSHA",
+          "empId": "8298",
+          "language": null,
+          "raw": "Mrs.CH.MANJUSHA 8298"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26MT1202E",
+        "courseName": "Mathematics for AI",
+        "shortName": "MTAI",
+        "faculty": {
+          "name": "Dr N VIJAYA",
+          "empId": "5141",
+          "language": null,
+          "raw": "Dr N VIJAYA-5141"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26UC1204E",
+        "courseName": "Communication Skills For Engineers",
+        "shortName": "CSFE",
+        "faculty": {
+          "name": "Dr T. Marchina N. Sangma",
+          "empId": "8640",
+          "language": null,
+          "raw": "Dr T. Marchina N. Sangma-8640"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26SC1204E",
+        "courseName": "Full Stack Development - Front End Framework",
+        "shortName": "FSFE",
+        "faculty": {
+          "name": "Dr.S.phani Kumar",
+          "empId": "10115",
+          "language": null,
+          "raw": "Dr.S.phani Kumar- 10115"
+        },
+        "secondaryFaculty": null
+      }
+    ]
+  },
+  {
+    "id": "hon-cse-hostel-S-24",
+    "section": "S-24",
+    "program": "Honors",
+    "applicableBranches": [
+      "CSE",
+      "AI&DS",
+      "CS&IT"
+    ],
+    "branchLabel": "CSE, AI&DS, CS&IT",
+    "studentType": "Hosteler",
+    "trimester": "Trimester-02",
+    "academicYear": "2026-27",
+    "sourcePdf": "t8_a5ccd90b.pdf",
+    "courses": [
+      {
+        "courseCode": "26SC1203E",
+        "courseName": "Data Structures & Algorithms-1",
+        "shortName": "DSA-1",
+        "faculty": {
+          "name": "Mr. Anantharamaiah V",
+          "empId": "7732",
+          "language": null,
+          "raw": "Mr. Anantharamaiah V-7732"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26EC1101E",
+        "courseName": "Fundamental of IOT & Sensors",
+        "shortName": "FOIS",
+        "faculty": {
+          "name": "DR.VIPUL AGARWAL",
+          "empId": "5041",
+          "language": null,
+          "raw": "DR.VIPUL AGARWAL 5041"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26MT1202E",
+        "courseName": "Mathematics for AI",
+        "shortName": "MTAI",
+        "faculty": {
+          "name": "Dr IMRAN ALI",
+          "empId": "7829",
+          "language": null,
+          "raw": "Dr IMRAN ALI-7829"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26UC1204E",
+        "courseName": "Communication Skills For Engineers",
+        "shortName": "CSFE",
+        "faculty": {
+          "name": "Dr. A.V.Padmavathi",
+          "empId": "7725",
+          "language": null,
+          "raw": "Dr. A.V.Padmavathi-7725"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26SC1204E",
+        "courseName": "Full Stack Development - Front End Framework",
+        "shortName": "FSFE",
+        "faculty": {
+          "name": "Mr.P.Chandra mohan rai",
+          "empId": "7140",
+          "language": null,
+          "raw": "Mr.P.Chandra mohan rai- 7140"
+        },
+        "secondaryFaculty": null
+      }
+    ]
+  },
+  {
+    "id": "hon-ece-day-S-01",
+    "section": "S-01",
+    "program": "Honors",
+    "applicableBranches": [
+      "ECE"
+    ],
+    "branchLabel": "ECE",
+    "studentType": "Day Scholars",
+    "trimester": "Trimester-02",
+    "academicYear": "2026-27",
+    "sourcePdf": "t7_68545c4e.pdf",
+    "courses": [
+      {
+        "courseCode": "26SC1203E",
+        "courseName": "Data Structures & Algorithms-1",
+        "shortName": "DSA-1",
+        "faculty": {
+          "name": "Dr. V.PremaLatha",
+          "empId": "4028",
+          "language": null,
+          "raw": "Dr. V.PremaLatha-4028"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26EC1101E",
+        "courseName": "Fundamental of IOT & Sensors",
+        "shortName": "FOIS",
+        "faculty": {
+          "name": "Dr. A.Chandra sekhara Sastry",
+          "empId": "3388",
+          "language": null,
+          "raw": "Dr. A.Chandra sekhara Sastry-3388"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26MT1202E",
+        "courseName": "Mathematics for AI",
+        "shortName": "MTAI",
+        "faculty": {
+          "name": "Dr D SATISH KUMAR",
+          "empId": "2999",
+          "language": null,
+          "raw": "Dr D SATISH KUMAR -2999"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26UC1204E",
+        "courseName": "Communication Skills For Engineers",
+        "shortName": "CSFE",
+        "faculty": {
+          "name": "Dr.K.Vishnu Divya",
+          "empId": "2746",
+          "language": null,
+          "raw": "Dr.K.Vishnu Divya -2746"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26EC1203E",
+        "courseName": "Analog Electronic Circuit Design",
+        "shortName": "AECA",
+        "faculty": null,
+        "secondaryFaculty": null
+      }
+    ]
+  },
+  {
+    "id": "hon-ece-day-S-02",
+    "section": "S-02",
+    "program": "Honors",
+    "applicableBranches": [
+      "ECE"
+    ],
+    "branchLabel": "ECE",
+    "studentType": "Day Scholars",
+    "trimester": "Trimester-02",
+    "academicYear": "2026-27",
+    "sourcePdf": "t7_68545c4e.pdf",
+    "courses": [
+      {
+        "courseCode": "26SC1203E",
+        "courseName": "Data Structures & Algorithms-1",
+        "shortName": "DSA-1",
+        "faculty": {
+          "name": "Ms. T.Yamini",
+          "empId": "6017",
+          "language": null,
+          "raw": "Ms. T.Yamini-6017"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26EC1101E",
+        "courseName": "Fundamental of IOT & Sensors",
+        "shortName": "FOIS",
+        "faculty": {
+          "name": "Dr.MLN NAIDU",
+          "empId": "8503",
+          "language": null,
+          "raw": "Dr.MLN NAIDU-8503"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26MT1202E",
+        "courseName": "Mathematics for AI",
+        "shortName": "MTAI",
+        "faculty": {
+          "name": "Dr N SRIMANNARAYANA",
+          "empId": "4351",
+          "language": null,
+          "raw": "Dr N SRIMANNARAYANA-4351"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26UC1204E",
+        "courseName": "Communication Skills For Engineers",
+        "shortName": "CSFE",
+        "faculty": {
+          "name": "Dr.K.B.Glory",
+          "empId": "3564",
+          "language": null,
+          "raw": "Dr.K.B.Glory-3564"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26EC1203E",
+        "courseName": "Analog Electronic Circuit Design",
+        "shortName": "AECA",
+        "faculty": null,
+        "secondaryFaculty": null
+      }
+    ]
+  },
+  {
+    "id": "hon-ece-day-S-03",
+    "section": "S-03",
+    "program": "Honors",
+    "applicableBranches": [
+      "ECE"
+    ],
+    "branchLabel": "ECE",
+    "studentType": "Day Scholars",
+    "trimester": "Trimester-02",
+    "academicYear": "2026-27",
+    "sourcePdf": "t7_68545c4e.pdf",
+    "courses": [
+      {
+        "courseCode": "26SC1203E",
+        "courseName": "Data Structures & Algorithms-1",
+        "shortName": "DSA-1",
+        "faculty": {
+          "name": "Mr. K Sai Sandeep",
+          "empId": "7808",
+          "language": null,
+          "raw": "Mr. K Sai Sandeep-7808"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26EC1101E",
+        "courseName": "Fundamental of IOT & Sensors",
+        "shortName": "FOIS",
+        "faculty": {
+          "name": "Mr NAMGIRI SURESH",
+          "empId": "2389",
+          "language": null,
+          "raw": "Mr NAMGIRI SURESH 2389"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26MT1202E",
+        "courseName": "Mathematics for AI",
+        "shortName": "MTAI",
+        "faculty": {
+          "name": "Dr W SRIDHAR",
+          "empId": "3906",
+          "language": null,
+          "raw": "Dr W SRIDHAR-3906"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26UC1204E",
+        "courseName": "Communication Skills For Engineers",
+        "shortName": "CSFE",
+        "faculty": {
+          "name": "Dr.M.Raja Ambethkar",
+          "empId": "2040",
+          "language": null,
+          "raw": "Dr.M.Raja Ambethkar-2040"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26EC1203E",
+        "courseName": "Analog Electronic Circuit Design",
+        "shortName": "AECA",
+        "faculty": null,
+        "secondaryFaculty": null
+      }
+    ]
+  },
+  {
+    "id": "hon-ece-day-S-04",
+    "section": "S-04",
+    "program": "Honors",
+    "applicableBranches": [
+      "ECE"
+    ],
+    "branchLabel": "ECE",
+    "studentType": "Day Scholars",
+    "trimester": "Trimester-02",
+    "academicYear": "2026-27",
+    "sourcePdf": "t7_68545c4e.pdf",
+    "courses": [
+      {
+        "courseCode": "26SC1203E",
+        "courseName": "Data Structures & Algorithms-1",
+        "shortName": "DSA-1",
+        "faculty": {
+          "name": "Mr.Akshith Nag. V",
+          "empId": "10032",
+          "language": null,
+          "raw": "Mr.Akshith Nag. V-10032"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26EC1101E",
+        "courseName": "Fundamental of IOT & Sensors",
+        "shortName": "FOIS",
+        "faculty": {
+          "name": "Dr SRINIVASA RAO ALLURI",
+          "empId": "8402",
+          "language": null,
+          "raw": "Dr SRINIVASA RAO ALLURI 8402"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26MT1202E",
+        "courseName": "Mathematics for AI",
+        "shortName": "MTAI",
+        "faculty": {
+          "name": "Dr G V RAMANA REDDY",
+          "empId": "3155",
+          "language": null,
+          "raw": "Dr G V RAMANA REDDY-3155"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26UC1204E",
+        "courseName": "Communication Skills For Engineers",
+        "shortName": "CSFE",
+        "faculty": {
+          "name": "Dr T. Marchina N. Sangma",
+          "empId": "8640",
+          "language": null,
+          "raw": "Dr T. Marchina N. Sangma-8640"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26EC1203E",
+        "courseName": "Analog Electronic Circuit Design",
+        "shortName": "AECA",
+        "faculty": {
+          "name": "Dr.P.syam Sundar",
+          "empId": "5368",
+          "language": null,
+          "raw": "Dr.P.syam Sundar-5368"
+        },
+        "secondaryFaculty": null
+      }
+    ]
+  },
+  {
+    "id": "hon-ece-hostel-S-13",
+    "section": "S-13",
+    "program": "Honors",
+    "applicableBranches": [
+      "ECE"
+    ],
+    "branchLabel": "ECE",
+    "studentType": "Hosteler",
+    "trimester": "Trimester-02",
+    "academicYear": "2026-27",
+    "sourcePdf": "t6_52a2058f.pdf",
+    "courses": [
+      {
+        "courseCode": "26SC1203E",
+        "courseName": "Data Structures & Algorithms-1",
+        "shortName": "DSA-1",
+        "faculty": {
+          "name": "Dr. Sudarsa Dorababu",
+          "empId": "3968",
+          "language": null,
+          "raw": "Dr. Sudarsa Dorababu-3968"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26EC1101E",
+        "courseName": "Fundamental of IOT & Sensors",
+        "shortName": "FOIS",
+        "faculty": {
+          "name": "Dr. LAKSHMI KURUGUNTLA",
+          "empId": "8343",
+          "language": null,
+          "raw": "Dr. LAKSHMI KURUGUNTLA 8343"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26MT1202E",
+        "courseName": "Mathematics for AI",
+        "shortName": "MTAI",
+        "faculty": {
+          "name": "Dr D SATISH KUMAR",
+          "empId": "2999",
+          "language": null,
+          "raw": "Dr D SATISH KUMAR -2999"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26UC1204E",
+        "courseName": "Communication Skills For Engineers",
+        "shortName": "CSFE",
+        "faculty": {
+          "name": "Dr.M.Ltha",
+          "empId": "2921",
+          "language": null,
+          "raw": "Dr.M.Ltha-2921"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26EC1203E",
+        "courseName": "Analog Electronic Circuit Design",
+        "shortName": "AECD",
+        "faculty": null,
+        "secondaryFaculty": null
+      }
+    ]
+  },
+  {
+    "id": "hon-ece-hostel-S-14",
+    "section": "S-14",
+    "program": "Honors",
+    "applicableBranches": [
+      "ECE"
+    ],
+    "branchLabel": "ECE",
+    "studentType": "Hosteler",
+    "trimester": "Trimester-02",
+    "academicYear": "2026-27",
+    "sourcePdf": "t6_52a2058f.pdf",
+    "courses": [
+      {
+        "courseCode": "26SC1203E",
+        "courseName": "Data Structures & Algorithms-1",
+        "shortName": "DSA-1",
+        "faculty": {
+          "name": "Mr.H.Gautam",
+          "empId": "8052",
+          "language": null,
+          "raw": "Mr.H.Gautam-8052"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26EC1101E",
+        "courseName": "Fundamental of IOT & Sensors",
+        "shortName": "FOIS",
+        "faculty": {
+          "name": "Dr K N MOHAN",
+          "empId": "5413",
+          "language": null,
+          "raw": "Dr K N MOHAN 5413"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26MT1202E",
+        "courseName": "Mathematics for AI",
+        "shortName": "MTAI",
+        "faculty": {
+          "name": "Dr N SRIMANNARAYANA",
+          "empId": "4351",
+          "language": null,
+          "raw": "Dr N SRIMANNARAYANA-4351"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26UC1204E",
+        "courseName": "Communication Skills For Engineers",
+        "shortName": "CSFE",
+        "faculty": {
+          "name": "Dr.M.K.Padma Lata",
+          "empId": "8722",
+          "language": null,
+          "raw": "Dr.M.K.Padma Lata-8722"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26EC1203E",
+        "courseName": "Analog Electronic Circuit Design",
+        "shortName": "AECD",
+        "faculty": null,
+        "secondaryFaculty": null
+      }
+    ]
+  },
+  {
+    "id": "hon-ece-hostel-S-15",
+    "section": "S-15",
+    "program": "Honors",
+    "applicableBranches": [
+      "ECE"
+    ],
+    "branchLabel": "ECE",
+    "studentType": "Hosteler",
+    "trimester": "Trimester-02",
+    "academicYear": "2026-27",
+    "sourcePdf": "t6_52a2058f.pdf",
+    "courses": [
+      {
+        "courseCode": "26SC1203E",
+        "courseName": "Data Structures & Algorithms-1",
+        "shortName": "DSA-1",
+        "faculty": {
+          "name": "Mr. L. Nageswar Rao",
+          "empId": "8108",
+          "language": null,
+          "raw": "Mr. L. Nageswar Rao-8108"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26EC1101E",
+        "courseName": "Fundamental of IOT & Sensors",
+        "shortName": "FOIS",
+        "faculty": {
+          "name": "Dr.M.Nagesh",
+          "empId": "7982",
+          "language": null,
+          "raw": "Dr.M.Nagesh-7982"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26MT1202E",
+        "courseName": "Mathematics for AI",
+        "shortName": "MTAI",
+        "faculty": {
+          "name": "Dr W SRIDHAR",
+          "empId": "3906",
+          "language": null,
+          "raw": "Dr W SRIDHAR-3906"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26UC1204E",
+        "courseName": "Communication Skills For Engineers",
+        "shortName": "CSFE",
+        "faculty": {
+          "name": "Dr. A.V.Padmavathi",
+          "empId": "7725",
+          "language": null,
+          "raw": "Dr. A.V.Padmavathi-7725"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26EC1203E",
+        "courseName": "Analog Electronic Circuit Design",
+        "shortName": "AECD",
+        "faculty": null,
+        "secondaryFaculty": null
+      }
+    ]
+  },
+  {
+    "id": "hon-ece-hostel-S-16",
+    "section": "S-16",
+    "program": "Honors",
+    "applicableBranches": [
+      "ECE"
+    ],
+    "branchLabel": "ECE",
+    "studentType": "Hosteler",
+    "trimester": "Trimester-02",
+    "academicYear": "2026-27",
+    "sourcePdf": "t6_52a2058f.pdf",
+    "courses": [
+      {
+        "courseCode": "26SC1203E",
+        "courseName": "Data Structures & Algorithms-1",
+        "shortName": "DSA-1",
+        "faculty": {
+          "name": "Dr. Myhtrayee Duraisamy",
+          "empId": "8875",
+          "language": null,
+          "raw": "Dr. Myhtrayee Duraisamy-8875"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26EC1101E",
+        "courseName": "Fundamental of IOT & Sensors",
+        "shortName": "FOIS",
+        "faculty": {
+          "name": "Dr. CH. GOPI CHAND",
+          "empId": "7690",
+          "language": null,
+          "raw": "Dr. CH. GOPI CHAND 7690"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26MT1202E",
+        "courseName": "Mathematics for AI",
+        "shortName": "MTAI",
+        "faculty": {
+          "name": "Dr G V RAMANA REDDY",
+          "empId": "3155",
+          "language": null,
+          "raw": "Dr G V RAMANA REDDY-3155"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26UC1204E",
+        "courseName": "Communication Skills For Engineers",
+        "shortName": "CSFE",
+        "faculty": {
+          "name": "Dr.R.Retna Mony",
+          "empId": "9536",
+          "language": null,
+          "raw": "Dr.R.Retna Mony-9536"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26EC1203E",
+        "courseName": "Analog Electronic Circuit Design",
+        "shortName": "AECD",
+        "faculty": {
+          "name": "Dr.G R k Prasad",
+          "empId": "2902",
+          "language": null,
+          "raw": "Dr.G R k Prasad-2902"
+        },
+        "secondaryFaculty": null
+      }
+    ]
+  },
+  {
+    "id": "hon-ece-hostel-S-17",
+    "section": "S-17",
+    "program": "Honors",
+    "applicableBranches": [
+      "ECE"
+    ],
+    "branchLabel": "ECE",
+    "studentType": "Hosteler",
+    "trimester": "Trimester-02",
+    "academicYear": "2026-27",
+    "sourcePdf": "t6_52a2058f.pdf",
+    "courses": [
+      {
+        "courseCode": "26SC1203E",
+        "courseName": "Data Structures & Algorithms-1",
+        "shortName": "DSA-1",
+        "faculty": {
+          "name": "Dr. Sk.Razia",
+          "empId": "1229",
+          "language": null,
+          "raw": "Dr. Sk.Razia-1229"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26EC1101E",
+        "courseName": "Fundamental of IOT & Sensors",
+        "shortName": "FOIS",
+        "faculty": {
+          "name": "Dr MERIGALA RAJANIDEVI",
+          "empId": "8489",
+          "language": null,
+          "raw": "Dr MERIGALA RAJANIDEVI 8489"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26MT1202E",
+        "courseName": "Mathematics for AI",
+        "shortName": "MTAI",
+        "faculty": {
+          "name": "Dr D SATISH KUMAR",
+          "empId": "2999",
+          "language": null,
+          "raw": "Dr D SATISH KUMAR -2999"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26UC1204E",
+        "courseName": "Communication Skills For Engineers",
+        "shortName": "CSFE",
+        "faculty": {
+          "name": "Dr.M.K.Padma Lata",
+          "empId": "8722",
+          "language": null,
+          "raw": "Dr.M.K.Padma Lata-8722"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26EC1203E",
+        "courseName": "Analog Electronic Circuit Design",
+        "shortName": "AECD",
+        "faculty": null,
+        "secondaryFaculty": null
+      }
+    ]
+  },
+  {
+    "id": "hon-ece-hostel-S-18",
+    "section": "S-18",
+    "program": "Honors",
+    "applicableBranches": [
+      "ECE"
+    ],
+    "branchLabel": "ECE",
+    "studentType": "Hosteler",
+    "trimester": "Trimester-02",
+    "academicYear": "2026-27",
+    "sourcePdf": "t6_52a2058f.pdf",
+    "courses": [
+      {
+        "courseCode": "26SC1203E",
+        "courseName": "Data Structures & Algorithms-1",
+        "shortName": "DSA-1",
+        "faculty": {
+          "name": "Dr. S.Aravindan",
+          "empId": "6878",
+          "language": null,
+          "raw": "Dr. S.Aravindan-6878"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26EC1101E",
+        "courseName": "Fundamental of IOT & Sensors",
+        "shortName": "FOIS",
+        "faculty": {
+          "name": "Dr. K. V. VINEETHA",
+          "empId": "9061",
+          "language": null,
+          "raw": "Dr. K. V. VINEETHA 9061"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26MT1202E",
+        "courseName": "Mathematics for AI",
+        "shortName": "MTAI",
+        "faculty": {
+          "name": "Dr N SRIMANNARAYANA",
+          "empId": "4351",
+          "language": null,
+          "raw": "Dr N SRIMANNARAYANA-4351"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26UC1204E",
+        "courseName": "Communication Skills For Engineers",
+        "shortName": "CSFE",
+        "faculty": {
+          "name": "Dr T. Marchina N. Sangma",
+          "empId": "8640",
+          "language": null,
+          "raw": "Dr T. Marchina N. Sangma-8640"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26EC1203E",
+        "courseName": "Analog Electronic Circuit Design",
+        "shortName": "AECD",
+        "faculty": null,
+        "secondaryFaculty": null
+      }
+    ]
+  },
+  {
+    "id": "hon-ece-hostel-S-19",
+    "section": "S-19",
+    "program": "Honors",
+    "applicableBranches": [
+      "ECE"
+    ],
+    "branchLabel": "ECE",
+    "studentType": "Hosteler",
+    "trimester": "Trimester-02",
+    "academicYear": "2026-27",
+    "sourcePdf": "t6_52a2058f.pdf",
+    "courses": [
+      {
+        "courseCode": "26SC1203E",
+        "courseName": "Data Structures & Algorithms-1",
+        "shortName": "DSA-1",
+        "faculty": {
+          "name": "Dr. Arunabhaskar",
+          "empId": "7449",
+          "language": null,
+          "raw": "Dr. Arunabhaskar-7449"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26EC1101E",
+        "courseName": "Fundamental of IOT & Sensors",
+        "shortName": "FOIS",
+        "faculty": {
+          "name": "Mrs.CH.MANJUSHA",
+          "empId": "8298",
+          "language": null,
+          "raw": "Mrs.CH.MANJUSHA 8298"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26MT1202E",
+        "courseName": "Mathematics for AI",
+        "shortName": "MTAI",
+        "faculty": {
+          "name": "Dr W SRIDHAR",
+          "empId": "3906",
+          "language": null,
+          "raw": "Dr W SRIDHAR-3906"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26UC1204E",
+        "courseName": "Communication Skills For Engineers",
+        "shortName": "CSFE",
+        "faculty": {
+          "name": "Dr.M.Raja Ambethkar",
+          "empId": "2040",
+          "language": null,
+          "raw": "Dr.M.Raja Ambethkar-2040"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26EC1203E",
+        "courseName": "Analog Electronic Circuit Design",
+        "shortName": "AECD",
+        "faculty": null,
+        "secondaryFaculty": null
+      }
+    ]
+  },
+  {
+    "id": "hon-ece-hostel-S-20",
+    "section": "S-20",
+    "program": "Honors",
+    "applicableBranches": [
+      "ECE"
+    ],
+    "branchLabel": "ECE",
+    "studentType": "Hosteler",
+    "trimester": "Trimester-02",
+    "academicYear": "2026-27",
+    "sourcePdf": "t6_52a2058f.pdf",
+    "courses": [
+      {
+        "courseCode": "26SC1203E",
+        "courseName": "Data Structures & Algorithms-1",
+        "shortName": "DSA-1",
+        "faculty": {
+          "name": "Dr. Jeevan",
+          "empId": "7935",
+          "language": null,
+          "raw": "Dr. Jeevan-7935"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26EC1101E",
+        "courseName": "Fundamental of IOT & Sensors",
+        "shortName": "FOIS",
+        "faculty": {
+          "name": "DR.VIPUL AGARWAL",
+          "empId": "5041",
+          "language": null,
+          "raw": "DR.VIPUL AGARWAL 5041"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26MT1202E",
+        "courseName": "Mathematics for AI",
+        "shortName": "MTAI",
+        "faculty": {
+          "name": "Dr G V RAMANA REDDY",
+          "empId": "3155",
+          "language": null,
+          "raw": "Dr G V RAMANA REDDY-3155"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26UC1204E",
+        "courseName": "Communication Skills For Engineers",
+        "shortName": "CSFE",
+        "faculty": {
+          "name": "Dr.M.Ltha",
+          "empId": "2921",
+          "language": null,
+          "raw": "Dr.M.Ltha-2921"
+        },
+        "secondaryFaculty": null
+      },
+      {
+        "courseCode": "26EC1203E",
+        "courseName": "Analog Electronic Circuit Design",
+        "shortName": "AECD",
+        "faculty": {
+          "name": "Dr.NVK RAMESH",
+          "empId": "9627",
+          "language": null,
+          "raw": "Dr.NVK RAMESH-9627"
+        },
+        "secondaryFaculty": null
+      }
+    ]
+  }
+]

@@ -1,0 +1,305 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    match /{document=**} {
+      allow read, write: if false;
+    }
+
+    function isValidId(id) {
+      return id is string && id.size() >= 1 && id.size() <= 128 && id.matches('^[a-zA-Z0-9_\\-]+$');
+    }
+
+    function incoming() {
+      return request.resource.data;
+    }
+
+    function existing() {
+      return resource.data;
+    }
+
+    function isSignedIn() {
+      return request.auth != null;
+    }
+
+    function isVerified() {
+      return isSignedIn() && request.auth.token.email_verified == true;
+    }
+
+    function isOwner(userId) {
+      return isSignedIn() && request.auth.uid == userId;
+    }
+
+    function isVerifiedOwner(userId) {
+      return isVerified() && request.auth.uid == userId;
+    }
+
+    function parentUserExists(userId) {
+      return exists(/databases/$(database)/documents/users/$(userId));
+    }
+
+    function isValidUserProfile(data, userId) {
+      return data.keys().hasAll(['uid', 'name', 'regNo', 'branch', 'program', 'yearBatch', 'erpConnected', 'createdAt', 'updatedAt'])
+        && data.keys().hasOnly([
+          'uid', 'name', 'email', 'regNo', 'branch', 'program', 'tokenNumber',
+          'yearBatch', 'trimester', 'academicYear', 'section', 'selectedSectionId',
+          'studentType', 'erpConnected', 'erpUsername', 'notificationsEnabled',
+          'attendanceGoal', 'allowProfileView', 'allowSectionView',
+          'allowTimetableView', 'allowAttendanceView', 'createdAt', 'updatedAt'
+        ])
+        && data.uid is string && data.uid == userId && isValidId(data.uid)
+        && data.name is string && data.name.size() >= 1 && data.name.size() <= 120
+        && (!('email' in data) || (data.email is string && data.email.size() <= 120))
+        && data.regNo is string && data.regNo.size() >= 4 && data.regNo.size() <= 20 && data.regNo.matches('^[a-zA-Z0-9_\\-]+$')
+        && data.branch is string && data.branch.size() >= 2 && data.branch.size() <= 40
+        && data.program in ['Regular', 'Honors']
+        && (!('tokenNumber' in data) || data.tokenNumber == null || (data.tokenNumber is number && data.tokenNumber >= 0 && data.tokenNumber <= 99999))
+        && data.yearBatch is string && data.yearBatch.size() >= 2 && data.yearBatch.size() <= 12
+        && (!('trimester' in data) || (data.trimester is string && data.trimester.size() <= 24))
+        && (!('academicYear' in data) || (data.academicYear is string && data.academicYear.size() <= 16))
+        && (!('section' in data) || data.section == null || (data.section is string && data.section.size() <= 36))
+        && (!('selectedSectionId' in data) || data.selectedSectionId == null || (data.selectedSectionId is string && data.selectedSectionId.size() <= 48))
+        && (!('studentType' in data) || data.studentType in ['Day Scholars', 'Hosteler', 'All', 'Not Set'])
+        && data.erpConnected is bool
+        && (!('erpUsername' in data) || (data.erpUsername is string && data.erpUsername.size() <= 60))
+        && (!('notificationsEnabled' in data) || data.notificationsEnabled is bool)
+        && (!('attendanceGoal' in data) || (data.attendanceGoal is number && data.attendanceGoal >= 50 && data.attendanceGoal <= 100))
+        && (!('allowProfileView' in data) || data.allowProfileView is bool)
+        && (!('allowSectionView' in data) || data.allowSectionView is bool)
+        && (!('allowTimetableView' in data) || data.allowTimetableView is bool)
+        && (!('allowAttendanceView' in data) || data.allowAttendanceView is bool)
+        && data.createdAt is timestamp
+        && data.updatedAt is timestamp;
+    }
+
+    function isValidSharedProfile(data, regNo) {
+      return data.keys().hasAll(['ownerId', 'regNo', 'name', 'allowProfileView', 'updatedAt'])
+        && data.keys().hasOnly([
+          'ownerId', 'regNo', 'name', 'branch', 'program', 'section',
+          'overallAttendance', 'allowProfileView', 'allowSectionView',
+          'allowTimetableView', 'allowAttendanceView', 'updatedAt'
+        ])
+        && data.ownerId is string && isValidId(data.ownerId)
+        && data.regNo is string && data.regNo == regNo && isValidId(data.regNo)
+        && data.name is string && data.name.size() >= 1 && data.name.size() <= 120
+        && (!('branch' in data) || (data.branch is string && data.branch.size() <= 40))
+        && (!('program' in data) || data.program in ['Regular', 'Honors'])
+        && (!('section' in data) || data.section == null || (data.section is string && data.section.size() <= 36))
+        && (!('overallAttendance' in data) || data.overallAttendance == null || (data.overallAttendance is number && data.overallAttendance >= 0 && data.overallAttendance <= 100))
+        && data.allowProfileView is bool
+        && (!('allowSectionView' in data) || data.allowSectionView is bool)
+        && (!('allowTimetableView' in data) || data.allowTimetableView is bool)
+        && (!('allowAttendanceView' in data) || data.allowAttendanceView is bool)
+        && data.updatedAt is timestamp;
+    }
+
+    function isValidSubject(data, userId) {
+      return data.keys().hasAll(['ownerId', 'code', 'name', 'presentCount', 'absentCount', 'createdAt', 'updatedAt'])
+        && data.keys().hasOnly([
+          'ownerId', 'code', 'name', 'faculty', 'room', 'credits',
+          'presentCount', 'absentCount', 'createdAt', 'updatedAt'
+        ])
+        && data.ownerId is string && data.ownerId == userId && isValidId(data.ownerId)
+        && data.code is string && data.code.size() >= 2 && data.code.size() <= 20
+        && data.name is string && data.name.size() >= 2 && data.name.size() <= 120
+        && (!('faculty' in data) || (data.faculty is string && data.faculty.size() <= 120))
+        && (!('room' in data) || data.room == null || (data.room is string && data.room.size() <= 32))
+        && (!('credits' in data) || data.credits == null || (data.credits is number && data.credits >= 0 && data.credits <= 10))
+        && data.presentCount is number && data.presentCount >= 0 && data.presentCount <= 500
+        && data.absentCount is number && data.absentCount >= 0 && data.absentCount <= 500
+        && data.createdAt is timestamp
+        && data.updatedAt is timestamp;
+    }
+
+    function isValidTimetableSlot(data, userId) {
+      return data.keys().hasAll(['ownerId', 'dayOfWeek', 'subjectName', 'startTime', 'endTime', 'slotType', 'sortOrder', 'createdAt', 'updatedAt'])
+        && data.keys().hasOnly([
+          'ownerId', 'dayOfWeek', 'period', 'subjectCode', 'subjectName',
+          'componentType', 'section', 'faculty', 'startTime', 'endTime',
+          'room', 'slotType', 'sortOrder', 'isCurrent', 'createdAt', 'updatedAt'
+        ])
+        && data.ownerId is string && data.ownerId == userId && isValidId(data.ownerId)
+        && data.dayOfWeek in ['Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat']
+        && (!('period' in data) || data.period in ['S1', 'S2', 'S3', 'S4', 'S5', 'S6', 'S7'])
+        && (!('subjectCode' in data) || (data.subjectCode is string && data.subjectCode.size() <= 20))
+        && data.subjectName is string && data.subjectName.size() >= 2 && data.subjectName.size() <= 120
+        && (!('componentType' in data) || data.componentType == null || data.componentType in ['L', 'T', 'P', 'S'])
+        && (!('section' in data) || data.section == null || (data.section is string && data.section.size() <= 12))
+        && (!('faculty' in data) || data.faculty == null || (data.faculty is string && data.faculty.size() <= 120))
+        && data.startTime is string && data.startTime.size() >= 3 && data.startTime.size() <= 20
+        && data.endTime is string && data.endTime.size() >= 3 && data.endTime.size() <= 20
+        && (!('room' in data) || (data.room is string && data.room.size() <= 32))
+        && data.slotType in ['lecture', 'lab', 'break']
+        && data.sortOrder is number && data.sortOrder >= 0 && data.sortOrder <= 50
+        && (!('isCurrent' in data) || data.isCurrent is bool)
+        && data.createdAt is timestamp
+        && data.updatedAt is timestamp;
+    }
+
+    function isValidFriendRecord(data, userId) {
+      return data.keys().hasAll(['ownerId', 'friendRegNo', 'name', 'statusTone', 'createdAt', 'updatedAt'])
+        && data.keys().hasOnly([
+          'ownerId', 'friendRegNo', 'name', 'branch', 'program', 'tokenNumber',
+          'yearBatch', 'section', 'overallAttendance', 'statusTone', 'createdAt', 'updatedAt'
+        ])
+        && data.ownerId is string && data.ownerId == userId && isValidId(data.ownerId)
+        && data.friendRegNo is string && data.friendRegNo.size() >= 4 && data.friendRegNo.size() <= 20 && data.friendRegNo.matches('^[a-zA-Z0-9_\\-]+$')
+        && data.name is string && data.name.size() >= 1 && data.name.size() <= 120
+        && (!('branch' in data) || (data.branch is string && data.branch.size() <= 40))
+        && (!('program' in data) || data.program in ['Regular', 'Honors'])
+        && (!('tokenNumber' in data) || data.tokenNumber == null || (data.tokenNumber is number && data.tokenNumber >= 0 && data.tokenNumber <= 99999))
+        && (!('yearBatch' in data) || (data.yearBatch is string && data.yearBatch.size() <= 12))
+        && (!('section' in data) || data.section == null || (data.section is string && data.section.size() <= 36))
+        && (!('overallAttendance' in data) || data.overallAttendance == null || (data.overallAttendance is number && data.overallAttendance >= 0 && data.overallAttendance <= 100))
+        && data.statusTone in ['green', 'olive', 'amber', 'neutral']
+        && data.createdAt is timestamp
+        && data.updatedAt is timestamp;
+    }
+
+    function isValidNotification(data, userId) {
+      return data.keys().hasAll(['ownerId', 'title', 'subtitle', 'category', 'timeLabel', 'unread', 'createdAt', 'updatedAt'])
+        && data.keys().hasOnly([
+          'ownerId', 'title', 'subtitle', 'category', 'timeLabel',
+          'unread', 'createdAt', 'updatedAt'
+        ])
+        && data.ownerId is string && data.ownerId == userId && isValidId(data.ownerId)
+        && data.title is string && data.title.size() >= 2 && data.title.size() <= 140
+        && data.subtitle is string && data.subtitle.size() >= 2 && data.subtitle.size() <= 180
+        && data.category in ['Academic', 'Exam', 'Circular']
+        && data.timeLabel is string && data.timeLabel.size() >= 1 && data.timeLabel.size() <= 32
+        && data.unread is bool
+        && data.createdAt is timestamp
+        && data.updatedAt is timestamp;
+    }
+
+    match /test/{docId} {
+      allow get: if docId == 'connection';
+    }
+
+    match /sharedStudentProfiles/{regNo} {
+      allow get: if isValidId(regNo) && isSignedIn() && resource.data.allowProfileView == true;
+      allow create: if isValidId(regNo)
+        && isVerified()
+        && isValidSharedProfile(incoming(), regNo)
+        && incoming().ownerId == request.auth.uid
+        && incoming().updatedAt == request.time;
+      allow update: if isValidId(regNo)
+        && isVerified()
+        && isValidSharedProfile(incoming(), regNo)
+        && existing().ownerId == request.auth.uid
+        && incoming().ownerId == existing().ownerId
+        && incoming().updatedAt == request.time;
+      allow delete: if isValidId(regNo) && isVerified() && existing().ownerId == request.auth.uid;
+    }
+
+    match /users/{userId} {
+      allow get: if isValidId(userId) && isOwner(userId);
+      allow create: if isValidId(userId)
+        && isVerifiedOwner(userId)
+        && isValidUserProfile(incoming(), userId)
+        && incoming().createdAt == request.time
+        && incoming().updatedAt == request.time;
+      allow update: if isValidId(userId)
+        && isVerifiedOwner(userId)
+        && isValidUserProfile(incoming(), userId)
+        && incoming().uid == existing().uid
+        && incoming().createdAt == existing().createdAt
+        && incoming().updatedAt == request.time
+        && incoming().diff(existing()).affectedKeys().hasOnly([
+          'name', 'email', 'regNo', 'branch', 'program', 'tokenNumber',
+          'yearBatch', 'trimester', 'academicYear', 'section', 'selectedSectionId',
+          'studentType', 'erpConnected', 'erpUsername', 'notificationsEnabled',
+          'attendanceGoal', 'allowProfileView', 'allowSectionView',
+          'allowTimetableView', 'allowAttendanceView', 'updatedAt'
+        ]);
+      allow delete: if isValidId(userId) && isVerifiedOwner(userId);
+
+      match /subjects/{subjectId} {
+        allow get: if isValidId(userId) && isValidId(subjectId) && isOwner(userId) && parentUserExists(userId);
+        allow list: if isOwner(userId) && resource.data.ownerId == request.auth.uid;
+        allow create: if isValidId(userId) && isValidId(subjectId)
+          && isVerifiedOwner(userId)
+          && parentUserExists(userId)
+          && isValidSubject(incoming(), userId)
+          && incoming().createdAt == request.time
+          && incoming().updatedAt == request.time;
+        allow update: if isValidId(userId) && isValidId(subjectId)
+          && isVerifiedOwner(userId)
+          && parentUserExists(userId)
+          && isValidSubject(incoming(), userId)
+          && incoming().ownerId == existing().ownerId
+          && incoming().createdAt == existing().createdAt
+          && incoming().updatedAt == request.time
+          && incoming().diff(existing()).affectedKeys().hasOnly([
+            'presentCount', 'absentCount', 'room', 'faculty', 'credits', 'updatedAt'
+          ]);
+        allow delete: if isValidId(userId) && isValidId(subjectId) && isVerifiedOwner(userId) && parentUserExists(userId);
+      }
+
+      match /timetable/{slotId} {
+        allow get: if isValidId(userId) && isValidId(slotId) && isOwner(userId) && parentUserExists(userId);
+        allow list: if isOwner(userId) && resource.data.ownerId == request.auth.uid;
+        allow create: if isValidId(userId) && isValidId(slotId)
+          && isVerifiedOwner(userId)
+          && parentUserExists(userId)
+          && isValidTimetableSlot(incoming(), userId)
+          && incoming().createdAt == request.time
+          && incoming().updatedAt == request.time;
+        allow update: if isValidId(userId) && isValidId(slotId)
+          && isVerifiedOwner(userId)
+          && parentUserExists(userId)
+          && isValidTimetableSlot(incoming(), userId)
+          && incoming().ownerId == existing().ownerId
+          && incoming().createdAt == existing().createdAt
+          && incoming().updatedAt == request.time
+          && incoming().diff(existing()).affectedKeys().hasOnly([
+            'dayOfWeek', 'period', 'subjectCode', 'subjectName', 'componentType',
+            'section', 'faculty', 'startTime', 'endTime', 'room', 'slotType',
+            'sortOrder', 'isCurrent', 'updatedAt'
+          ]);
+        allow delete: if isValidId(userId) && isValidId(slotId) && isVerifiedOwner(userId) && parentUserExists(userId);
+      }
+
+      match /friends/{friendId} {
+        allow get: if isValidId(userId) && isValidId(friendId) && isOwner(userId) && parentUserExists(userId);
+        allow list: if isOwner(userId) && resource.data.ownerId == request.auth.uid;
+        allow create: if isValidId(userId) && isValidId(friendId)
+          && isVerifiedOwner(userId)
+          && parentUserExists(userId)
+          && isValidFriendRecord(incoming(), userId)
+          && incoming().createdAt == request.time
+          && incoming().updatedAt == request.time;
+        allow update: if isValidId(userId) && isValidId(friendId)
+          && isVerifiedOwner(userId)
+          && parentUserExists(userId)
+          && isValidFriendRecord(incoming(), userId)
+          && incoming().ownerId == existing().ownerId
+          && incoming().createdAt == existing().createdAt
+          && incoming().updatedAt == request.time
+          && incoming().diff(existing()).affectedKeys().hasOnly([
+            'overallAttendance', 'statusTone', 'branch', 'program', 'yearBatch', 'section', 'updatedAt'
+          ]);
+        allow delete: if isValidId(userId) && isValidId(friendId) && isVerifiedOwner(userId) && parentUserExists(userId);
+      }
+
+      match /notifications/{notifId} {
+        allow get: if isValidId(userId) && isValidId(notifId) && isOwner(userId) && parentUserExists(userId);
+        allow list: if isOwner(userId) && resource.data.ownerId == request.auth.uid;
+        allow create: if isValidId(userId) && isValidId(notifId)
+          && isVerifiedOwner(userId)
+          && parentUserExists(userId)
+          && isValidNotification(incoming(), userId)
+          && incoming().createdAt == request.time
+          && incoming().updatedAt == request.time;
+        allow update: if isValidId(userId) && isValidId(notifId)
+          && isVerifiedOwner(userId)
+          && parentUserExists(userId)
+          && isValidNotification(incoming(), userId)
+          && incoming().ownerId == existing().ownerId
+          && incoming().createdAt == existing().createdAt
+          && incoming().updatedAt == request.time
+          && incoming().diff(existing()).affectedKeys().hasOnly(['unread', 'updatedAt']);
+        allow delete: if isValidId(userId) && isValidId(notifId) && isVerifiedOwner(userId) && parentUserExists(userId);
+      }
+    }
+  }
+}
