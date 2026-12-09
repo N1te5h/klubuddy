@@ -22,11 +22,13 @@ import {
   deriveSubjectsForStudent,
   findStudentByRegNo,
   getCurrentDayOfWeek,
+  getStudentTimetableRecord,
   loadKluDatabase,
   type KluDatabase,
 } from './services/kluDatabase';
 import {
   clearActiveRegNoSession,
+  computeOverallAttendance,
   createInitialDataFromStudent,
   fetchLinkedFirebaseRegNo,
   getActiveRegNoSession,
@@ -468,8 +470,16 @@ function AppShell() {
   };
 
   const handleAddFriend = (student: StudentDirectoryRecord) => {
-    if (!appData) return;
+    if (!appData || !kluDb) return;
     if (appData.friends.some((f) => f.friendRegNo === student.regNo)) return;
+    const localFriend = loadStudentLocalData(student.regNo, kluDb);
+    const friendTt = getStudentTimetableRecord(kluDb, student);
+    const resolvedSection =
+      localFriend?.profile.section ?? friendTt?.primarySection ?? null;
+    const resolvedAttendance = localFriend
+      ? computeOverallAttendance(localFriend.subjects)
+      : null;
+
     const newFriend: FriendRecord = {
       id: `fr-${student.regNo}`,
       friendRegNo: student.regNo,
@@ -478,13 +488,28 @@ function AppShell() {
       program: student.program,
       tokenNumber: student.tokenNumber,
       yearBatch: student.batch,
-      section: null,
-      overallAttendance: null,
-      statusTone: 'neutral',
+      section: resolvedSection,
+      overallAttendance: resolvedAttendance,
+      statusTone:
+        resolvedAttendance !== null
+          ? resolvedAttendance >= 80
+            ? 'green'
+            : 'amber'
+          : 'neutral',
     };
     commitAppData({
       ...appData,
       friends: [newFriend, ...appData.friends],
+    });
+  };
+
+  const handleRemoveFriend = (friendRegNo: string) => {
+    if (!appData) return;
+    commitAppData({
+      ...appData,
+      friends: appData.friends.filter(
+        (f) => f.friendRegNo.toUpperCase() !== friendRegNo.toUpperCase(),
+      ),
     });
   };
 
@@ -708,6 +733,10 @@ function AppShell() {
               subjects={appData.subjects}
               friends={appData.friends}
               onUpdateSubjectCounts={handleUpdateSubjectCounts}
+              onOpenClassmate={(student) => {
+                setSelectedClassmate(student);
+                navigate('classmate-profile');
+              }}
               onNavigate={navigate}
               onBack={goBack}
             />
@@ -736,10 +765,12 @@ function AppShell() {
               kluDb={kluDb}
               screen={screen}
               profile={appData.profile}
+              userTimetable={appData.timetable}
               friends={appData.friends}
               selectedClassmate={selectedClassmate}
               onSelectClassmate={setSelectedClassmate}
               onAddFriend={handleAddFriend}
+              onRemoveFriend={handleRemoveFriend}
               onUpdateProfile={handleUpdateProfile}
               onNavigate={navigate}
               onBack={goBack}

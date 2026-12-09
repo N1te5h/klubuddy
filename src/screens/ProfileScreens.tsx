@@ -9,7 +9,6 @@ import {
   IdCard,
   LayoutGrid,
   Link2,
-  Lock,
   LogOut,
   Mail,
   Pencil,
@@ -79,11 +78,6 @@ export function ProfileScreens({
       { label: 'Branch / Department', value: `B.Tech ${profile.branch} (${profile.program})`, icon: GraduationCap },
       { label: 'Batch & Academic Year', value: `${profile.yearBatch} (${profile.academicYear})`, icon: Calendar },
       { label: 'Section', value: profile.section || 'Data Not Available (Not Selected)', icon: Users },
-      {
-        label: 'Registration Token Number',
-        value: profile.tokenNumber !== null ? `#${profile.tokenNumber}` : 'Data Not Available',
-        icon: Shield,
-      },
       {
         label: 'University Email',
         value: profile.email || 'Data Not Available',
@@ -305,7 +299,7 @@ export function ProfileScreens({
       {
         key: 'allowProfileView',
         title: 'Allow Classmates to View My Profile',
-        desc: 'Lets verified Y26 students look up your Name, Branch, Program and Token.',
+        desc: 'Lets verified Y26 students look up your Name, Branch and Program.',
       },
       {
         key: 'allowSectionView',
@@ -418,7 +412,7 @@ export function ProfileScreens({
               {profile.section ? ` · ${profile.section}` : ''}
             </p>
             <p className="text-[12.5px] font-semibold text-[#6B7280] mt-0.5 tabular-nums">
-              Reg No: {profile.regNo} · Token #{profile.tokenNumber ?? 'N/A'}
+              Reg No: {profile.regNo}
             </p>
           </div>
         </section>
@@ -503,25 +497,6 @@ export function ProfileScreens({
                 </p>
                 <p className="text-[11.5px] text-[#6B7280] truncate">
                   Control profile, timetable &amp; attendance visibility
-                </p>
-              </div>
-            </div>
-            <ChevronRight className="w-4 h-4 text-[#6B7280] shrink-0" />
-          </button>
-
-          <button
-            type="button"
-            onClick={() => onNavigate('token-verify')}
-            className="w-full bg-white rounded-[18px] px-4 py-3.5 shadow-[0_3px_12px_rgba(0,0,0,0.04)] border border-black/[0.03] flex items-center justify-between gap-3 text-left hover:bg-[#FFF9FA] transition-colors"
-          >
-            <div className="flex items-center gap-3.5 min-w-0">
-              <Lock className="w-5 h-5 text-[#E51926] shrink-0" />
-              <div className="min-w-0">
-                <p className="font-display text-[14.5px] font-extrabold text-[#1A1A1E]">
-                  Token &amp; ID Lookup
-                </p>
-                <p className="text-[11.5px] text-[#6B7280] truncate">
-                  Verify all {kluDb.students.length.toLocaleString()} Y26 student records
                 </p>
               </div>
             </div>

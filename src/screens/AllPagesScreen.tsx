@@ -12,23 +12,22 @@ const PAGE_GROUPS: {
   items: { id: ScreenName; title: string; desc: string }[];
 }[] = [
   {
-    group: 'Entry & Authentication (4)',
+    group: 'Entry & Authentication (3)',
     items: [
       { id: 'splash', title: '1. App Launch Splash', desc: 'KLU Buddy brand launch screen' },
       { id: 'onboarding', title: '2. Campus Onboarding', desc: '3-step KLU Student Hub intro' },
       { id: 'login', title: '3. Student ID Login', desc: 'Registration Number & Google Sign-In' },
-      { id: 'token-verify', title: '4. Token & ID Verification', desc: 'Verify any of 5,207 Y26 registration tokens' },
     ],
   },
   {
     group: 'Dashboard & Profile (6)',
     items: [
-      { id: 'home', title: '5. Student Home Dashboard', desc: 'Profile summary, attendance, classes & alerts' },
-      { id: 'profile', title: '6. Profile & Settings Hub', desc: 'Account controls & quick settings' },
-      { id: 'my-details', title: '7. My Official Student Details', desc: 'Reg.No., Branch, Program, Token & Section' },
-      { id: 'section-picker', title: '8. Section & Hostel/Day Selection', desc: 'Choose eligible Y26 Trimester-02 section' },
-      { id: 'privacy-permissions', title: '9. Classmate Privacy Permissions', desc: 'Control what classmates can view' },
-      { id: 'all-pages', title: '10. All 36 Pages Directory', desc: 'Full connected app sitemap' },
+      { id: 'home', title: '4. Student Home Dashboard', desc: 'Profile summary, attendance, classes & alerts' },
+      { id: 'profile', title: '5. Profile & Settings Hub', desc: 'Account controls & quick settings' },
+      { id: 'my-details', title: '6. My Official Student Details', desc: 'Reg.No., Branch, Program & Section' },
+      { id: 'section-picker', title: '7. Section & Hostel/Day Selection', desc: 'Choose eligible Y26 Trimester-02 section' },
+      { id: 'privacy-permissions', title: '8. Classmate Privacy Permissions', desc: 'Control what classmates can view' },
+      { id: 'all-pages', title: '9. All Pages Directory', desc: 'Full connected app sitemap' },
     ],
   },
   {
@@ -93,7 +92,7 @@ export function AllPagesScreen({ onNavigate, onBack }: AllPagesScreenProps) {
   return (
     <div className="flex-1 bg-[#FAF9FA] pb-6 lg:pb-8">
       <PageHeader
-        title="All Connected Pages (36)"
+        title="All Connected Pages"
         subtitle="Every page connected to the centralized KLU Buddy database"
         onBack={onBack}
       />

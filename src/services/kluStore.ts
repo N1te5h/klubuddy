@@ -41,7 +41,7 @@ export const DEFAULT_PERMISSIONS: ClassmatePermissions = {
   allowProfileView: true,
   allowSectionView: true,
   allowTimetableView: true,
-  allowAttendanceView: false,
+  allowAttendanceView: true,
 };
 
 export function createInitialDataFromStudent(

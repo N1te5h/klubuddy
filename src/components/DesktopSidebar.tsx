@@ -70,12 +70,12 @@ const SIDEBAR_ITEMS: {
   },
   {
     id: 'friends',
-    match: ['friends', 'classmate-profile', 'token-verify'],
-    label: 'Classmates & Tokens',
+    match: ['friends', 'classmate-profile'],
+    label: 'Friends & Classmates',
     icon: Users,
   },
   { id: 'notifications', match: ['notifications'], label: 'Notifications', icon: Bell },
-  { id: 'all-pages', match: ['all-pages'], label: 'All 36 Pages', icon: LayoutGrid },
+  { id: 'all-pages', match: ['all-pages'], label: 'All Pages', icon: LayoutGrid },
   {
     id: 'profile',
     match: ['profile', 'my-details', 'section-picker', 'privacy-permissions', 'help-support'],

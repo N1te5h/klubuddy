@@ -14,8 +14,14 @@ import { AttendanceRing, CardWaveAccent, StudentAvatar } from '../components/Bra
 import { DataUnavailableCard } from '../components/DataUnavailableCard';
 import { PageHeader } from '../components/PageHeader';
 import { computeOverallAttendance, getClassmatePermissionSnapshot } from '../services/kluStore';
-import type { KluDatabase } from '../services/kluDatabase';
-import type { FriendRecord, ScreenName, Subject, UserProfile } from '../types/klu';
+import { getStudentTimetableRecord, type KluDatabase } from '../services/kluDatabase';
+import type {
+  FriendRecord,
+  ScreenName,
+  StudentDirectoryRecord,
+  Subject,
+  UserProfile,
+} from '../types/klu';
 
 interface AttendanceScreensProps {
   kluDb: KluDatabase;
@@ -24,6 +30,7 @@ interface AttendanceScreensProps {
   subjects: Subject[];
   friends: FriendRecord[];
   onUpdateSubjectCounts: (subjectId: string, presentCount: number, absentCount: number) => void;
+  onOpenClassmate?: (student: StudentDirectoryRecord) => void;
   onNavigate: (screen: ScreenName) => void;
   onBack: () => void;
 }
@@ -35,6 +42,7 @@ export function AttendanceScreens({
   subjects,
   friends,
   onUpdateSubjectCounts,
+  onOpenClassmate,
   onNavigate,
   onBack,
 }: AttendanceScreensProps) {
@@ -412,23 +420,44 @@ export function AttendanceScreens({
               <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-2.5">
                 {friends.map((f) => {
                   const snap = getClassmatePermissionSnapshot(f.friendRegNo);
+                  const realRecord = kluDb.studentByRegNo.get(f.friendRegNo.toUpperCase());
+                  const tt = realRecord ? getStudentTimetableRecord(kluDb, realRecord) : null;
                   const allowed = snap.permissions.allowProfileView && snap.permissions.allowAttendanceView;
                   const att = allowed ? snap.overallAttendance ?? f.overallAttendance : null;
+                  const secLabel = snap.permissions.allowSectionView
+                    ? snap.section || f.section || tt?.primarySection
+                    : null;
                   return (
                     <div
                       key={f.id}
-                      onClick={() => onNavigate('friends')}
+                      onClick={() => {
+                        if (realRecord && onOpenClassmate) {
+                          onOpenClassmate(realRecord);
+                        } else {
+                          onNavigate('friends');
+                        }
+                      }}
                       role="button"
                       tabIndex={0}
                       onKeyDown={(e) => {
-                        if (e.key === 'Enter' || e.key === ' ') onNavigate('friends');
+                        if (e.key === 'Enter' || e.key === ' ') {
+                          if (realRecord && onOpenClassmate) {
+                            onOpenClassmate(realRecord);
+                          } else {
+                            onNavigate('friends');
+                          }
+                        }
                       }}
-                      className="bg-white rounded-2xl p-3.5 border border-black/[0.04] shadow-[0_3px_12px_rgba(0,0,0,0.03)] flex items-center gap-3 cursor-pointer"
+                      className="bg-white rounded-2xl p-3.5 border border-black/[0.04] shadow-[0_3px_12px_rgba(0,0,0,0.03)] flex items-center gap-3 cursor-pointer hover:bg-[#FFF9FA] transition-colors"
                     >
                       <StudentAvatar name={f.name} sizeClass="w-11 h-11" />
                       <div className="flex-1 min-w-0">
                         <p className="font-display text-[13.5px] font-bold text-[#1A1A1E] truncate">
                           {f.name}
+                        </p>
+                        <p className="text-[11px] text-[#6B7280] truncate">
+                          B.Tech {f.branch}
+                          {secLabel ? ` · ${secLabel}` : ''}
                         </p>
                         {!allowed ? (
                           <p className="text-[11.5px] text-[#6B7280] inline-flex items-center gap-1 mt-0.5">
@@ -437,7 +466,7 @@ export function AttendanceScreens({
                           </p>
                         ) : (
                           <p className="text-[12px] font-semibold text-[#C40D1B] tabular-nums mt-0.5">
-                            {att !== null ? `${att}% Overall` : 'Data Not Available'}
+                            {att !== null ? `${att}% Overall` : tt ? `${tt.slots.length} weekly classes` : 'View Profile'}
                           </p>
                         )}
                       </div>

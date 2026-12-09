@@ -171,8 +171,7 @@ export function LoginScreen({
                       {matchedStudent.name}
                     </p>
                     <p className="text-[11.5px] text-[#374151] tabular-nums mt-0.5">
-                      B.Tech {matchedStudent.branch} ({matchedStudent.program}) · Token #
-                      {matchedStudent.tokenNumber ?? 'N/A'}
+                      B.Tech {matchedStudent.branch} ({matchedStudent.program}) · {matchedStudent.batch}
                     </p>
                   </div>
                 </div>

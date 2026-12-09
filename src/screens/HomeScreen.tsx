@@ -79,8 +79,8 @@ export function HomeScreen({
   const hubShortcuts: { id: ScreenName; label: string; icon: typeof CalendarDays }[] = [
     { id: 'academic-calendar', label: 'Calendar', icon: CalendarDays },
     { id: 'faculty-directory', label: 'Faculty', icon: GraduationCap },
-    { id: 'token-verify', label: 'Token ID', icon: IdCard },
-    { id: 'all-pages', label: 'All 36 Pages', icon: LayoutGrid },
+    { id: 'reg-option-forms', label: 'Sections', icon: IdCard },
+    { id: 'all-pages', label: 'All Pages', icon: LayoutGrid },
   ];
 
   const t2Term = kluDb.calendar.terms.find((t) => t.id === 'trimester-2') ?? kluDb.calendar.terms[0];
