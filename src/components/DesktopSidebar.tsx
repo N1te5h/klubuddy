@@ -11,7 +11,7 @@ import {
   User,
   Users,
 } from 'lucide-react';
-import { KluCapIcon, KluWordmark, StudentAvatar } from './BrandMark';
+import { KluLogo, KluWordmark, StudentAvatar } from './BrandMark';
 import { PWAInstallButton } from './PWAInstallBanner';
 import type { ScreenName, UserProfile } from '../types/klu';
 
@@ -99,9 +99,7 @@ export function DesktopSidebar({
           onClick={() => onNavigate('home')}
           className="w-full flex items-center gap-3 px-2 pb-4 border-b border-black/[0.06] text-left"
         >
-          <div className="w-10 h-10 rounded-full bg-[#C40D1B] flex items-center justify-center shrink-0 shadow-[0_3px_10px_rgba(196,13,27,0.28)]">
-            <KluCapIcon className="w-5 h-5 text-white" />
-          </div>
+          <KluLogo className="w-10 h-10" />
           <div className="min-w-0">
             <KluWordmark size="sm" />
             <p className="text-[11px] text-[#6B7280] font-medium truncate">

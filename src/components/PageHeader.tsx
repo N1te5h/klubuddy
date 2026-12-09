@@ -1,6 +1,6 @@
 import type { ReactNode } from 'react';
 import { ArrowLeft } from 'lucide-react';
-import { KluCapIcon, KluWordmark, TopCornerWave } from './BrandMark';
+import { KluLogo, KluWordmark, TopCornerWave } from './BrandMark';
 
 interface PageHeaderProps {
   title: string;
@@ -44,9 +44,7 @@ export function PageHeader({
             )}
 
             <div className="flex items-center gap-2.5">
-              <div className="w-9 h-9 rounded-full bg-[#C40D1B] flex items-center justify-center shadow-[0_3px_10px_rgba(196,13,27,0.28)] shrink-0">
-                <KluCapIcon className="w-5 h-5 text-white" />
-              </div>
+              <KluLogo className="w-10 h-10" />
               <div className="leading-tight">
                 <KluWordmark size="sm" />
                 <p className="text-[10.5px] font-medium text-[#6B7280] leading-none mt-0.5">

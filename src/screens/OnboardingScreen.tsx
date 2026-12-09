@@ -3,6 +3,7 @@ import { ArrowRight } from 'lucide-react';
 import {
   BottomCornerWave,
   CampusIllustration,
+  KluLogo,
   KluWordmark,
   SimplifiedUnderlineSwash,
   TopCornerWave,
@@ -49,7 +50,8 @@ export function OnboardingScreen({ onComplete }: OnboardingScreenProps) {
     <div className="min-h-dvh w-full bg-white flex flex-col lg:grid lg:grid-cols-2 relative overflow-hidden">
       {/* Left Desktop Showcase */}
       <div className="hidden lg:flex flex-col justify-between bg-[#FFF6F7] p-12 border-r border-black/[0.05] relative overflow-hidden">
-        <div className="relative z-10">
+        <div className="relative z-10 flex items-center gap-3">
+          <KluLogo className="w-10 h-10" />
           <KluWordmark size="md" />
         </div>
         <div className="max-w-[440px] mx-auto w-full relative z-10">

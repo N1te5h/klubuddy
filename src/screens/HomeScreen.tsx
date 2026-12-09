@@ -15,7 +15,7 @@ import {
 import {
   AttendanceRing,
   CardWaveAccent,
-  KluCapIcon,
+  KluLogo,
   KluWordmark,
   StudentAvatar,
 } from '../components/BrandMark';
@@ -92,9 +92,7 @@ export function HomeScreen({
       {/* Top Mobile Brand Bar — matching reference image */}
       <header className="px-4 pt-3.5 pb-2 flex items-center justify-between lg:hidden">
         <div className="flex items-center gap-3 min-w-0">
-          <div className="w-11 h-11 rounded-full bg-gradient-to-br from-[#E51926] to-[#B40A17] flex items-center justify-center shrink-0 shadow-[0_4px_12px_rgba(196,13,27,0.28)]">
-            <KluCapIcon className="w-6 h-6 text-white" />
-          </div>
+          <KluLogo className="w-11 h-11" />
           <div className="min-w-0">
             <div className="leading-none">
               <KluWordmark size="md" />

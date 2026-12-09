@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react';
 import {
   BottomCornerWave,
-  KluCapIcon,
+  KluLogo,
   KluWordmark,
   TopCornerWave,
 } from '../components/BrandMark';
@@ -42,8 +42,11 @@ export function SplashScreen({ onFinish }: SplashScreenProps) {
 
       {/* Centered branding */}
       <div className="flex flex-col items-center justify-center px-6 -mt-6 text-center z-10">
-        <div className="mb-2.5 flex items-center justify-center">
-          <KluCapIcon className="w-[78px] h-[78px] text-[#C40D1B] drop-shadow-[0_6px_14px_rgba(196,13,27,0.18)]" />
+        <div className="mb-3 flex items-center justify-center">
+          <KluLogo
+            variant="bare"
+            className="w-[108px] h-[108px] drop-shadow-[0_6px_16px_rgba(196,13,27,0.14)]"
+          />
         </div>
         <KluWordmark size="xl" />
         <p className="mt-2 text-[15px] font-medium text-[#4B5563]">

@@ -3,6 +3,7 @@ import { ArrowRight, CheckCircle2, IdCard, ShieldCheck } from 'lucide-react';
 import {
   BottomCornerWave,
   KluCapIcon,
+  KluLogo,
   KluWordmark,
   TopCornerWave,
 } from '../components/BrandMark';
@@ -60,9 +61,7 @@ export function LoginScreen({
       {/* Left Desktop Showcase */}
       <div className="hidden lg:flex flex-col justify-between bg-[#C40D1B] text-white p-12 relative overflow-hidden">
         <div className="flex items-center gap-3 relative z-10">
-          <div className="w-11 h-11 rounded-2xl bg-white/15 flex items-center justify-center">
-            <KluCapIcon className="w-6 h-6 text-white" />
-          </div>
+          <KluLogo className="w-12 h-12 shadow-[0_4px_14px_rgba(0,0,0,0.18)]" />
           <div>
             <p className="font-display font-extrabold text-[20px] leading-none">KLU Buddy</p>
             <p className="text-[12px] text-white/80 mt-0.5">KL University • Y26 Student Hub</p>
@@ -118,7 +117,7 @@ export function LoginScreen({
         </div>
 
         <div className="w-full max-w-[440px] mx-auto px-5 sm:px-6 py-4 lg:py-10 my-auto flex flex-col items-center z-10">
-          <KluCapIcon className="w-[54px] h-[54px] text-[#C40D1B] mb-2" />
+          <KluLogo variant="bare" className="w-[82px] h-[82px] mb-2" />
           <KluWordmark size="lg" />
 
           <h1 className="mt-5 font-display text-[23px] font-extrabold text-[#1A1A1E] text-center">

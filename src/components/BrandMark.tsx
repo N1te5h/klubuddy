@@ -25,6 +25,39 @@ export function KluCapIcon({ className = 'w-6 h-6 text-white' }: { className?: s
   );
 }
 
+export const KLU_LOGO_SRC = '/assets/aistudio/image_bc138e33.png';
+
+export function KluLogo({
+  className = 'w-11 h-11',
+  alt = 'KLU Buddy Logo',
+  variant = 'badge',
+}: {
+  className?: string;
+  alt?: string;
+  variant?: 'badge' | 'bare';
+}) {
+  if (variant === 'bare') {
+    return (
+      <img
+        src={KLU_LOGO_SRC}
+        alt={alt}
+        className={`rounded-full object-contain select-none ${className}`}
+      />
+    );
+  }
+  return (
+    <div
+      className={`rounded-full bg-white border border-black/[0.06] shadow-[0_3px_12px_rgba(0,0,0,0.08)] p-[2px] flex items-center justify-center overflow-hidden shrink-0 ${className}`}
+    >
+      <img
+        src={KLU_LOGO_SRC}
+        alt={alt}
+        className="w-full h-full rounded-full object-contain select-none"
+      />
+    </div>
+  );
+}
+
 export function KluWordmark({ size = 'md' }: { size?: 'sm' | 'md' | 'lg' | 'xl' }) {
   const textSize =
     size === 'xl'
