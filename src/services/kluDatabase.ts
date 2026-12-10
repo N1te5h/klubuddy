@@ -1,5 +1,6 @@
 import type {
   AcademicCalendarData,
+  ClusterGroup,
   DayOfWeek,
   FacultyDirectoryEntry,
   NotificationItem,
@@ -32,6 +33,32 @@ export function normalizeSectionCode(sec: string): string {
   const m = sec.trim().toUpperCase().match(/^([A-Z]+)-?0*(\d+)$/);
   if (!m) return sec.trim().toUpperCase();
   return `${m[1]}-${m[2].padStart(2, '0')}`;
+}
+
+export function extractSectionNumber(sec: string): number | null {
+  const m = sec.trim().toUpperCase().match(/^[A-Z]+-?0*(\d+)/);
+  return m ? Number(m[1]) : null;
+}
+
+export function deriveClusterFromSection(sec: string | null | undefined): string | null {
+  if (!sec) return null;
+  const firstPart = sec.split('/')[0]?.trim() || sec;
+  const num = extractSectionNumber(firstPart);
+  if (num === null || Number.isNaN(num) || num <= 0) return null;
+  const start = Math.floor((num - 1) / 8) * 8 + 1;
+  return `S${start}–S${start + 7}`;
+}
+
+export function deduplicateTimetableSlots(slots: TimetableSlot[]): TimetableSlot[] {
+  const seen = new Set<string>();
+  const out: TimetableSlot[] = [];
+  for (const s of slots) {
+    const key = `${s.dayOfWeek}|${s.period || s.sortOrder}|${s.subjectCode}`;
+    if (seen.has(key)) continue;
+    seen.add(key);
+    out.push(s);
+  }
+  return out.sort((a, b) => a.sortOrder - b.sortOrder);
 }
 
 export function getCurrentDayOfWeek(date = new Date()): DayOfWeek | null {
@@ -428,8 +455,113 @@ export function getStudentTimetableRecord(
 
   return {
     ...raw,
-    slots: resolvedSlots,
+    slots: deduplicateTimetableSlots(resolvedSlots),
   };
+}
+
+export function hasSectionTimetable(db: KluDatabase, sectionCode: string): boolean {
+  const canon = normalizeSectionCode(sectionCode);
+  if (db.timetables.sectionTimetables?.[canon]?.slots.length) return true;
+  for (const rec of Object.values(db.timetables.studentTimetables)) {
+    if (rec.slots.some((s) => s.section && normalizeSectionCode(s.section) === canon)) {
+      return true;
+    }
+  }
+  return false;
+}
+
+export function getSectionTimetableSlots(
+  db: KluDatabase,
+  section: SectionOffering,
+  branchOverride?: string,
+): TimetableSlot[] {
+  const canon = normalizeSectionCode(section.section);
+  const central = db.timetables.sectionTimetables?.[canon];
+  let rawSlots: TimetableSlot[] = central ? [...central.slots] : [];
+
+  if (rawSlots.length === 0) {
+    for (const rec of Object.values(db.timetables.studentTimetables)) {
+      for (const s of rec.slots) {
+        if (s.section && normalizeSectionCode(s.section) === canon) {
+          rawSlots.push(s);
+        }
+      }
+    }
+  }
+
+  const branchForLookup = branchOverride || section.applicableBranches[0] || 'CSE';
+  const enriched = rawSlots.map((slot) => {
+    const resolved = resolveFacultyForCourseSection(
+      db,
+      branchForLookup,
+      section.program,
+      canon,
+      slot.subjectCode,
+    );
+    const matchingCourse =
+      section.courses.find(
+        (c) => (c.courseCode || '').trim().toUpperCase() === slot.subjectCode.trim().toUpperCase(),
+      ) ??
+      (slot.subjectCode.trim().toUpperCase().startsWith('26FL')
+        ? section.courses.find((c) => c.courseName.toLowerCase().includes('foreign language'))
+        : undefined);
+
+    const directFaculty = matchingCourse?.faculty
+      ? matchingCourse.faculty.empId
+        ? `${matchingCourse.faculty.name} (${matchingCourse.faculty.empId})`
+        : matchingCourse.faculty.name
+      : null;
+
+    return {
+      ...slot,
+      section: canon,
+      faculty: resolved?.facultyLabel ?? directFaculty ?? slot.faculty ?? null,
+    };
+  });
+
+  return deduplicateTimetableSlots(enriched);
+}
+
+export function buildClusterGroups(
+  sections: SectionOffering[],
+  db?: KluDatabase,
+): ClusterGroup[] {
+  const bucketMap = new Map<string, ClusterGroup>();
+
+  const sortedSections = [...sections].sort((a, b) => {
+    const na = extractSectionNumber(a.section) ?? 999;
+    const nb = extractSectionNumber(b.section) ?? 999;
+    return (
+      a.program.localeCompare(b.program) ||
+      a.studentType.localeCompare(b.studentType) ||
+      na - nb
+    );
+  });
+
+  for (const sec of sortedSections) {
+    const rangeLabel = deriveClusterFromSection(sec.section) ?? 'Other Sections';
+    const clusterId = `${sec.program}|${sec.studentType}|${rangeLabel}`;
+    let grp = bucketMap.get(clusterId);
+    if (!grp) {
+      const typeTag = sec.studentType === 'All' ? sec.branchLabel : sec.studentType;
+      grp = {
+        id: clusterId,
+        rangeLabel,
+        label: `${rangeLabel} (${typeTag})`,
+        program: sec.program,
+        studentType: sec.studentType,
+        sections: [],
+        timetableCount: 0,
+      };
+      bucketMap.set(clusterId, grp);
+    }
+    grp.sections.push(sec);
+    if (db && hasSectionTimetable(db, sec.section)) {
+      grp.timetableCount += 1;
+    }
+  }
+
+  return Array.from(bucketMap.values());
 }
 
 export function getTimetablePeriods(db: KluDatabase): PeriodSlotDefinition[] {

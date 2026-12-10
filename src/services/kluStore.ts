@@ -10,8 +10,10 @@ import {
 } from 'firebase/firestore';
 import { auth, db, handleFirestoreError, OperationType } from '../lib/firebase';
 import {
+  deriveClusterFromSection,
   deriveNotificationsFromCalendar,
   deriveSubjectsForStudent,
+  getSectionTimetableSlots,
   getStudentTimetableRecord,
   type KluDatabase,
 } from './kluDatabase';
@@ -64,6 +66,9 @@ export function createInitialDataFromStudent(
     trimester: student.trimester,
     academicYear: student.academicYear,
     section: overrides?.section ?? mappedTimetable?.primarySection ?? null,
+    cluster:
+      overrides?.cluster ??
+      deriveClusterFromSection(overrides?.section ?? mappedTimetable?.primarySection),
     selectedSectionId,
     studentType:
       overrides?.studentType ??
@@ -138,6 +143,37 @@ export function loadStudentLocalData(
       unread: readMap.has(n.id) ? Boolean(readMap.get(n.id)) : n.unread,
     }));
 
+    const chosenSection = parsed.profile.selectedSectionId
+      ? kluDb.sectionById.get(parsed.profile.selectedSectionId) ?? null
+      : null;
+
+    if (chosenSection) {
+      const sectionSlots = getSectionTimetableSlots(
+        kluDb,
+        chosenSection,
+        parsed.profile.branch,
+      );
+      const mergedProfile: UserProfile = {
+        ...parsed.profile,
+        section: chosenSection.section,
+        cluster: parsed.profile.cluster ?? deriveClusterFromSection(chosenSection.section),
+      };
+      const mergedSubjects = deriveSubjectsForStudent(
+        kluDb,
+        mergedProfile.branch,
+        mergedProfile.program,
+        chosenSection.id,
+        parsed.subjects,
+      );
+      return {
+        ...parsed,
+        profile: mergedProfile,
+        subjects: mergedSubjects,
+        timetable: sectionSlots,
+        notifications: freshNotifications,
+      };
+    }
+
     // Hydrate newly added official timetable mapping if student previously logged in
     const mapped = getStudentTimetableRecord(kluDb, {
       regNo: parsed.profile.regNo,
@@ -146,9 +182,11 @@ export function loadStudentLocalData(
     });
 
     if (mapped && (!parsed.timetable || parsed.timetable.length === 0)) {
+      const mergedSection = parsed.profile.section || mapped.primarySection;
       const mergedProfile: UserProfile = {
         ...parsed.profile,
-        section: parsed.profile.section || mapped.primarySection,
+        section: mergedSection,
+        cluster: parsed.profile.cluster ?? deriveClusterFromSection(mergedSection),
         studentType:
           parsed.profile.studentType === 'Not Set'
             ? 'Day Scholars'
@@ -173,6 +211,10 @@ export function loadStudentLocalData(
 
     return {
       ...parsed,
+      profile: {
+        ...parsed.profile,
+        cluster: parsed.profile.cluster ?? deriveClusterFromSection(parsed.profile.section),
+      },
       timetable: mapped ? mapped.slots : parsed.timetable || [],
       notifications: freshNotifications,
     };

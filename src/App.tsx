@@ -19,9 +19,11 @@ import { SubjectsAndCurriculumScreens } from './screens/SubjectsAndCurriculumScr
 import { TimetableScreens } from './screens/TimetableScreens';
 import { TokenVerifyScreen } from './screens/TokenVerifyScreen';
 import {
+  deriveClusterFromSection,
   deriveSubjectsForStudent,
   findStudentByRegNo,
   getCurrentDayOfWeek,
+  getSectionTimetableSlots,
   getStudentTimetableRecord,
   loadKluDatabase,
   type KluDatabase,
@@ -437,6 +439,7 @@ function AppShell() {
     const nextProfile: UserProfile = {
       ...appData.profile,
       section: section.section,
+      cluster: deriveClusterFromSection(section.section),
       selectedSectionId: section.id,
       studentType: section.studentType,
     };
@@ -447,10 +450,43 @@ function AppShell() {
       section.id,
       appData.subjects,
     );
+    const nextTimetable = getSectionTimetableSlots(kluDb, section, nextProfile.branch);
     commitAppData({
       ...appData,
       profile: nextProfile,
       subjects: nextSubjects,
+      timetable: nextTimetable,
+    });
+  };
+
+  const handleResetPersonalTimetable = () => {
+    if (!appData || !kluDb) return;
+    const mapped = getStudentTimetableRecord(kluDb, {
+      regNo: appData.profile.regNo,
+      branch: appData.profile.branch,
+      program: appData.profile.program,
+    });
+    if (!mapped) return;
+    const nextProfile: UserProfile = {
+      ...appData.profile,
+      section: mapped.primarySection,
+      cluster: deriveClusterFromSection(mapped.primarySection),
+      selectedSectionId: null,
+      studentType: 'Day Scholars',
+    };
+    const nextSubjects = deriveSubjectsForStudent(
+      kluDb,
+      nextProfile.branch,
+      nextProfile.program,
+      null,
+      appData.subjects,
+      mapped,
+    );
+    commitAppData({
+      ...appData,
+      profile: nextProfile,
+      subjects: nextSubjects,
+      timetable: mapped.slots,
     });
   };
 
@@ -615,19 +651,24 @@ function AppShell() {
   const showBottomNav = BOTTOM_NAV_SCREENS.includes(screen);
 
   return (
-    <div className="min-h-dvh w-full bg-[#FAF9FA] flex flex-col lg:flex-row overflow-x-hidden">
-      <DesktopSidebar
-        activeScreen={screen}
-        profile={appData.profile}
-        unreadCount={unreadCount}
-        onNavigate={navigate}
-        onLogout={() => {
-          void handleLogout();
-        }}
-      />
+    <>
+      <div className="min-h-dvh w-full bg-[#FAF9FA] flex flex-col lg:flex-row overflow-x-clip">
+        <DesktopSidebar
+          activeScreen={screen}
+          profile={appData.profile}
+          unreadCount={unreadCount}
+          onNavigate={navigate}
+          onLogout={() => {
+            void handleLogout();
+          }}
+        />
 
-      <main className="flex-1 min-w-0 flex flex-col">
-        <div className="flex-1 w-full max-w-[1160px] mx-auto lg:px-8 lg:py-5 flex flex-col">
+        <main
+          className={`flex-1 min-w-0 flex flex-col ${
+            showBottomNav ? 'pb-[calc(5.25rem+env(safe-area-inset-bottom))] lg:pb-0' : ''
+          }`}
+        >
+          <div className="flex-1 w-full max-w-[1160px] mx-auto lg:px-8 lg:py-5 flex flex-col">
           {screen === 'home' && (
             <HomeScreen
               kluDb={kluDb}
@@ -717,6 +758,8 @@ function AppShell() {
               profile={appData.profile}
               subjects={appData.subjects}
               timetable={appData.timetable}
+              onSelectSection={handleSelectSection}
+              onResetPersonalTimetable={handleResetPersonalTimetable}
               onNavigate={navigate}
               onBack={goBack}
             />
@@ -776,11 +819,12 @@ function AppShell() {
               onBack={goBack}
             />
           )}
-        </div>
+          </div>
+        </main>
+      </div>
 
-        {showBottomNav && <BottomNav activeScreen={screen} onNavigate={navigate} />}
-      </main>
-    </div>
+      {showBottomNav && <BottomNav activeScreen={screen} onNavigate={navigate} />}
+    </>
   );
 }
 

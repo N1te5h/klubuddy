@@ -53,9 +53,9 @@ export function BottomNav({ activeScreen, onNavigate }: BottomNavProps) {
   return (
     <nav
       aria-label="Primary Navigation"
-      className="lg:hidden sticky bottom-0 left-0 right-0 z-30 bg-white/95 backdrop-blur-md border-t border-black/[0.06] shadow-[0_-4px_18px_rgba(0,0,0,0.04)] px-2 pt-1.5 pb-[max(0.45rem,env(safe-area-inset-bottom))]"
+      className="lg:hidden fixed bottom-0 left-0 right-0 z-40 w-full bg-white/95 backdrop-blur-md border-t border-black/[0.08] shadow-[0_-6px_24px_rgba(0,0,0,0.07)] px-2 pt-1.5 pb-[max(0.5rem,env(safe-area-inset-bottom))]"
     >
-      <div className="grid grid-cols-5 items-center gap-1">
+      <div className="grid grid-cols-5 items-center gap-1 max-w-[640px] mx-auto">
         {NAV_ITEMS.map(({ id, match, label, icon: Icon }) => {
           const isActive = match.includes(activeScreen);
           return (

@@ -155,6 +155,7 @@ export interface UserProfile {
   yearBatch: string;
   trimester: string;
   academicYear: string;
+  cluster?: string | null;
   section: string | null;
   selectedSectionId: string | null;
   studentType: StudentType;
@@ -197,9 +198,28 @@ export interface StudentTimetableRecord {
   slots: TimetableSlot[];
 }
 
+export interface SectionTimetableRecord {
+  section: string;
+  cluster?: string;
+  program?: ProgramType;
+  sourceLabel: string;
+  slots: TimetableSlot[];
+}
+
+export interface ClusterGroup {
+  id: string;
+  rangeLabel: string;
+  label: string;
+  program: ProgramType;
+  studentType: 'Day Scholars' | 'Hosteler' | 'All';
+  sections: SectionOffering[];
+  timetableCount: number;
+}
+
 export interface TimetablesDataset {
   periods: PeriodSlotDefinition[];
   studentTimetables: Record<string, StudentTimetableRecord>;
+  sectionTimetables?: Record<string, SectionTimetableRecord>;
 }
 
 export interface TimetableSlot {

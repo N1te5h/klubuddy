@@ -173,7 +173,7 @@ export function OfflineIndicator() {
     <div
       role="status"
       aria-live="polite"
-      className="fixed bottom-20 lg:bottom-5 left-1/2 -translate-x-1/2 z-40 px-3.5 py-2 rounded-full bg-[#1A1A1E] text-white text-[12px] font-semibold shadow-lg flex items-center gap-2 whitespace-nowrap border border-white/10"
+      className="fixed bottom-[calc(4.9rem+env(safe-area-inset-bottom))] lg:bottom-5 left-1/2 -translate-x-1/2 z-50 px-3.5 py-2 rounded-full bg-[#1A1A1E] text-white text-[12px] font-semibold shadow-lg flex items-center gap-2 whitespace-nowrap border border-white/10"
     >
       <WifiOff className="w-3.5 h-3.5 text-[#FDE8EB] shrink-0" />
       <span>Offline Mode — Saved data active</span>

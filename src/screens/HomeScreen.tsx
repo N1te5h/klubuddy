@@ -4,11 +4,9 @@ import {
   BookOpen,
   Calendar,
   CalendarDays,
-  Clock,
   GraduationCap,
   IdCard,
   LayoutGrid,
-  MapPin,
   Sparkles,
   Users,
 } from 'lucide-react';
@@ -20,7 +18,13 @@ import {
   StudentAvatar,
 } from '../components/BrandMark';
 import { PWAInstallButton } from '../components/PWAInstallBanner';
-import { parseTimeLabelToMinutes, type KluDatabase } from '../services/kluDatabase';
+import { TimetableClassCard } from '../components/TimetableClassCard';
+import {
+  classifyDaySlots,
+  deriveClusterFromSection,
+  getCurrentDayOfWeek,
+  type KluDatabase,
+} from '../services/kluDatabase';
 import { computeOverallAttendance } from '../services/kluStore';
 import type {
   FriendRecord,
@@ -71,10 +75,8 @@ export function HomeScreen({
   const greeting =
     hour < 12 ? 'Good Morning' : hour < 17 ? 'Good Afternoon' : 'Good Evening';
 
-  const nowMins = new Date().getHours() * 60 + new Date().getMinutes();
-  const upcomingSlot = todayClasses.find(
-    (s) => parseTimeLabelToMinutes(s.startTime) > nowMins,
-  );
+  const todayDow = getCurrentDayOfWeek();
+  const { statusById, nextSlot } = classifyDaySlots(todayClasses, Boolean(todayDow));
 
   const hubShortcuts: { id: ScreenName; label: string; icon: typeof CalendarDays }[] = [
     { id: 'academic-calendar', label: 'Calendar', icon: CalendarDays },
@@ -85,7 +87,8 @@ export function HomeScreen({
 
   const t2Term = kluDb.calendar.terms.find((t) => t.id === 'trimester-2') ?? kluDb.calendar.terms[0];
 
-  const sectionBadgeLabel = profile.section || 'Section N/A';
+  const activeCluster = profile.cluster || deriveClusterFromSection(profile.section);
+  const sectionBadgeLabel = profile.section || 'Section Not Set';
 
   return (
     <div className="flex-1 bg-[#FAF9FA] pb-5 lg:pb-8">
@@ -126,7 +129,8 @@ export function HomeScreen({
             {greeting}, <span className="text-[#C40D1B]">{firstName}</span>
           </h1>
           <p className="text-[12.5px] lg:text-[14px] font-medium text-[#4B5563] mt-1 tabular-nums truncate">
-            B.Tech {profile.branch} • {profile.yearBatch} • {sectionBadgeLabel}
+            B.Tech {profile.branch} • {profile.yearBatch}
+            {activeCluster ? ` • Cluster ${activeCluster}` : ''} • {sectionBadgeLabel}
           </p>
         </div>
 
@@ -394,65 +398,26 @@ export function HomeScreen({
                 <p className="font-display text-[13.5px] font-bold text-[#1A1A1E]">
                   {new Date().getDay() === 0
                     ? 'Sunday — No Classes Scheduled'
-                    : 'Timetable Confirmation Needed'}
+                    : 'Not Available'}
                 </p>
                 <p className="text-[12px] text-[#6B7280] mt-0.5">
                   {new Date().getDay() === 0
                     ? 'Tap View All to browse Monday–Saturday periods.'
-                    : 'No individual hourly timetable is mapped for your Registration Number yet.'}
+                    : 'Hourly room/time timetable for your section is not uploaded yet. Tap View All to switch Cluster & Section.'}
                 </p>
               </div>
             ) : (
               <div className="space-y-2.5">
-                {todayClasses.slice(0, 3).map((slot) => {
-                  const st = parseTimeLabelToMinutes(slot.startTime);
-                  const en = parseTimeLabelToMinutes(slot.endTime);
-                  const isNow = st >= 0 && en >= 0 && nowMins >= st && nowMins < en;
-                  const isNext = !isNow && upcomingSlot?.id === slot.id;
-
-                  return (
-                    <button
-                      key={slot.id}
-                      type="button"
-                      onClick={() => onNavigate('timetable')}
-                      className={`w-full text-left rounded-[18px] border px-3.5 py-3 flex items-center justify-between gap-2.5 transition-colors ${
-                        isNow
-                          ? 'bg-[#FFF3F5] border-[#F8D0D8]'
-                          : 'bg-white border-black/[0.04] shadow-[0_2px_10px_rgba(0,0,0,0.035)] hover:bg-[#FFF9FA]'
-                      }`}
-                    >
-                      <div className="flex items-stretch gap-3 min-w-0 flex-1">
-                        <span className="w-1.5 rounded-full shrink-0 bg-[#C40D1B] my-0.5" />
-                        <div className="min-w-0 flex-1">
-                          <p className="font-display text-[14.5px] font-extrabold text-[#1A1A1E] truncate">
-                            {slot.subjectName}
-                            {slot.componentType ? ` (${slot.componentType})` : ''}
-                          </p>
-                          <div className="flex flex-wrap items-center gap-x-4 gap-y-0.5 text-[12px] text-[#374151] tabular-nums mt-1">
-                            <span className="inline-flex items-center gap-1.5">
-                              <Clock className="w-3.5 h-3.5 text-[#E51926]" />
-                              {slot.startTime} – {slot.endTime}
-                            </span>
-                            <span className="inline-flex items-center gap-1.5">
-                              <MapPin className="w-3.5 h-3.5 text-[#E51926]" />
-                              {slot.room || 'Room N/A'}
-                            </span>
-                          </div>
-                        </div>
-                      </div>
-
-                      {isNow ? (
-                        <span className="px-3.5 py-1 rounded-full bg-[#E51926] text-white text-[11.5px] font-bold shrink-0">
-                          Now
-                        </span>
-                      ) : isNext ? (
-                        <span className="px-2.5 py-0.5 rounded-full bg-[#FDECEF] text-[#C40D1B] text-[10.5px] font-bold shrink-0">
-                          Next
-                        </span>
-                      ) : null}
-                    </button>
-                  );
-                })}
+                {todayClasses.slice(0, 3).map((slot) => (
+                  <TimetableClassCard
+                    key={slot.id}
+                    slot={slot}
+                    status={statusById[slot.id] ?? 'scheduled'}
+                    isNext={nextSlot?.id === slot.id}
+                    compact
+                    onClick={() => onNavigate('timetable')}
+                  />
+                ))}
               </div>
             )}
           </div>
@@ -479,8 +444,9 @@ export function HomeScreen({
                   My Courses ({subjects.length})
                 </h2>
                 <p className="text-[11.5px] text-[#6B7280]">
-                  B.Tech {profile.branch} ({profile.program}) ·{' '}
-                  {profile.section ? `Section ${profile.section}` : 'Select section for faculty'}
+                  B.Tech {profile.branch} ({profile.program})
+                  {activeCluster ? ` · Cluster ${activeCluster}` : ''} ·{' '}
+                  {profile.section ? `Section ${profile.section}` : 'Select cluster & section'}
                 </p>
               </div>
               <button

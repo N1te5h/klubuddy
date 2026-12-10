@@ -21,10 +21,13 @@ import {
 import { AttendanceRing, CardWaveAccent, StudentAvatar } from '../components/BrandMark';
 import { DataUnavailableCard } from '../components/DataUnavailableCard';
 import { PageHeader } from '../components/PageHeader';
+import { TimetableClassCard } from '../components/TimetableClassCard';
 import {
   classifyDaySlots,
+  deriveClusterFromSection,
   deriveSubjectsForStudent,
   getCurrentDayOfWeek,
+  getSectionTimetableSlots,
   getStudentTimetableRecord,
   searchStudents,
   type KluDatabase,
@@ -139,12 +142,39 @@ export function FriendsAndSupportScreens({
       localFriendAppData?.profile.section ||
       classmateTimetable?.primarySection ||
       null;
+    const resolvedCluster = deriveClusterFromSection(resolvedSection);
+    const resolvedSectionOffering = localFriendAppData?.profile.selectedSectionId
+      ? kluDb.sectionById.get(localFriendAppData.profile.selectedSectionId) ?? null
+      : null;
+    const friendSlots =
+      classmateTimetable?.slots ??
+      (resolvedSectionOffering
+        ? getSectionTimetableSlots(kluDb, resolvedSectionOffering, target.branch)
+        : resolvedSection
+        ? getSectionTimetableSlots(
+            kluDb,
+            {
+              id: resolvedSection,
+              section: resolvedSection,
+              program: target.program,
+              branchLabel: target.branch,
+              applicableBranches: [target.branch],
+              studentType: 'All',
+              academicYear: target.academicYear,
+              trimester: target.trimester,
+              sourcePdf: 'Central Timetable',
+              courses: [],
+            },
+            target.branch,
+          )
+        : []);
+    const hasFriendTimetable = friendSlots.length > 0;
     const resolvedStudentType =
       localFriendAppData?.profile.studentType && localFriendAppData.profile.studentType !== 'Not Set'
         ? localFriendAppData.profile.studentType
         : classmateTimetable
         ? 'Day Scholars'
-        : null;
+        : resolvedSectionOffering?.studentType ?? null;
 
     const friendSubjects = deriveSubjectsForStudent(
       kluDb,
@@ -162,12 +192,12 @@ export function FriendsAndSupportScreens({
       snap.overallAttendance ??
       (localFriendAppData ? computeOverallAttendance(localFriendAppData.subjects) : null);
 
-    const daySlots = classmateTimetable
-      ? classmateTimetable.slots
+    const daySlots = hasFriendTimetable
+      ? friendSlots
           .filter((s) => s.dayOfWeek === selectedFriendDay)
           .sort((a, b) => a.sortOrder - b.sortOrder)
       : [];
-    const { statusById } = classifyDaySlots(
+    const { statusById, nextSlot: friendNextSlot } = classifyDaySlots(
       daySlots,
       selectedFriendDay === getCurrentDayOfWeek(),
     );
@@ -232,7 +262,7 @@ export function FriendsAndSupportScreens({
                         </span>
                         {perms.allowSectionView && resolvedSection && (
                           <span className="px-2.5 py-0.5 rounded-full bg-[#E5F7E8] text-[#15803D] text-[11px] font-bold">
-                            Section: {resolvedSection}
+                            {resolvedCluster ? `Cluster ${resolvedCluster} · ` : ''}Section: {resolvedSection}
                           </span>
                         )}
                         {resolvedStudentType && (
@@ -298,7 +328,7 @@ export function FriendsAndSupportScreens({
                     </p>
                   ) : (
                     <p className="mt-1 font-display text-[13.5px] sm:text-[15px] font-extrabold text-[#C40D1B] tabular-nums">
-                      {classmateTimetable ? `${classmateTimetable.slots.length} classes` : 'Not Mapped'}
+                      {hasFriendTimetable ? `${friendSlots.length} classes` : 'Not Available'}
                     </p>
                   )}
                 </div>
@@ -359,10 +389,10 @@ export function FriendsAndSupportScreens({
                       title="Timetable Hidden by Student Permission"
                       message={`${target.name} has restricted timetable sharing in Privacy Permissions.`}
                     />
-                  ) : !classmateTimetable ? (
+                  ) : !hasFriendTimetable ? (
                     <div className="bg-white rounded-[22px] p-5 border border-black/[0.04] shadow-xs space-y-2">
                       <p className="font-display text-[15px] font-extrabold text-[#1A1A1E]">
-                        Hourly Timetable Not Mapped Yet
+                        Hourly Timetable Not Available
                       </p>
                       <p className="text-[12.5px] text-[#4B5563]">
                         An individual Mon–Sat timetable sheet has not been uploaded for {target.regNo} yet. Check the <strong>Courses ({friendSubjects.length})</strong> tab to view all {target.branch} ({target.program}) subjects{resolvedSection ? ` and ${resolvedSection} faculty` : ''}.
@@ -373,7 +403,7 @@ export function FriendsAndSupportScreens({
                       {/* Day Selector Pills */}
                       <div className="flex items-center gap-1.5 overflow-x-auto pb-1">
                         {WEEK_DAYS.map((day) => {
-                          const count = classmateTimetable.slots.filter((s) => s.dayOfWeek === day).length;
+                          const count = friendSlots.filter((s) => s.dayOfWeek === day).length;
                           const isSelected = selectedFriendDay === day;
                           return (
                             <button
@@ -429,7 +459,6 @@ export function FriendsAndSupportScreens({
                         <div className="space-y-2.5">
                           {daySlots.map((slot) => {
                             const status = statusById[slot.id] ?? 'scheduled';
-                            const isNow = status === 'ongoing';
                             const matchesMe = userDaySlots.some(
                               (us) =>
                                 us.period &&
@@ -439,71 +468,14 @@ export function FriendsAndSupportScreens({
                             );
 
                             return (
-                              <div
+                              <TimetableClassCard
                                 key={slot.id}
-                                className={`rounded-[20px] border px-4 py-3.5 shadow-[0_3px_12px_rgba(0,0,0,0.035)] flex items-stretch gap-3 ${
-                                  isNow
-                                    ? 'bg-[#FFF3F5] border-[#F8D0D8]'
-                                    : 'bg-white border-black/[0.04]'
-                                }`}
-                              >
-                                <span className="w-1.5 rounded-full bg-[#C40D1B] shrink-0 my-0.5" />
-                                <div className="flex-1 min-w-0">
-                                  <div className="flex flex-wrap items-center justify-between gap-2">
-                                    <div className="min-w-0">
-                                      <div className="flex items-center gap-1.5 flex-wrap">
-                                        {slot.period && (
-                                          <span className="px-2 py-0.5 rounded-md bg-[#FFF0F2] text-[#C40D1B] text-[10.5px] font-extrabold tabular-nums">
-                                            {slot.period}
-                                          </span>
-                                        )}
-                                        <span className="text-[11px] font-bold text-[#6B7280] tabular-nums">
-                                          {slot.subjectCode}
-                                        </span>
-                                        {slot.section && (
-                                          <span className="px-2 py-0.5 rounded-full bg-[#FAF9FA] border border-black/[0.06] text-[10.5px] font-bold text-[#374151]">
-                                            {slot.section}
-                                          </span>
-                                        )}
-                                      </div>
-                                      <h3 className="font-display text-[15px] font-extrabold text-[#1A1A1E] mt-1">
-                                        {slot.subjectName}
-                                        {slot.componentType ? ` (${slot.componentType})` : ''}
-                                      </h3>
-                                    </div>
-
-                                    <div className="flex items-center gap-1.5 shrink-0">
-                                      {matchesMe && (
-                                        <span className="px-2.5 py-0.5 rounded-full bg-[#DCFCE7] text-[#15803D] text-[10.5px] font-bold">
-                                          Same Class
-                                        </span>
-                                      )}
-                                      {isNow && (
-                                        <span className="px-3 py-0.5 rounded-full bg-[#E51926] text-white text-[11px] font-bold">
-                                          Now
-                                        </span>
-                                      )}
-                                    </div>
-                                  </div>
-
-                                  <div className="flex flex-wrap items-center gap-x-4 gap-y-1 text-[12px] text-[#374151] tabular-nums mt-2">
-                                    <span className="inline-flex items-center gap-1.5">
-                                      <Clock className="w-3.5 h-3.5 text-[#E51926]" />
-                                      {slot.startTime} – {slot.endTime}
-                                    </span>
-                                    <span className="inline-flex items-center gap-1.5">
-                                      <MapPin className="w-3.5 h-3.5 text-[#E51926]" />
-                                      {slot.room || 'Room N/A'}
-                                    </span>
-                                    {slot.faculty && (
-                                      <span className="inline-flex items-center gap-1.5 text-[#4B5563]">
-                                        <GraduationCap className="w-3.5 h-3.5 text-[#E51926]" />
-                                        {slot.faculty}
-                                      </span>
-                                    )}
-                                  </div>
-                                </div>
-                              </div>
+                                slot={slot}
+                                status={status}
+                                isNext={friendNextSlot?.id === slot.id}
+                                extraBadge={matchesMe ? 'Same Class' : null}
+                                compact
+                              />
                             );
                           })}
                         </div>

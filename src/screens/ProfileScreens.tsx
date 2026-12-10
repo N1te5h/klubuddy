@@ -1,12 +1,12 @@
-import { useMemo, useState } from 'react';
+import { useState } from 'react';
 import {
   ArrowRight,
   Calendar,
-  Check,
   ChevronRight,
   GraduationCap,
   HelpCircle,
   IdCard,
+  Layers,
   LayoutGrid,
   Link2,
   LogOut,
@@ -22,10 +22,14 @@ import {
   CardWaveAccent,
   StudentAvatar,
 } from '../components/BrandMark';
-import { DataUnavailableCard } from '../components/DataUnavailableCard';
+import { ClusterSectionPicker } from '../components/ClusterSectionPicker';
 import { PageHeader } from '../components/PageHeader';
 import { PWAInstallButton } from '../components/PWAInstallBanner';
-import { getEligibleSectionsForStudent, type KluDatabase } from '../services/kluDatabase';
+import {
+  deriveClusterFromSection,
+  getSectionTimetableSlots,
+  type KluDatabase,
+} from '../services/kluDatabase';
 import type {
   ClassmatePermissions,
   ScreenName,
@@ -54,33 +58,21 @@ export function ProfileScreens({
   onSelectSection,
   onLogout,
 }: ProfileHubProps) {
-  const [studentTypeFilter, setStudentTypeFilter] = useState<'All' | 'Day Scholars' | 'Hosteler'>('All');
   const [pendingConfirmSection, setPendingConfirmSection] = useState<SectionOffering | null>(null);
-
-  const eligibleSections = useMemo(
-    () => getEligibleSectionsForStudent(kluDb, profile.branch, profile.program),
-    [kluDb, profile.branch, profile.program],
-  );
-
-  const filteredSections = useMemo(
-    () =>
-      eligibleSections.filter((s) =>
-        studentTypeFilter === 'All' ? true : s.studentType === studentTypeFilter || s.studentType === 'All',
-      ),
-    [eligibleSections, studentTypeFilter],
-  );
+  const resolvedCluster = profile.cluster || deriveClusterFromSection(profile.section);
 
   // MY DETAILS matching image_bd53a301.png ("Complete / My Profile Details" form-card stack)
   if (screen === 'my-details') {
     const fields = [
       { label: 'Full Name', value: profile.name, icon: User },
       { label: 'Registration Number', value: profile.regNo, icon: IdCard },
-      { label: 'Branch / Department', value: `B.Tech ${profile.branch} (${profile.program})`, icon: GraduationCap },
+      { label: 'Branch & Program', value: `B.Tech ${profile.branch} (${profile.program})`, icon: GraduationCap },
       { label: 'Batch & Academic Year', value: `${profile.yearBatch} (${profile.academicYear})`, icon: Calendar },
-      { label: 'Section', value: profile.section || 'Data Not Available (Not Selected)', icon: Users },
+      { label: 'Cluster', value: resolvedCluster || 'Not Available', icon: Layers },
+      { label: 'Section', value: profile.section || 'Not Available', icon: Users },
       {
         label: 'University Email',
-        value: profile.email || 'Data Not Available',
+        value: profile.email || 'Not Available',
         icon: Mail,
       },
     ];
@@ -154,88 +146,30 @@ export function ProfileScreens({
   }
 
   if (screen === 'section-picker') {
+    const confirmCluster = pendingConfirmSection
+      ? deriveClusterFromSection(pendingConfirmSection.section)
+      : null;
+    const confirmSlotCount = pendingConfirmSection
+      ? getSectionTimetableSlots(kluDb, pendingConfirmSection, profile.branch).length
+      : 0;
+
     return (
       <div className="flex-1 bg-[#FAF9FA] pb-6 lg:pb-8">
         <PageHeader
-          title="Select Your Section"
-          subtitle={`Eligible for B.Tech ${profile.branch} (${profile.program})`}
+          title="Cluster & Section Selection"
+          subtitle={`B.Tech ${profile.branch} (${profile.program}) · Dynamic Weekly Timetable`}
           onBack={onBack}
         />
-        <div className="px-4 lg:px-0 space-y-3.5">
-          <div className="rounded-2xl bg-[#FDECEF]/70 px-4 py-3 text-[12px] text-[#6E0D14]">
-            The uploaded Token Number PDFs do not list individual student section codes. Choose your assigned section below to load your exact faculty from the Registration Option Forms.
+        <div className="px-4 lg:px-0 space-y-4">
+          <div className="rounded-2xl bg-[#FDECEF]/75 border border-[#C40D1B]/15 px-4 py-3 text-[12px] text-[#6E0D14]">
+            First select your <strong>Cluster</strong> (e.g. S9–S16), then choose your <strong>Section</strong>. Your subjects, faculty, and Monday–Saturday weekly timetable update automatically.
           </div>
 
-          {eligibleSections.length === 0 ? (
-            <DataUnavailableCard
-              message={`No Registration Option Form PDF was uploaded for B.Tech ${profile.branch} (${profile.program}).`}
-              sourceNote="Section and faculty data for this branch is currently Data Not Available."
-            />
-          ) : (
-            <>
-              <div className="flex items-center gap-2 overflow-x-auto pb-1">
-                {(['All', 'Day Scholars', 'Hosteler'] as const).map((t) => (
-                  <button
-                    key={t}
-                    type="button"
-                    onClick={() => setStudentTypeFilter(t)}
-                    className={`h-8 px-4 rounded-full text-[12px] font-semibold whitespace-nowrap ${
-                      studentTypeFilter === t
-                        ? 'bg-[#C40D1B] text-white'
-                        : 'bg-white text-[#4B5563] border border-black/[0.06]'
-                    }`}
-                  >
-                    {t}
-                  </button>
-                ))}
-              </div>
-
-              <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-2.5 lg:gap-3.5">
-                {filteredSections.map((sec) => {
-                  const isSelected = profile.selectedSectionId === sec.id;
-                  return (
-                    <button
-                      key={sec.id}
-                      type="button"
-                      onClick={() => setPendingConfirmSection(sec)}
-                      className={`text-left rounded-2xl p-3.5 border transition-all ${
-                        isSelected
-                          ? 'bg-[#FFF5F6] border-[#C40D1B] shadow-sm'
-                          : 'bg-white border-black/[0.04] hover:border-[#C40D1B]/30'
-                      }`}
-                    >
-                      <div className="flex items-center justify-between gap-2 mb-2">
-                        <div>
-                          <span className="font-display text-[15px] font-extrabold text-[#C40D1B]">
-                            {sec.section}
-                          </span>
-                          <span className="ml-2 text-[11.5px] font-semibold text-[#4B5563]">
-                            {sec.studentType}
-                          </span>
-                        </div>
-                        {isSelected && (
-                          <span className="w-6 h-6 rounded-full bg-[#C40D1B] text-white flex items-center justify-center">
-                            <Check className="w-3.5 h-3.5" />
-                          </span>
-                        )}
-                      </div>
-                      <p className="text-[11px] font-medium text-[#6B7280] mb-1.5">
-                        {sec.branchLabel} · {sec.program}
-                      </p>
-                      <div className="space-y-1">
-                        {sec.courses.slice(0, 3).map((c) => (
-                          <p key={c.courseName} className="text-[11.5px] text-[#1A1A1E] truncate">
-                            <span className="font-semibold">{c.shortName}:</span>{' '}
-                            {c.faculty?.name || 'Data Not Available'}
-                          </p>
-                        ))}
-                      </div>
-                    </button>
-                  );
-                })}
-              </div>
-            </>
-          )}
+          <ClusterSectionPicker
+            kluDb={kluDb}
+            profile={profile}
+            onSelectSection={(sec) => setPendingConfirmSection(sec)}
+          />
         </div>
 
         {pendingConfirmSection && (
@@ -245,17 +179,27 @@ export function ProfileScreens({
           >
             <div
               onClick={(e) => e.stopPropagation()}
-              className="w-full max-w-[420px] bg-white rounded-t-3xl sm:rounded-3xl p-5 shadow-xl space-y-3"
+              className="w-full max-w-[440px] bg-white rounded-t-3xl sm:rounded-3xl p-5 shadow-xl space-y-3"
             >
+              <div className="flex items-center gap-2">
+                {confirmCluster && (
+                  <span className="px-2.5 py-0.5 rounded-full bg-[#FFF0F2] text-[#C40D1B] text-[11px] font-extrabold">
+                    Cluster {confirmCluster}
+                  </span>
+                )}
+                <span className="px-2.5 py-0.5 rounded-full bg-[#FAF9FA] border border-black/[0.06] text-[11px] font-bold text-[#374151]">
+                  {pendingConfirmSection.studentType}
+                </span>
+              </div>
               <h3 className="font-display text-[17px] font-bold text-[#1A1A1E]">
-                Confirm Section {pendingConfirmSection.section}?
+                Switch to Section {pendingConfirmSection.section}?
               </h3>
               <p className="text-[12.5px] text-[#4B5563]">
-                Confirm assigning{' '}
-                <strong>
-                  {pendingConfirmSection.section} ({pendingConfirmSection.studentType})
-                </strong>{' '}
-                for {profile.regNo}. Note: this updates your course faculty from the Registration Option Form without inventing hourly timetable rooms.
+                Assigning <strong>{pendingConfirmSection.section}</strong> for{' '}
+                <strong className="tabular-nums">{profile.regNo}</strong> automatically updates your faculty list
+                {confirmSlotCount > 0
+                  ? ` and loads ${confirmSlotCount} verified Monday–Saturday timetable slots.`
+                  : '. Note: hourly room & time schedule for this section is currently Not Available.'}
               </p>
               <div className="grid grid-cols-2 gap-2.5 pt-1">
                 <button
@@ -274,7 +218,7 @@ export function ProfileScreens({
                   }}
                   className="h-10 rounded-full bg-[#C40D1B] text-white text-[13px] font-semibold"
                 >
-                  Confirm Section
+                  Confirm &amp; Load
                 </button>
               </div>
             </div>
@@ -409,11 +353,22 @@ export function ProfileScreens({
             </h2>
             <p className="text-[13px] font-medium text-[#4B5563] mt-0.5 tabular-nums">
               B.Tech {profile.branch} ({profile.program}) · {profile.yearBatch}
-              {profile.section ? ` · ${profile.section}` : ''}
             </p>
-            <p className="text-[12.5px] font-semibold text-[#6B7280] mt-0.5 tabular-nums">
-              Reg No: {profile.regNo}
-            </p>
+            <div className="mt-2 flex flex-wrap items-center justify-center gap-1.5">
+              <span className="px-2.5 py-0.5 rounded-full bg-[#FFF0F2] text-[#C40D1B] text-[11px] font-extrabold tabular-nums">
+                Reg No: {profile.regNo}
+              </span>
+              {resolvedCluster && (
+                <span className="px-2.5 py-0.5 rounded-full bg-[#1A1A1E] text-white text-[11px] font-bold">
+                  Cluster {resolvedCluster}
+                </span>
+              )}
+              {profile.section && (
+                <span className="px-2.5 py-0.5 rounded-full bg-[#DCFCE7] text-[#15803D] text-[11px] font-bold">
+                  Section: {profile.section}
+                </span>
+              )}
+            </div>
           </div>
         </section>
 
@@ -474,10 +429,11 @@ export function ProfileScreens({
               <Sliders className="w-5 h-5 text-[#E51926] shrink-0" />
               <div className="min-w-0">
                 <p className="font-display text-[14.5px] font-extrabold text-[#1A1A1E]">
-                  Section Selection
+                  Cluster &amp; Section Selection
                 </p>
                 <p className="text-[11.5px] text-[#6B7280] truncate">
-                  Current: {profile.section || 'Not Set (Tap to confirm)'}
+                  {resolvedCluster ? `Cluster ${resolvedCluster} · ` : ''}
+                  Section: {profile.section || 'Not Set (Tap to select)'}
                 </p>
               </div>
             </div>
