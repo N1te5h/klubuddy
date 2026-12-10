@@ -1,142 +1,38 @@
-# 🎓 KLU Buddy – KL University Student Hub
+# KLU Buddy – KL University Student Hub
 
 **Your Campus. Your Classes. Your Community.**
 
-KLU Buddy is a student-focused platform designed for KL University students. It brings essential academic information, attendance tracking, class timetables, subject details, friends, and university notifications together in one convenient place.
+KLU Buddy is a mobile-first Progressive Web App (PWA) built for KL University Y26 students, featuring dynamic Cluster-to-Section timetable generation, high-contrast class timings and room badges, subject attendance tracking, academic calendars, faculty lookup, and classmate schedule comparison with offline support.
 
 ---
 
-## 🚀 About the Project
+## Implemented Features
 
-KLU Buddy aims to simplify everyday student life by providing a centralized dashboard where students can access their academic information and stay connected with their classmates.
+### Authentication & Student Profile
+- **Student ID Login**: Instant login against verified Y26 student records (`public/data/students.json`) with optional Google Sign-In linking via Firebase Authentication.
+- **Automatic Profile Hydration**: Automatically displays Student Name, Registration Number, Branch, Program (`Regular` / `Honors`), Cluster (`S1–S8`, `S9–S16`, etc.), and Section.
 
-The platform is designed around student ID-based login and section-wise academic data.
+### Dynamic Cluster → Section Timetable
+- **Hierarchical Selection**: Select a Cluster first, then pick any Section belonging to that Cluster across all 81 uploaded sections (`public/data/sections.json`).
+- **Automatic Weekly Generation**: Automatically loads Monday–Saturday classes (`public/data/timetables.json`), faculty assignments, Theory vs Practical/Lab filters, Break Time, and Free Periods without manual entry or duplicate classes.
+- **High-Contrast Timings & Room Badges**: Every class card across Daily Timetable, Weekly Timetable, Today's Classes, and Friend Timetables prominently shows the full `Start – End` time (`16–17px` bold) and a highlighted `ROOM:` badge (`16–18px` bold) without truncation.
+- **Live Class Indicators**: Highlights `Now`, `Up Next`, and `Done` periods in real time.
 
-## ✨ Features
-
-### 🔐 Authentication & Account
-- Student ID-based login
-- Sign Up and Login
-- Forgot Password
-- OTP Verification
-- Student Profile Creation
-- Account Security
-- Profile Management
-
-### 🏠 Student Dashboard
-- Personalized Student Dashboard
-- Today's Classes
-- Attendance Overview
-- Quick Navigation
-- Academic Summary
-
-### 📅 Timetable & Calendar
-- Daily Timetable
-- Weekly Timetable
-- Class Details
-- Academic Calendar
-- Public Holidays
-- Free Time & Break Schedule
-
-### 📊 Attendance Management
-- Overall Attendance
-- Subject-wise Attendance
-- Attendance History
-- Attendance Calculator
-- Weekly and Monthly Analytics
-- Friends' Attendance Overview
-
-### 👥 Friends & Community
-- Add Friends
-- Friend Requests
-- Manage Friends
-- Friend Profiles
-- Friends' Timetables
-- Friends' Attendance
-
-### 📚 Academic Resources
-- Subject Details
-- Faculty Details
-- Course Materials
-- Notes and Assignments
-- Subject Attendance
-
-### 🔔 Notifications
-- Academic Notifications
-- Examination Updates
-- University Circulars
-- Registration Reminders
-- Important Announcements
-
-### ⚙️ Settings
-- Personal Details
-- Account Settings
-- Security Settings
-- Help & Support
-- Logout
+### Attendance, Friends & Campus Directory
+- **Attendance Tracking**: Overall attendance ring, subject-wise logs, detention/target calculator, and friends attendance comparison.
+- **Friends & Classmates**: Search Y26 students, add friends, compare matching class slots, and inspect shared friend timetables, courses, and attendance respecting privacy permissions.
+- **Offline PWA Support**: Pre-caches the app shell and student/section/timetable JSON datasets for full offline access after login, paired with a globally fixed mobile bottom navigation bar with safe-area support.
 
 ---
 
-## 📱 Application Pages
+## Tech Stack
+- **Frontend**: React 19, TypeScript, Vite, Tailwind CSS v4, Lucide Icons
+- **Offline / PWA**: `vite-plugin-pwa` (Workbox) + IndexedDB + `localStorage`
+- **Backend / Sync**: Firebase Authentication & Cloud Firestore (`firestore.rules`)
 
-The planned application includes 36 screens:
-
-| Module | Pages |
-|---|---|
-| Main Screens | 1–10 |
-| Authentication & Security | 11–15 |
-| Timetable & Calendar | 16–20 |
-| Attendance | 21–25 |
-| Friends | 26–31 |
-| Academic Resources | 32–35 |
-| Notifications | 36 |
-
-## 🎨 Design
-
-- Clean and modern mobile-first UI
-- Red, black and white branding
-- Simple navigation
-- Responsive layouts
-- Student-friendly dashboard
-- Easy-to-use interface
-
-## 🛠️ Technology Stack
-
-The final technology stack will be documented according to the implemented application.
-
-## 📂 Data Sources
-
-The project uses student-provided academic resources such as:
-- Timetable screenshots
-- PDF documents
-- Excel spreadsheets
-- University holiday lists
-- Subject and faculty information
-
-**Note:** Data accuracy depends on the supplied documents. The application does not currently claim direct KL University ERP integration.
-
-## 🔒 Privacy & Disclaimer
-
-- Student information should be handled securely.
-- Do not upload real student passwords, OTPs or sensitive personal information to GitHub.
-- Use authorized academic data only.
-- KLU Buddy is an independent student project and is not an official KL University application.
-
-## 🎯 Project Goal
-
-To build a smart, simple and centralized student platform that makes academic life easier by connecting timetables, attendance, classmates, subjects and notifications.
-
----
-
-## 👨‍💻 Project
-
-**Project Name:** KLU Buddy  
-**Category:** Student Productivity & Academic Management  
-**Target Users:** KL University Students  
-**Platform:** Mobile-Friendly Web Application
-
-### ⭐ Support
-
-If you like this project, consider giving it a ⭐ on GitHub!
-
-**KLU Buddy – Your KLU Student Hub.**
+## Local Development & Build
+```bash
+npm install
+npm run dev
+npm run build
+```
