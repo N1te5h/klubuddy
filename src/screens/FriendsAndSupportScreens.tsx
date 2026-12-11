@@ -121,7 +121,7 @@ export function FriendsAndSupportScreens({
     const target = selectedClassmate;
     if (!target) {
       return (
-        <div className="flex-1 bg-[#FAF9FA] pb-6 lg:pb-8">
+        <div className="flex-1 bg-[#F5F7FA] pb-6 lg:pb-8">
           <PageHeader title="Friend Profile" onBack={onBack} />
           <div className="px-4 lg:px-0">
             <DataUnavailableCard message="Select a student from Friends or search results to view their full profile." />
@@ -218,7 +218,7 @@ export function FriendsAndSupportScreens({
     ).length;
 
     return (
-      <div className="flex-1 bg-[#FAF9FA] pb-6 lg:pb-8">
+      <div className="flex-1 bg-[#F5F7FA] pb-6 lg:pb-8">
         <PageHeader
           title={target.name}
           subtitle={`B.Tech ${target.branch} (${target.program}) · ${target.batch}`}
@@ -247,17 +247,17 @@ export function FriendsAndSupportScreens({
                       bordered
                     />
                     <div className="min-w-0">
-                      <h2 className="font-display text-[19px] font-extrabold text-[#1A1A1E] truncate">
+                      <h2 className="font-display text-[19px] font-extrabold text-[#202A35] truncate">
                         {target.name}
                       </h2>
                       <p className="text-[12.5px] font-semibold text-[#4B5563] tabular-nums mt-0.5">
                         Reg.No: {target.regNo} · B.Tech {target.branch} ({target.program})
                       </p>
                       <div className="flex flex-wrap items-center gap-1.5 mt-2">
-                        <span className="px-2.5 py-0.5 rounded-full bg-[#FFF0F2] text-[#C40D1B] text-[11px] font-bold">
+                        <span className="px-2.5 py-0.5 rounded-full bg-[#EAF5FF] text-[#236CA9] text-[11px] font-bold">
                           {target.batch} · {target.trimester}
                         </span>
-                        <span className="px-2.5 py-0.5 rounded-full bg-[#FAF9FA] border border-black/[0.06] text-[#374151] text-[11px] font-semibold">
+                        <span className="px-2.5 py-0.5 rounded-full bg-[#F5F7FA] border border-black/[0.06] text-[#374151] text-[11px] font-semibold">
                           {target.academicYear}
                         </span>
                         {perms.allowSectionView && resolvedSection && (
@@ -279,7 +279,7 @@ export function FriendsAndSupportScreens({
                       <button
                         type="button"
                         onClick={() => onAddFriend(target)}
-                        className="h-9 px-4 rounded-full bg-[#C40D1B] hover:bg-[#AD0B17] text-white text-[12.5px] font-bold inline-flex items-center gap-1.5 shadow-[0_3px_10px_rgba(196,13,27,0.28)] active:scale-95 transition-all"
+                        className="h-9 px-4 rounded-full bg-[#236CA9] hover:bg-[#1B5587] text-white text-[12.5px] font-bold inline-flex items-center gap-1.5 shadow-[0_3px_10px_rgba(35,108,169,0.28)] active:scale-95 transition-all"
                       >
                         <UserPlus className="w-3.5 h-3.5" />
                         <span>Add Friend</span>
@@ -294,7 +294,7 @@ export function FriendsAndSupportScreens({
                           type="button"
                           aria-label="Remove Friend"
                           onClick={() => onRemoveFriend(target.regNo)}
-                          className="h-9 px-3 rounded-full bg-[#FFF0F2] hover:bg-[#FADCE1] text-[#C40D1B] text-[12px] font-bold inline-flex items-center gap-1 transition-colors"
+                          className="h-9 px-3 rounded-full bg-[#EAF5FF] hover:bg-[#CFE7FD] text-[#236CA9] text-[12px] font-bold inline-flex items-center gap-1 transition-colors"
                         >
                           <UserMinus className="w-3.5 h-3.5" />
                           <span>Remove</span>
@@ -314,7 +314,7 @@ export function FriendsAndSupportScreens({
                       <Lock className="w-3.5 h-3.5" /> Hidden
                     </p>
                   ) : (
-                    <p className="mt-1 font-display text-[13.5px] sm:text-[15px] font-extrabold text-[#1A1A1E] truncate">
+                    <p className="mt-1 font-display text-[13.5px] sm:text-[15px] font-extrabold text-[#202A35] truncate">
                       {resolvedSection || 'Not Selected'}
                     </p>
                   )}
@@ -327,7 +327,7 @@ export function FriendsAndSupportScreens({
                       <Lock className="w-3.5 h-3.5" /> Hidden
                     </p>
                   ) : (
-                    <p className="mt-1 font-display text-[13.5px] sm:text-[15px] font-extrabold text-[#C40D1B] tabular-nums">
+                    <p className="mt-1 font-display text-[13.5px] sm:text-[15px] font-extrabold text-[#236CA9] tabular-nums">
                       {hasFriendTimetable ? `${friendSlots.length} classes` : 'Not Available'}
                     </p>
                   )}
@@ -341,7 +341,7 @@ export function FriendsAndSupportScreens({
                         <Lock className="w-3.5 h-3.5" /> Hidden
                       </p>
                     ) : (
-                      <p className="mt-1 font-display text-[13.5px] sm:text-[15px] font-extrabold text-[#1A1A1E] tabular-nums">
+                      <p className="mt-1 font-display text-[13.5px] sm:text-[15px] font-extrabold text-[#202A35] tabular-nums">
                         {friendOverallAttendance !== null ? `${friendOverallAttendance}%` : 'No Logs'}
                       </p>
                     )}
@@ -358,7 +358,7 @@ export function FriendsAndSupportScreens({
               </div>
 
               {/* Segmented Tabs for Friend Full Data */}
-              <div className="bg-[#FFF0F2] p-0.5 rounded-full grid grid-cols-3 max-w-[520px]">
+              <div className="bg-[#EAF5FF] p-0.5 rounded-full grid grid-cols-3 max-w-[520px]">
                 {(
                   [
                     { id: 'timetable', label: 'Timetable' },
@@ -372,8 +372,8 @@ export function FriendsAndSupportScreens({
                     onClick={() => setFriendTab(t.id)}
                     className={`h-10 rounded-full text-[12.5px] sm:text-[13px] font-bold transition-all ${
                       friendTab === t.id
-                        ? 'bg-[#C40D1B] text-white shadow-[0_3px_10px_rgba(196,13,27,0.22)]'
-                        : 'text-[#C40D1B] hover:bg-white/40'
+                        ? 'bg-[#236CA9] text-white shadow-[0_3px_10px_rgba(35,108,169,0.22)]'
+                        : 'text-[#236CA9] hover:bg-white/40'
                     }`}
                   >
                     {t.label}
@@ -391,7 +391,7 @@ export function FriendsAndSupportScreens({
                     />
                   ) : !hasFriendTimetable ? (
                     <div className="bg-white rounded-[22px] p-5 border border-black/[0.04] shadow-xs space-y-2">
-                      <p className="font-display text-[15px] font-extrabold text-[#1A1A1E]">
+                      <p className="font-display text-[15px] font-extrabold text-[#202A35]">
                         Hourly Timetable Not Available
                       </p>
                       <p className="text-[12.5px] text-[#4B5563]">
@@ -412,8 +412,8 @@ export function FriendsAndSupportScreens({
                               onClick={() => setSelectedFriendDay(day)}
                               className={`h-9 px-3.5 rounded-full text-[12.5px] font-bold whitespace-nowrap inline-flex items-center gap-1.5 transition-all ${
                                 isSelected
-                                  ? 'bg-[#C40D1B] text-white shadow-[0_3px_10px_rgba(196,13,27,0.22)]'
-                                  : 'bg-white text-[#4B5563] border border-black/[0.06] hover:bg-[#FFF9FA]'
+                                  ? 'bg-[#236CA9] text-white shadow-[0_3px_10px_rgba(35,108,169,0.22)]'
+                                  : 'bg-white text-[#4B5563] border border-black/[0.06] hover:bg-[#F5FAFF]'
                               }`}
                             >
                               <span>{day}</span>
@@ -421,7 +421,7 @@ export function FriendsAndSupportScreens({
                                 className={`text-[10.5px] px-1.5 py-0.2 rounded-full tabular-nums ${
                                   isSelected
                                     ? 'bg-white/20 text-white'
-                                    : 'bg-[#FFF0F2] text-[#C40D1B]'
+                                    : 'bg-[#EAF5FF] text-[#236CA9]'
                                 }`}
                               >
                                 {count}
@@ -442,7 +442,7 @@ export function FriendsAndSupportScreens({
                           </div>
                         )}
                         {freePeriods.length > 0 && (
-                          <div className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-[#FFF0F2] text-[#C40D1B] text-[11.5px] font-bold">
+                          <div className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-[#EAF5FF] text-[#236CA9] text-[11.5px] font-bold">
                             <Clock className="w-3.5 h-3.5" />
                             <span>
                               Free on {selectedFriendDay}: {freePeriods.map((p) => p.period).join(', ')}
@@ -507,34 +507,34 @@ export function FriendsAndSupportScreens({
                             <div className="flex items-start justify-between gap-2">
                               <div className="min-w-0">
                                 <div className="flex items-center gap-2 flex-wrap">
-                                  <span className="text-[11px] font-extrabold text-[#C40D1B] tabular-nums">
+                                  <span className="text-[11px] font-extrabold text-[#236CA9] tabular-nums">
                                     {sub.code}
                                   </span>
                                   {sub.shortName && (
-                                    <span className="px-2 py-0.5 rounded-full bg-[#FFF0F2] text-[#C40D1B] text-[10.5px] font-bold">
+                                    <span className="px-2 py-0.5 rounded-full bg-[#EAF5FF] text-[#236CA9] text-[10.5px] font-bold">
                                       {sub.shortName}
                                     </span>
                                   )}
                                 </div>
-                                <h3 className="font-display text-[14.5px] font-extrabold text-[#1A1A1E] mt-0.5">
+                                <h3 className="font-display text-[14.5px] font-extrabold text-[#202A35] mt-0.5">
                                   {sub.name}
                                 </h3>
                               </div>
-                              <div className="w-9 h-9 rounded-xl bg-[#FFF0F2] text-[#C40D1B] flex items-center justify-center shrink-0">
+                              <div className="w-9 h-9 rounded-xl bg-[#EAF5FF] text-[#236CA9] flex items-center justify-center shrink-0">
                                 <BookOpen className="w-4.5 h-4.5" />
                               </div>
                             </div>
 
                             <div className="space-y-1 text-[12px] text-[#4B5563]">
                               <p className="flex items-center gap-1.5">
-                                <GraduationCap className="w-3.5 h-3.5 text-[#E51926] shrink-0" />
-                                <span className="truncate font-medium text-[#1A1A1E]">
+                                <GraduationCap className="w-3.5 h-3.5 text-[#4A9DE3] shrink-0" />
+                                <span className="truncate font-medium text-[#202A35]">
                                   {sub.faculty}
                                 </span>
                               </p>
                               {sub.room && (
                                 <p className="flex items-center gap-1.5">
-                                  <MapPin className="w-3.5 h-3.5 text-[#E51926] shrink-0" />
+                                  <MapPin className="w-3.5 h-3.5 text-[#4A9DE3] shrink-0" />
                                   <span className="tabular-nums">Rooms: {sub.room}</span>
                                 </p>
                               )}
@@ -545,7 +545,7 @@ export function FriendsAndSupportScreens({
                                 <span className="text-[#6B7280]">
                                   Attended {sub.presentCount}/{subTotal}
                                 </span>
-                                <span className="font-extrabold text-[#C40D1B]">{subPct}%</span>
+                                <span className="font-extrabold text-[#236CA9]">{subPct}%</span>
                               </div>
                             )}
                           </div>
@@ -578,7 +578,7 @@ export function FriendsAndSupportScreens({
                           strokeWidth={10}
                           textClassName={
                             friendOverallAttendance !== null
-                              ? 'text-[22px] text-[#8B0A14]'
+                              ? 'text-[22px] text-[#184F80]'
                               : 'text-[14px] text-[#6B7280]'
                           }
                           subLabel={friendOverallAttendance !== null ? 'Overall' : 'No Logs'}
@@ -586,19 +586,19 @@ export function FriendsAndSupportScreens({
                         <div className="relative z-10 flex-1 min-w-0 space-y-1.5 text-[13px] tabular-nums">
                           <div className="flex items-center justify-between">
                             <span className="text-[#4B5563]">Present</span>
-                            <strong className="text-[#1A1A1E]">
+                            <strong className="text-[#202A35]">
                               {friendTotalHeld > 0 ? friendPresent : 'N/A'}
                             </strong>
                           </div>
                           <div className="flex items-center justify-between">
                             <span className="text-[#4B5563]">Absent</span>
-                            <strong className="text-[#1A1A1E]">
+                            <strong className="text-[#202A35]">
                               {friendTotalHeld > 0 ? friendAbsent : 'N/A'}
                             </strong>
                           </div>
                           <div className="flex items-center justify-between border-t border-black/[0.06] pt-1.5">
                             <span className="text-[#4B5563]">Total Held</span>
-                            <strong className="text-[#C40D1B]">
+                            <strong className="text-[#236CA9]">
                               {friendTotalHeld > 0 ? friendTotalHeld : 'N/A'}
                             </strong>
                           </div>
@@ -622,17 +622,17 @@ export function FriendsAndSupportScreens({
                                 className="bg-white rounded-[18px] px-4 py-3 border border-black/[0.04] flex items-center gap-3"
                               >
                                 <div className="flex-1 min-w-0">
-                                  <p className="font-display text-[13.5px] font-bold text-[#1A1A1E] truncate">
+                                  <p className="font-display text-[13.5px] font-bold text-[#202A35] truncate">
                                     {sub.name}
                                   </p>
-                                  <div className="mt-1.5 h-2 rounded-full bg-[#FBE3E6] overflow-hidden">
+                                  <div className="mt-1.5 h-2 rounded-full bg-[#D7ECFF] overflow-hidden">
                                     <div
-                                      className="h-full rounded-full bg-[#E51926]"
+                                      className="h-full rounded-full bg-[#4A9DE3]"
                                       style={{ width: `${pct ?? 0}%` }}
                                     />
                                   </div>
                                 </div>
-                                <span className="font-display text-[14px] font-extrabold text-[#1A1A1E] tabular-nums shrink-0">
+                                <span className="font-display text-[14px] font-extrabold text-[#202A35] tabular-nums shrink-0">
                                   {pct !== null ? `${pct}%` : '0%'}
                                 </span>
                               </div>
@@ -653,7 +653,7 @@ export function FriendsAndSupportScreens({
 
   if (screen === 'help-support') {
     return (
-      <div className="flex-1 bg-[#FAF9FA] pb-6 lg:pb-8">
+      <div className="flex-1 bg-[#F5F7FA] pb-6 lg:pb-8">
         <PageHeader
           title="Settings & Data Transparency"
           subtitle="Centralized PDF integration audit"
@@ -661,13 +661,13 @@ export function FriendsAndSupportScreens({
         />
         <div className="px-4 lg:px-0 space-y-4 max-w-[820px]">
           <div className="bg-white rounded-3xl p-4 lg:p-5 border border-black/[0.04] space-y-4 shadow-[0_3px_14px_rgba(0,0,0,0.04)]">
-            <h2 className="font-display text-[15.5px] font-bold text-[#C40D1B]">
+            <h2 className="font-display text-[15.5px] font-bold text-[#236CA9]">
               App Preferences
             </h2>
             <div>
               <div className="flex items-center justify-between text-[13px] mb-2">
-                <span className="font-semibold text-[#1A1A1E]">Minimum Attendance Goal</span>
-                <span className="font-display font-bold text-[#C40D1B] tabular-nums">
+                <span className="font-semibold text-[#202A35]">Minimum Attendance Goal</span>
+                <span className="font-display font-bold text-[#236CA9] tabular-nums">
                   {profile.attendanceGoal}%
                 </span>
               </div>
@@ -679,8 +679,8 @@ export function FriendsAndSupportScreens({
                     onClick={() => onUpdateProfile({ ...profile, attendanceGoal: goal })}
                     className={`h-10 rounded-xl text-[13px] font-semibold tabular-nums border ${
                       profile.attendanceGoal === goal
-                        ? 'bg-[#C40D1B] text-white border-[#C40D1B]'
-                        : 'bg-[#FAF9FA] text-[#4B5563] border-black/[0.06]'
+                        ? 'bg-[#236CA9] text-white border-[#236CA9]'
+                        : 'bg-[#F5F7FA] text-[#4B5563] border-black/[0.06]'
                     }`}
                   >
                     {goal}%
@@ -691,7 +691,7 @@ export function FriendsAndSupportScreens({
 
             <div className="flex items-center justify-between pt-2 border-t border-black/[0.05]">
               <div>
-                <p className="text-[13.5px] font-semibold text-[#1A1A1E]">KLU ERP Integration Status</p>
+                <p className="text-[13.5px] font-semibold text-[#202A35]">KLU ERP Integration Status</p>
                 <p className="text-[12px] text-[#6B7280]">
                   Reg.No. {profile.regNo} · B.Tech {profile.branch} ({profile.program})
                 </p>
@@ -702,7 +702,7 @@ export function FriendsAndSupportScreens({
                   onUpdateProfile({ ...profile, erpConnected: !profile.erpConnected })
                 }
                 className={`px-3.5 py-1.5 rounded-full text-[12px] font-semibold ${
-                  profile.erpConnected ? 'bg-[#DCFCE7] text-[#15803D]' : 'bg-[#FDECEF] text-[#C40D1B]'
+                  profile.erpConnected ? 'bg-[#DCFCE7] text-[#15803D]' : 'bg-[#EAF5FF] text-[#236CA9]'
                 }`}
               >
                 {profile.erpConnected ? 'Connected' : 'Disconnected'}
@@ -711,7 +711,7 @@ export function FriendsAndSupportScreens({
           </div>
 
           <div className="bg-white rounded-3xl p-4 lg:p-5 border border-black/[0.04] space-y-2.5 text-[12.5px] text-[#4B5563] shadow-[0_3px_14px_rgba(0,0,0,0.04)]">
-            <div className="flex items-center gap-2 text-[#C40D1B]">
+            <div className="flex items-center gap-2 text-[#236CA9]">
               <ShieldCheck className="w-4.5 h-4.5" />
               <h2 className="font-display text-[15.5px] font-bold">
                 Integrated Official Sources (13 PDFs + Mapped Timetable)
@@ -726,7 +726,7 @@ export function FriendsAndSupportScreens({
             <p>
               • <strong>Academic Calendar:</strong> Y26 I-B.Tech Trimester 1, 2, 3 &amp; Summer Term (2026–2027).
             </p>
-            <p className="pt-1 border-t border-black/[0.05] text-[#1A1A1E]">
+            <p className="pt-1 border-t border-black/[0.05] text-[#202A35]">
               <strong>Strict Zero-Dummy Policy:</strong> Fields absent from the uploaded sources are explicitly marked <strong>Data Not Available</strong>.
             </p>
           </div>
@@ -749,7 +749,7 @@ export function FriendsAndSupportScreens({
       : null;
 
   return (
-    <div className="flex-1 bg-[#FAF9FA] pb-6 lg:pb-8">
+    <div className="flex-1 bg-[#F5F7FA] pb-6 lg:pb-8">
       <PageHeader
         title="Friends"
         onBack={onBack}
@@ -761,7 +761,7 @@ export function FriendsAndSupportScreens({
               searchInputRef.current?.focus();
               searchInputRef.current?.scrollIntoView({ behavior: 'smooth', block: 'center' });
             }}
-            className="h-9 px-4 rounded-full bg-[#C40D1B] text-white text-[13px] font-bold inline-flex items-center gap-1.5 shadow-[0_3px_10px_rgba(196,13,27,0.28)] active:scale-95 transition-all"
+            className="h-9 px-4 rounded-full bg-[#236CA9] text-white text-[13px] font-bold inline-flex items-center gap-1.5 shadow-[0_3px_10px_rgba(35,108,169,0.28)] active:scale-95 transition-all"
           >
             <UserPlus className="w-4 h-4" />
             <span>Add</span>
@@ -780,7 +780,7 @@ export function FriendsAndSupportScreens({
               value={queryText}
               onChange={(e) => setQueryText(e.target.value)}
               placeholder="Search student by name / ID"
-              className="w-full h-11 rounded-full bg-[#F1EFF2] pl-11 pr-11 text-[13.5px] text-[#1A1A1E] placeholder:text-[#6B7280] outline-none focus:ring-2 focus:ring-[#C40D1B]/20"
+              className="w-full h-11 rounded-full bg-[#EFF4F9] pl-11 pr-11 text-[13.5px] text-[#202A35] placeholder:text-[#6B7280] outline-none focus:ring-2 focus:ring-[#236CA9]/20"
             />
             <button
               type="button"
@@ -788,7 +788,7 @@ export function FriendsAndSupportScreens({
               onClick={() => setShowFilters((v) => !v)}
               className={`absolute right-1.5 w-8 h-8 rounded-full flex items-center justify-center transition-colors ${
                 showFilters
-                  ? 'bg-[#C40D1B] text-white'
+                  ? 'bg-[#236CA9] text-white'
                   : 'text-[#6B7280] hover:bg-black/5'
               }`}
             >
@@ -805,7 +805,7 @@ export function FriendsAndSupportScreens({
                   onClick={() => setProgramFilter(p)}
                   className={`h-8 px-3.5 rounded-full text-[11.5px] font-bold ${
                     programFilter === p
-                      ? 'bg-[#C40D1B] text-white'
+                      ? 'bg-[#236CA9] text-white'
                       : 'bg-white text-[#4B5563] border border-black/[0.06]'
                   }`}
                 >
@@ -816,7 +816,7 @@ export function FriendsAndSupportScreens({
                 aria-label="Filter classmate branch"
                 value={branchFilter}
                 onChange={(e) => setBranchFilter(e.target.value)}
-                className="h-8 px-3 rounded-full bg-white border border-black/[0.06] text-[11.5px] font-bold text-[#1A1A1E]"
+                className="h-8 px-3 rounded-full bg-white border border-black/[0.06] text-[11.5px] font-bold text-[#202A35]"
               >
                 {['All', 'CSE', 'ECE', 'AI&DS', 'CS&IT', 'BT', 'ME', 'CE', 'EEE', 'IoT'].map((b) => (
                   <option key={b} value={b}>
@@ -831,10 +831,10 @@ export function FriendsAndSupportScreens({
         {/* My Friends (N) List matching image_dea3962f.png */}
         <section className="space-y-3">
           <div className="flex items-center justify-between gap-2">
-            <h2 className="font-display text-[18px] font-extrabold text-[#C40D1B]">
+            <h2 className="font-display text-[18px] font-extrabold text-[#236CA9]">
               My Friends ({friends.length})
             </h2>
-            <span className="px-3.5 py-1 rounded-full bg-[#FFF0F2] text-[#C40D1B] text-[12px] font-bold tabular-nums">
+            <span className="px-3.5 py-1 rounded-full bg-[#EAF5FF] text-[#236CA9] text-[12px] font-bold tabular-nums">
               {friends.length} Added
             </span>
           </div>
@@ -870,7 +870,7 @@ export function FriendsAndSupportScreens({
                 const pillColors = !attAllowed
                   ? 'bg-[#F3F4F6] text-[#6B7280]'
                   : attVal === null
-                  ? 'bg-[#FFF0F2] text-[#C40D1B]'
+                  ? 'bg-[#EAF5FF] text-[#236CA9]'
                   : attVal >= 80
                   ? 'bg-[#E5F7E8] text-[#15803D]'
                   : 'bg-[#FEF3C7] text-[#92400E]';
@@ -885,7 +885,7 @@ export function FriendsAndSupportScreens({
                         onNavigate('classmate-profile');
                       }
                     }}
-                    className="bg-white rounded-[20px] px-3.5 py-3 border border-black/[0.03] shadow-[0_3px_14px_rgba(0,0,0,0.04)] flex items-center gap-3 text-left hover:bg-[#FFF9FA] transition-colors"
+                    className="bg-white rounded-[20px] px-3.5 py-3 border border-black/[0.03] shadow-[0_3px_14px_rgba(0,0,0,0.04)] flex items-center gap-3 text-left hover:bg-[#F5FAFF] transition-colors"
                   >
                     <StudentAvatar
                       photoUrl={localFriendData?.profile.photoUrl}
@@ -894,7 +894,7 @@ export function FriendsAndSupportScreens({
                       statusTone={tone}
                     />
                     <div className="flex-1 min-w-0">
-                      <p className="font-display text-[15px] font-extrabold text-[#1A1A1E] truncate">
+                      <p className="font-display text-[15px] font-extrabold text-[#202A35] truncate">
                         {f.name}
                       </p>
                       <p className="text-[11.5px] text-[#4B5563] tabular-nums truncate mt-0.5">
@@ -902,7 +902,7 @@ export function FriendsAndSupportScreens({
                         {secVal ? ` • ${secVal}` : ''}
                       </p>
                       {friendTt && (
-                        <p className="text-[10.5px] font-semibold text-[#C40D1B] tabular-nums mt-0.5">
+                        <p className="text-[10.5px] font-semibold text-[#236CA9] tabular-nums mt-0.5">
                           {friendTt.slots.length} weekly classes • Tap for full data
                         </p>
                       )}
@@ -919,7 +919,7 @@ export function FriendsAndSupportScreens({
                           {attVal !== null || !attAllowed ? 'Attendance' : 'Full Data'}
                         </p>
                       </div>
-                      <ChevronRight className="w-4 h-4 text-[#C40D1B] shrink-0" />
+                      <ChevronRight className="w-4 h-4 text-[#236CA9] shrink-0" />
                     </div>
                   </button>
                 );
@@ -928,24 +928,24 @@ export function FriendsAndSupportScreens({
           )}
 
           {/* Soft-Pink 3-Column Summary Footer matching image_dea3962f.png */}
-          <div className="rounded-[22px] bg-[#FFF2F4] border border-[#FDE4E7] px-3 py-4 grid grid-cols-3 gap-1 divide-x divide-black/[0.07] text-center">
+          <div className="rounded-[22px] bg-[#EAF5FF] border border-[#D7ECFF] px-3 py-4 grid grid-cols-3 gap-1 divide-x divide-black/[0.07] text-center">
             <div className="px-1">
-              <Users className="w-5.5 h-5.5 text-[#E51926] mx-auto" />
-              <p className="font-display text-[15px] font-extrabold text-[#C40D1B] mt-1 tabular-nums">
+              <Users className="w-5.5 h-5.5 text-[#4A9DE3] mx-auto" />
+              <p className="font-display text-[15px] font-extrabold text-[#236CA9] mt-1 tabular-nums">
                 {friends.length} Friends
               </p>
               <p className="text-[11px] text-[#4B5563]">Added</p>
             </div>
             <div className="px-1">
-              <Calendar className="w-5.5 h-5.5 text-[#E51926] mx-auto" />
-              <p className="font-display text-[15px] font-extrabold text-[#1A1A1E] mt-1 tabular-nums">
+              <Calendar className="w-5.5 h-5.5 text-[#4A9DE3] mx-auto" />
+              <p className="font-display text-[15px] font-extrabold text-[#202A35] mt-1 tabular-nums">
                 {avgFriendAttendance !== null ? `${avgFriendAttendance}%` : 'Data N/A'}
               </p>
               <p className="text-[11px] text-[#4B5563]">Avg. Attendance</p>
             </div>
             <div className="px-1">
-              <TrendingUp className="w-5.5 h-5.5 text-[#E51926] mx-auto" />
-              <p className="font-display text-[15px] font-extrabold text-[#C40D1B] mt-1 tabular-nums">
+              <TrendingUp className="w-5.5 h-5.5 text-[#4A9DE3] mx-auto" />
+              <p className="font-display text-[15px] font-extrabold text-[#236CA9] mt-1 tabular-nums">
                 {kluDb.students.length.toLocaleString()}
               </p>
               <p className="text-[11px] text-[#4B5563]">Y26 Batch</p>
@@ -956,7 +956,7 @@ export function FriendsAndSupportScreens({
         {/* Search Results shown ONLY when actively searching (Y26 Batchmates Directory hidden by default) */}
         {hasActiveSearch && (
           <section className="space-y-2.5">
-            <h3 className="font-display text-[15px] font-extrabold text-[#1A1A1E]">
+            <h3 className="font-display text-[15px] font-extrabold text-[#202A35]">
               Search Results ({searchResults.length})
             </h3>
             {searchResults.length === 0 ? (
@@ -982,7 +982,7 @@ export function FriendsAndSupportScreens({
                       >
                         <StudentAvatar name={st.name} sizeClass="w-10 h-10" />
                         <div className="min-w-0">
-                          <p className="font-display text-[13px] font-bold text-[#1A1A1E] truncate">
+                          <p className="font-display text-[13px] font-bold text-[#202A35] truncate">
                             {st.name}
                           </p>
                           <p className="text-[11px] text-[#6B7280] truncate">
@@ -996,7 +996,7 @@ export function FriendsAndSupportScreens({
                           type="button"
                           aria-label={`Add ${st.name}`}
                           onClick={() => onAddFriend(st)}
-                          className="w-8 h-8 rounded-full bg-[#FDECEF] text-[#C40D1B] flex items-center justify-center shrink-0 hover:bg-[#FAD6DC]"
+                          className="w-8 h-8 rounded-full bg-[#EAF5FF] text-[#236CA9] flex items-center justify-center shrink-0 hover:bg-[#CFE7FD]"
                         >
                           <Plus className="w-4 h-4" />
                         </button>

@@ -4,17 +4,23 @@
   :root {
     --font-display: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
     --font-sans: 'DM Sans', system-ui, -apple-system, sans-serif;
-    --klu-red: #C40D1B;
-    --klu-red-bright: #E51926;
-    --klu-rose: #FDECEF;
-    --klu-canvas: #FAF9FA;
+    --klu-blue-dark: #236CA9;
+    --klu-blue: #4A9DE3;
+    --klu-blue-soft: #EAF5FF;
+    --klu-canvas: #F5F7FA;
+    --klu-text: #202A35;
+    --klu-text-muted: #778391;
+    /* Keep legacy variable aliases mapped to KLEF Blue-and-White palette */
+    --klu-red: #236CA9;
+    --klu-red-bright: #4A9DE3;
+    --klu-rose: #EAF5FF;
   }
 
   html,
   body {
     font-family: var(--font-sans);
-    background-color: #FAF9FA;
-    color: #1A1A1E;
+    background-color: #F5F7FA;
+    color: #202A35;
     -webkit-tap-highlight-color: transparent;
     overscroll-behavior-y: contain;
   }

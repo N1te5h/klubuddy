@@ -45,7 +45,7 @@ export function SplashScreen({ onFinish }: SplashScreenProps) {
         <div className="mb-3 flex items-center justify-center">
           <KluLogo
             variant="bare"
-            className="w-[108px] h-[108px] drop-shadow-[0_6px_16px_rgba(196,13,27,0.14)]"
+            className="w-[108px] h-[108px] drop-shadow-[0_6px_16px_rgba(35,108,169,0.14)]"
           />
         </div>
         <KluWordmark size="xl" />
@@ -54,9 +54,9 @@ export function SplashScreen({ onFinish }: SplashScreenProps) {
         </p>
 
         {/* Centered red loading bar track */}
-        <div className="mt-7 w-36 h-1.5 rounded-full bg-[#FBE3E6] overflow-hidden">
+        <div className="mt-7 w-36 h-1.5 rounded-full bg-[#D7ECFF] overflow-hidden">
           <div
-            className="h-full rounded-full bg-[#C40D1B] transition-[width] duration-700 ease-out"
+            className="h-full rounded-full bg-[#236CA9] transition-[width] duration-700 ease-out"
             style={{ width: `${progress}%` }}
           />
         </div>

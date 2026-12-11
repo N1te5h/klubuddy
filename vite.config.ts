@@ -25,12 +25,12 @@ export default defineConfig(() => {
         ],
         manifest: {
           id: '/',
-          name: 'KLU Buddy — Student Hub',
-          short_name: 'KLU Buddy',
+          name: 'KLEF Buddy — Study Hub & Student Portal',
+          short_name: 'KLEF Buddy',
           description:
-            'KL University Student Hub for timetables, attendance tracking, subjects, circulars, and friends.',
-          theme_color: '#C40D1B',
-          background_color: '#FAF9FA',
+            'KLEF Buddy & Study Hub for KL University students: PYQ papers, question bank, timetables, attendance, and campus services.',
+          theme_color: '#236CA9',
+          background_color: '#F5F7FA',
           display: 'standalone',
           orientation: 'portrait',
           start_url: '/',
@@ -60,8 +60,8 @@ export default defineConfig(() => {
           cleanupOutdatedCaches: true,
           clientsClaim: true,
           skipWaiting: true,
-          maximumFileSizeToCacheInBytes: 5 * 1024 * 1024,
-          globPatterns: ['**/*.{js,css,html,ico,png,svg,json,woff,woff2}'],
+          maximumFileSizeToCacheInBytes: 6 * 1024 * 1024,
+          globPatterns: ['**/*.{js,mjs,css,html,ico,png,svg,json,woff,woff2}'],
           navigateFallback: '/index.html',
           navigateFallbackDenylist: [/^\/api\//],
           runtimeCaching: [

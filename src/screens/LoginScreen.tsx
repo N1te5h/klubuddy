@@ -59,11 +59,11 @@ export function LoginScreen({
   return (
     <div className="min-h-dvh w-full bg-white lg:grid lg:grid-cols-2 relative overflow-hidden">
       {/* Left Desktop Showcase */}
-      <div className="hidden lg:flex flex-col justify-between bg-[#C40D1B] text-white p-12 relative overflow-hidden">
+      <div className="hidden lg:flex flex-col justify-between bg-[#236CA9] text-white p-12 relative overflow-hidden">
         <div className="flex items-center gap-3 relative z-10">
           <KluLogo className="w-12 h-12 shadow-[0_4px_14px_rgba(0,0,0,0.18)]" />
           <div>
-            <p className="font-display font-extrabold text-[20px] leading-none">KLU Buddy</p>
+            <p className="font-display font-extrabold text-[20px] leading-none">KLEF Buddy</p>
             <p className="text-[12px] text-white/80 mt-0.5">KL University • Y26 Student Hub</p>
           </div>
         </div>
@@ -120,7 +120,7 @@ export function LoginScreen({
           <KluLogo variant="bare" className="w-[82px] h-[82px] mb-2" />
           <KluWordmark size="lg" />
 
-          <h1 className="mt-5 font-display text-[23px] font-extrabold text-[#1A1A1E] text-center">
+          <h1 className="mt-5 font-display text-[23px] font-extrabold text-[#202A35] text-center">
             {pendingGoogleUser ? 'Link Your Student ID' : 'Login to Your Account'}
           </h1>
           <p className="mt-1 text-[13.5px] text-[#4B5563] text-center max-w-[300px]">
@@ -131,7 +131,7 @@ export function LoginScreen({
 
           <div className="w-full space-y-3.5 mt-6">
             {(authError || localError) && (
-              <div className="rounded-2xl bg-[#FDECEF] border border-[#C40D1B]/20 px-3.5 py-2.5 text-[12.5px] text-[#C40D1B] font-medium">
+              <div className="rounded-2xl bg-[#EAF5FF] border border-[#236CA9]/20 px-3.5 py-2.5 text-[12.5px] text-[#236CA9] font-medium">
                 {localError || authError}
               </div>
             )}
@@ -146,7 +146,7 @@ export function LoginScreen({
                   Student ID / Registration Number
                 </label>
                 <div className="relative">
-                  <IdCard className="w-4.5 h-4.5 text-[#C40D1B] absolute left-3.5 top-1/2 -translate-y-1/2" />
+                  <IdCard className="w-4.5 h-4.5 text-[#236CA9] absolute left-3.5 top-1/2 -translate-y-1/2" />
                   <input
                     id="klu-reg-input"
                     type="text"
@@ -158,7 +158,7 @@ export function LoginScreen({
                       setLocalError(null);
                     }}
                     placeholder="Enter Student Registration Number"
-                    className="w-full h-12 rounded-2xl bg-[#FAF9FA] border border-black/[0.08] shadow-[0_2px_10px_rgba(0,0,0,0.03)] pl-11 pr-4 text-[15px] font-medium text-[#1A1A1E] tabular-nums outline-none focus:border-[#C40D1B] focus:bg-white transition-colors"
+                    className="w-full h-12 rounded-2xl bg-[#F5F7FA] border border-black/[0.08] shadow-[0_2px_10px_rgba(0,0,0,0.03)] pl-11 pr-4 text-[15px] font-medium text-[#202A35] tabular-nums outline-none focus:border-[#236CA9] focus:bg-white transition-colors"
                   />
                 </div>
               </div>
@@ -167,7 +167,7 @@ export function LoginScreen({
                 <div className="rounded-2xl bg-[#F0FDF4] border border-[#16A34A]/25 p-3 flex items-start gap-2.5">
                   <CheckCircle2 className="w-4.5 h-4.5 text-[#16A34A] shrink-0 mt-0.5" />
                   <div className="min-w-0 text-left">
-                    <p className="font-display text-[13.5px] font-bold text-[#1A1A1E] truncate">
+                    <p className="font-display text-[13.5px] font-bold text-[#202A35] truncate">
                       {matchedStudent.name}
                     </p>
                     <p className="text-[11.5px] text-[#374151] tabular-nums mt-0.5">
@@ -179,7 +179,7 @@ export function LoginScreen({
 
               <button
                 type="submit"
-                className="w-full h-12 rounded-full bg-[#C40D1B] hover:bg-[#AD0B17] text-white font-display font-bold text-[15px] flex items-center justify-center gap-2 shadow-[0_6px_18px_rgba(196,13,27,0.28)] active:scale-[0.98] transition-all"
+                className="w-full h-12 rounded-full bg-[#236CA9] hover:bg-[#1B5587] text-white font-display font-bold text-[15px] flex items-center justify-center gap-2 shadow-[0_6px_18px_rgba(35,108,169,0.28)] active:scale-[0.98] transition-all"
               >
                 <KluCapIcon className="w-5 h-5 text-white" />
                 <span>{pendingGoogleUser ? 'Verify & Sync Student ID' : 'Login with Student ID'}</span>
@@ -202,9 +202,9 @@ export function LoginScreen({
                   onClick={() => {
                     void onGoogleLogin();
                   }}
-                  className="w-full h-12 rounded-full bg-white border border-black/[0.08] shadow-[0_3px_12px_rgba(0,0,0,0.05)] hover:bg-[#FAF9FA] disabled:opacity-60 text-[#1A1A1E] font-display font-bold text-[14.5px] flex items-center justify-center gap-3 active:scale-[0.98] transition-all"
+                  className="w-full h-12 rounded-full bg-white border border-black/[0.08] shadow-[0_3px_12px_rgba(0,0,0,0.05)] hover:bg-[#F5F7FA] disabled:opacity-60 text-[#202A35] font-display font-bold text-[14.5px] flex items-center justify-center gap-3 active:scale-[0.98] transition-all"
                 >
-                  <span className="w-7 h-7 rounded-lg bg-[#F8F8FA] border border-black/[0.04] flex items-center justify-center shrink-0">
+                  <span className="w-7 h-7 rounded-lg bg-[#F5F7FA] border border-black/[0.04] flex items-center justify-center shrink-0">
                     <svg viewBox="0 0 24 24" className="w-4.5 h-4.5" aria-hidden="true">
                       <path
                         fill="#EA4335"
@@ -240,7 +240,7 @@ export function LoginScreen({
             )}
 
             <div className="flex items-center justify-center gap-1.5 pt-1 text-[11.5px] text-[#6B7280] text-center">
-              <ShieldCheck className="w-3.5 h-3.5 text-[#C40D1B] shrink-0" />
+              <ShieldCheck className="w-3.5 h-3.5 text-[#236CA9] shrink-0" />
               <span>Verified against {kluDb.students.length.toLocaleString()} official Y26 records</span>
             </div>
 

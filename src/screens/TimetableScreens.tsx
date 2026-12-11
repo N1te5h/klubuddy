@@ -218,7 +218,7 @@ export function TimetableScreens({
       : [];
 
     return (
-      <div className="flex-1 bg-[#FAF9FA] pb-6 lg:pb-8">
+      <div className="flex-1 bg-[#F5F7FA] pb-6 lg:pb-8">
         <PageHeader
           title="Cluster & Section Timetable"
           subtitle={`B.Tech ${profile.branch} (${profile.program})`}
@@ -241,7 +241,7 @@ export function TimetableScreens({
             <div className="space-y-3">
               <div className="flex flex-wrap items-center justify-between gap-2 px-1">
                 <div>
-                  <h2 className="font-display text-[16px] font-extrabold text-[#1A1A1E]">
+                  <h2 className="font-display text-[16px] font-extrabold text-[#202A35]">
                     {inspectedSection.section} · {inspectedSection.studentType}
                   </h2>
                   <p className="text-[12px] text-[#6B7280]">
@@ -255,7 +255,7 @@ export function TimetableScreens({
                     onSelectSection(inspectedSection);
                     onNavigate('timetable');
                   }}
-                  className="h-9 px-4 rounded-full bg-[#C40D1B] text-white text-[12px] font-bold shadow-xs active:scale-95 transition-transform"
+                  className="h-9 px-4 rounded-full bg-[#236CA9] text-white text-[12px] font-bold shadow-xs active:scale-95 transition-transform"
                 >
                   Apply {inspectedSection.section} Timetable
                 </button>
@@ -284,10 +284,10 @@ export function TimetableScreens({
                         key={`${inspectedSection.id}-${c.courseName}`}
                         className="bg-white rounded-2xl p-3.5 border border-black/[0.04] shadow-xs"
                       >
-                        <p className="text-[11px] font-bold text-[#C40D1B] tabular-nums">
+                        <p className="text-[11px] font-bold text-[#236CA9] tabular-nums">
                           {c.courseCode || 'FLP'}
                         </p>
-                        <p className="font-display text-[14px] font-bold text-[#1A1A1E] mt-0.5">
+                        <p className="font-display text-[14px] font-bold text-[#202A35] mt-0.5">
                           {c.courseName}
                         </p>
                         <p className="text-[12px] text-[#4B5563] mt-1">
@@ -329,10 +329,10 @@ export function TimetableScreens({
       freeTodayPeriods.find((p) => p.startMinutes > nowMins) ?? freeTodayPeriods[0] ?? null;
 
     return (
-      <div className="flex-1 bg-[#FAF9FA] pb-6 lg:pb-8">
+      <div className="flex-1 bg-[#F5F7FA] pb-6 lg:pb-8">
         <PageHeader
           variant="wave-brand"
-          brandIcon={<Clock className="w-6 h-6 text-[#C40D1B] shrink-0" />}
+          brandIcon={<Clock className="w-6 h-6 text-[#236CA9] shrink-0" />}
           title="Free Time / Breaks"
           subtitle="Your free periods and break schedule"
           onBack={onBack}
@@ -347,7 +347,7 @@ export function TimetableScreens({
                 <button
                   type="button"
                   onClick={() => onNavigate('section-picker')}
-                  className="px-4 py-2 rounded-full bg-[#C40D1B] text-white text-[12.5px] font-semibold"
+                  className="px-4 py-2 rounded-full bg-[#236CA9] text-white text-[12.5px] font-semibold"
                 >
                   Select Cluster &amp; Section
                 </button>
@@ -357,16 +357,16 @@ export function TimetableScreens({
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-4 items-start">
               <div className="lg:col-span-6 space-y-4">
                 <div className="bg-white rounded-[24px] shadow-[0_6px_22px_rgba(0,0,0,0.05)] border border-black/[0.03] overflow-hidden">
-                  <div className="bg-[#FFF2F4] px-4 py-3 flex items-center gap-2 border-b border-[#C40D1B]/10">
-                    <Calendar className="w-4.5 h-4.5 text-[#E51926]" />
-                    <h2 className="font-display text-[15.5px] font-extrabold text-[#C40D1B]">
+                  <div className="bg-[#EAF5FF] px-4 py-3 flex items-center gap-2 border-b border-[#236CA9]/10">
+                    <Calendar className="w-4.5 h-4.5 text-[#4A9DE3]" />
+                    <h2 className="font-display text-[15.5px] font-extrabold text-[#236CA9]">
                       {DAY_FULL[activeDay]} Free Slots &amp; Breaks
                     </h2>
                   </div>
 
                   <div className="p-3.5 space-y-2">
-                    <div className="rounded-2xl bg-[#FFF6F7] border border-[#FDE4E7] px-3.5 py-2.5 flex items-center justify-between gap-3">
-                      <span className="font-display text-[13.5px] font-bold text-[#1A1A1E] tabular-nums">
+                    <div className="rounded-2xl bg-[#F2F8FF] border border-[#D7ECFF] px-3.5 py-2.5 flex items-center justify-between gap-3">
+                      <span className="font-display text-[13.5px] font-bold text-[#202A35] tabular-nums">
                         8:50 AM – 9:20 AM
                       </span>
                       <span className="px-3.5 py-1 rounded-full bg-[#DCFCE7] text-[#15803D] text-[11.5px] font-bold">
@@ -377,10 +377,10 @@ export function TimetableScreens({
                     {freeTodayPeriods.map((fp) => (
                       <div
                         key={fp.period}
-                        className="rounded-2xl bg-[#FAF9FA] border border-black/[0.04] px-3.5 py-2.5 flex items-center justify-between gap-3"
+                        className="rounded-2xl bg-[#F5F7FA] border border-black/[0.04] px-3.5 py-2.5 flex items-center justify-between gap-3"
                       >
                         <div className="min-w-0">
-                          <span className="font-display text-[13.5px] font-bold text-[#1A1A1E] tabular-nums">
+                          <span className="font-display text-[13.5px] font-bold text-[#202A35] tabular-nums">
                             {fp.startTime} – {fp.endTime}
                           </span>
                           <span className="ml-2 text-[11.5px] font-semibold text-[#6B7280]">
@@ -396,27 +396,27 @@ export function TimetableScreens({
                 </div>
 
                 <div className="bg-white rounded-[24px] shadow-[0_6px_22px_rgba(0,0,0,0.05)] border border-black/[0.03] p-4 grid grid-cols-2 gap-3">
-                  <div className="rounded-2xl bg-[#FFF7F8] p-3">
-                    <div className="flex items-center gap-1.5 text-[#C40D1B]">
+                  <div className="rounded-2xl bg-[#F2F8FF] p-3">
+                    <div className="flex items-center gap-1.5 text-[#236CA9]">
                       <Clock className="w-4 h-4" />
                       <span className="text-[12px] font-bold">Total Free Time</span>
                     </div>
-                    <p className="font-display text-[18px] font-extrabold text-[#1A1A1E] mt-1.5 tabular-nums">
+                    <p className="font-display text-[18px] font-extrabold text-[#202A35] mt-1.5 tabular-nums">
                       {hours} hr {minsRem.toString().padStart(2, '0')} min
                     </p>
                   </div>
 
-                  <div className="rounded-2xl bg-[#FAF9FA] p-3 border border-black/[0.04]">
-                    <div className="flex items-center gap-1.5 text-[#C40D1B]">
+                  <div className="rounded-2xl bg-[#F5F7FA] p-3 border border-black/[0.04]">
+                    <div className="flex items-center gap-1.5 text-[#236CA9]">
                       <Coffee className="w-4 h-4" />
                       <span className="text-[12px] font-bold">Next Free Slot</span>
                     </div>
                     {nextFreePeriod ? (
                       <>
-                        <p className="font-display text-[17px] font-extrabold text-[#1A1A1E] mt-1 tabular-nums">
+                        <p className="font-display text-[17px] font-extrabold text-[#202A35] mt-1 tabular-nums">
                           {nextFreePeriod.startTime}
                         </p>
-                        <span className="inline-block mt-1 px-2.5 py-0.5 rounded-full bg-[#FDECEF] text-[#C40D1B] text-[10.5px] font-bold">
+                        <span className="inline-block mt-1 px-2.5 py-0.5 rounded-full bg-[#EAF5FF] text-[#236CA9] text-[10.5px] font-bold">
                           {nextFreePeriod.period} Free
                         </span>
                       </>
@@ -427,9 +427,9 @@ export function TimetableScreens({
                 </div>
 
                 <div className="bg-white rounded-[24px] shadow-[0_6px_22px_rgba(0,0,0,0.05)] border border-black/[0.03] overflow-hidden">
-                  <div className="bg-[#FFF2F4] px-4 py-2.5 flex items-center gap-2">
-                    <Zap className="w-4 h-4 text-[#C40D1B]" />
-                    <h3 className="font-display text-[14.5px] font-extrabold text-[#C40D1B]">
+                  <div className="bg-[#EAF5FF] px-4 py-2.5 flex items-center gap-2">
+                    <Zap className="w-4 h-4 text-[#236CA9]" />
+                    <h3 className="font-display text-[14.5px] font-extrabold text-[#236CA9]">
                       Quick Actions
                     </h3>
                   </div>
@@ -443,10 +443,10 @@ export function TimetableScreens({
                         key={target}
                         type="button"
                         onClick={() => onNavigate(target)}
-                        className="w-full px-4 py-3 flex items-center justify-between hover:bg-[#FFF9FA] text-left"
+                        className="w-full px-4 py-3 flex items-center justify-between hover:bg-[#F5FAFF] text-left"
                       >
-                        <span className="flex items-center gap-2.5 text-[13.5px] font-semibold text-[#1A1A1E]">
-                          <Icon className="w-4 h-4 text-[#E51926]" />
+                        <span className="flex items-center gap-2.5 text-[13.5px] font-semibold text-[#202A35]">
+                          <Icon className="w-4 h-4 text-[#4A9DE3]" />
                           {label}
                         </span>
                         <ChevronRight className="w-4 h-4 text-[#6B7280]" />
@@ -462,16 +462,16 @@ export function TimetableScreens({
                     key={day}
                     className={`rounded-[20px] p-4 border shadow-[0_3px_12px_rgba(0,0,0,0.03)] ${
                       day === todayDay
-                        ? 'bg-[#FFF7F8] border-[#C40D1B]/30'
+                        ? 'bg-[#F2F8FF] border-[#236CA9]/30'
                         : 'bg-white border-black/[0.04]'
                     }`}
                   >
                     <div className="flex items-center justify-between mb-2">
-                      <p className="font-display text-[14.5px] font-extrabold text-[#C40D1B]">
+                      <p className="font-display text-[14.5px] font-extrabold text-[#236CA9]">
                         {DAY_FULL[day]}
                       </p>
                       {day === todayDay && (
-                        <span className="px-2 py-0.5 rounded-full bg-[#C40D1B] text-white text-[10px] font-bold">
+                        <span className="px-2 py-0.5 rounded-full bg-[#236CA9] text-white text-[10px] font-bold">
                           TODAY
                         </span>
                       )}
@@ -483,9 +483,9 @@ export function TimetableScreens({
                         {freePeriods.map((fp) => (
                           <div
                             key={fp.period}
-                            className="rounded-xl bg-[#FAF9FA] px-3 py-2 flex items-center justify-between text-[12px]"
+                            className="rounded-xl bg-[#F5F7FA] px-3 py-2 flex items-center justify-between text-[12px]"
                           >
-                            <span className="font-bold text-[#1A1A1E]">{fp.period} Free</span>
+                            <span className="font-bold text-[#202A35]">{fp.period} Free</span>
                             <span className="text-[#4B5563] tabular-nums">
                               {fp.startTime} – {fp.endTime}
                             </span>
@@ -524,12 +524,12 @@ export function TimetableScreens({
   );
 
   return (
-    <div className="flex-1 bg-[#FAF9FA] pb-6 lg:pb-8">
+    <div className="flex-1 bg-[#F5F7FA] pb-6 lg:pb-8">
       <PageHeader
         variant={viewMode === 'week' ? 'wave-brand' : 'standard'}
         brandIcon={
           viewMode === 'week' ? (
-            <Calendar className="w-6 h-6 text-[#C40D1B] shrink-0" />
+            <Calendar className="w-6 h-6 text-[#236CA9] shrink-0" />
           ) : undefined
         }
         title={viewMode === 'week' ? 'Weekly Timetable' : 'Timetable'}
@@ -544,7 +544,7 @@ export function TimetableScreens({
             type="button"
             aria-label="Free Time & Breaks"
             onClick={() => onNavigate('free-slots')}
-            className="min-h-[40px] min-w-[40px] rounded-full flex items-center justify-center text-[#C40D1B] hover:bg-[#FDECEF] active:scale-95 transition-all"
+            className="min-h-[40px] min-w-[40px] rounded-full flex items-center justify-center text-[#236CA9] hover:bg-[#EAF5FF] active:scale-95 transition-all"
           >
             <Calendar className="w-6 h-6" strokeWidth={2.1} />
           </button>
@@ -557,23 +557,23 @@ export function TimetableScreens({
           <button
             type="button"
             onClick={() => setShowClusterPanel((v) => !v)}
-            className="w-full px-4 py-3 flex items-center justify-between gap-3 text-left hover:bg-[#FFF9FA] transition-colors"
+            className="w-full px-4 py-3 flex items-center justify-between gap-3 text-left hover:bg-[#F5FAFF] transition-colors"
           >
             <div className="flex items-center gap-2.5 min-w-0">
-              <div className="w-9 h-9 rounded-xl bg-[#FFF0F2] text-[#C40D1B] flex items-center justify-center shrink-0">
+              <div className="w-9 h-9 rounded-xl bg-[#EAF5FF] text-[#236CA9] flex items-center justify-center shrink-0">
                 <Sliders className="w-4.5 h-4.5" />
               </div>
               <div className="min-w-0">
                 <p className="text-[11px] font-bold uppercase tracking-wide text-[#6B7280]">
                   Cluster &amp; Section
                 </p>
-                <p className="font-display text-[13.5px] sm:text-[14.5px] font-extrabold text-[#1A1A1E] truncate">
-                  Cluster: <span className="text-[#C40D1B]">{activeClusterLabel}</span> · Section:{' '}
-                  <span className="text-[#C40D1B]">{profile.section || 'Not Selected'}</span>
+                <p className="font-display text-[13.5px] sm:text-[14.5px] font-extrabold text-[#202A35] truncate">
+                  Cluster: <span className="text-[#236CA9]">{activeClusterLabel}</span> · Section:{' '}
+                  <span className="text-[#236CA9]">{profile.section || 'Not Selected'}</span>
                 </p>
               </div>
             </div>
-            <span className="inline-flex items-center gap-1 px-3 py-1 rounded-full bg-[#FFF0F2] text-[#C40D1B] text-[11.5px] font-bold shrink-0">
+            <span className="inline-flex items-center gap-1 px-3 py-1 rounded-full bg-[#EAF5FF] text-[#236CA9] text-[11.5px] font-bold shrink-0">
               <span>{showClusterPanel ? 'Hide' : 'Change'}</span>
               {showClusterPanel ? (
                 <ChevronUp className="w-3.5 h-3.5" />
@@ -609,20 +609,20 @@ export function TimetableScreens({
 
         {timetable.length === 0 ? (
           <div className="space-y-3.5">
-            <div className="bg-white rounded-3xl p-5 border border-[#C40D1B]/20 shadow-[0_3px_14px_rgba(0,0,0,0.04)] space-y-3">
+            <div className="bg-white rounded-3xl p-5 border border-[#236CA9]/20 shadow-[0_3px_14px_rgba(0,0,0,0.04)] space-y-3">
               <div className="flex items-start gap-3">
-                <div className="w-10 h-10 rounded-2xl bg-[#FDECEF] text-[#C40D1B] flex items-center justify-center shrink-0">
+                <div className="w-10 h-10 rounded-2xl bg-[#EAF5FF] text-[#236CA9] flex items-center justify-center shrink-0">
                   <AlertCircle className="w-5 h-5" />
                 </div>
                 <div className="min-w-0">
-                  <h2 className="font-display text-[16px] font-bold text-[#1A1A1E]">
+                  <h2 className="font-display text-[16px] font-bold text-[#202A35]">
                     {profile.section
                       ? `Timetable for ${profile.section}: Not Available`
                       : 'Select Your Cluster & Section'}
                   </h2>
                   <p className="text-[12.5px] text-[#4B5563] mt-1 leading-relaxed">
                     {profile.section
-                      ? `Hourly timings and room numbers have not been uploaded for Section ${profile.section} yet. KLU Buddy never invents missing rooms or timings — tap Change above to switch Cluster/Section or inspect verified faculty below.`
+                      ? `Hourly timings and room numbers have not been uploaded for Section ${profile.section} yet. KLEF Buddy never invents missing rooms or timings — tap Change above to switch Cluster/Section or inspect verified faculty below.`
                       : `Choose your Cluster and Section above to automatically load your complete weekly timetable and faculty details.`}
                   </p>
                 </div>
@@ -632,7 +632,7 @@ export function TimetableScreens({
                 <button
                   type="button"
                   onClick={() => setShowClusterPanel(true)}
-                  className="h-10 px-4 rounded-full bg-[#C40D1B] text-white text-[12.5px] font-semibold inline-flex items-center gap-1.5"
+                  className="h-10 px-4 rounded-full bg-[#236CA9] text-white text-[12.5px] font-semibold inline-flex items-center gap-1.5"
                 >
                   <Sliders className="w-4 h-4" />
                   <span>Select Cluster &amp; Section</span>
@@ -640,7 +640,7 @@ export function TimetableScreens({
                 <button
                   type="button"
                   onClick={() => onNavigate('section-timetable')}
-                  className="h-10 px-4 rounded-full bg-[#FDECEF] text-[#C40D1B] text-[12.5px] font-semibold"
+                  className="h-10 px-4 rounded-full bg-[#EAF5FF] text-[#236CA9] text-[12.5px] font-semibold"
                 >
                   Browse All Section Schedules
                 </button>
@@ -649,7 +649,7 @@ export function TimetableScreens({
 
             {subjects.length > 0 && (
               <div className="bg-white rounded-3xl p-4 border border-black/[0.04] space-y-2.5">
-                <div className="flex items-center gap-2 text-[#C40D1B]">
+                <div className="flex items-center gap-2 text-[#236CA9]">
                   <Calendar className="w-4 h-4" />
                   <h3 className="font-display text-[14.5px] font-bold">
                     {profile.section ? `${profile.section} Courses & Faculty` : 'Eligible Courses'} ({subjects.length})
@@ -657,8 +657,8 @@ export function TimetableScreens({
                 </div>
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-2">
                   {subjects.map((sub) => (
-                    <div key={sub.id} className="rounded-xl bg-[#FAF9FA] p-3 text-[12px]">
-                      <p className="font-bold text-[#1A1A1E] truncate">
+                    <div key={sub.id} className="rounded-xl bg-[#F5F7FA] p-3 text-[12px]">
+                      <p className="font-bold text-[#202A35] truncate">
                         {sub.code} · {sub.name}
                       </p>
                       <p className="text-[#6B7280] truncate mt-0.5">
@@ -673,7 +673,7 @@ export function TimetableScreens({
         ) : (
           <>
             {/* Segmented Mode Switcher */}
-            <div className="bg-[#FFF0F2] p-1 rounded-full grid grid-cols-3 gap-1 max-w-[460px] mx-auto lg:mx-0">
+            <div className="bg-[#EAF5FF] p-1 rounded-full grid grid-cols-3 gap-1 max-w-[460px] mx-auto lg:mx-0">
               {(
                 [
                   { id: 'day', label: 'Day View' },
@@ -687,8 +687,8 @@ export function TimetableScreens({
                   onClick={() => handleSwitchMode(tab.id)}
                   className={`h-10 rounded-full text-[12.5px] font-bold whitespace-nowrap transition-all ${
                     viewMode === tab.id
-                      ? 'bg-[#C40D1B] text-white shadow-[0_2px_8px_rgba(196,13,27,0.22)]'
-                      : 'text-[#C40D1B] hover:bg-white/50'
+                      ? 'bg-[#236CA9] text-white shadow-[0_2px_8px_rgba(35,108,169,0.22)]'
+                      : 'text-[#236CA9] hover:bg-white/50'
                   }`}
                 >
                   {tab.label}
@@ -701,7 +701,7 @@ export function TimetableScreens({
               <div className="bg-white rounded-[22px] p-3.5 lg:p-4 border border-black/[0.04] shadow-[0_4px_16px_rgba(0,0,0,0.04)]">
                 <div className="flex flex-wrap items-center justify-between gap-2 mb-2.5">
                   <div className="flex items-center gap-2">
-                    <span className="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-[#C40D1B] text-white text-[11px] font-bold">
+                    <span className="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-[#236CA9] text-white text-[11px] font-bold">
                       <Radio className="w-3 h-3" />
                       TODAY · {DAY_FULL[todayDay]}
                     </span>
@@ -712,7 +712,7 @@ export function TimetableScreens({
                   <button
                     type="button"
                     onClick={() => onNavigate('free-slots')}
-                    className="text-[11.5px] font-bold text-[#C40D1B] hover:underline"
+                    className="text-[11.5px] font-bold text-[#236CA9] hover:underline"
                   >
                     Free Periods ({Math.max(0, periods.length * 6 - timetable.length)})
                   </button>
@@ -722,26 +722,26 @@ export function TimetableScreens({
                   <div
                     className={`rounded-2xl p-3.5 border ${
                       todaySummary.ongoingSlot
-                        ? 'bg-[#FFF3F4] border-[#C40D1B]/40'
-                        : 'bg-[#FAF9FA] border-black/[0.04]'
+                        ? 'bg-[#EAF5FF] border-[#236CA9]/40'
+                        : 'bg-[#F5F7FA] border-black/[0.04]'
                     }`}
                   >
-                    <p className="text-[11px] font-extrabold uppercase tracking-wide text-[#C40D1B]">
+                    <p className="text-[11px] font-extrabold uppercase tracking-wide text-[#236CA9]">
                       Current Ongoing Class
                     </p>
                     {todaySummary.ongoingSlot ? (
                       <div className="mt-1.5 space-y-2">
-                        <p className="font-display text-[15px] font-semibold text-[#1A1A1E] leading-snug break-words">
+                        <p className="font-display text-[15px] font-semibold text-[#202A35] leading-snug break-words">
                           {todaySummary.ongoingSlot.subjectName}
                         </p>
-                        <p className="font-display text-[16px] font-bold text-[#1A1A1E] tabular-nums flex items-center gap-1.5">
-                          <Clock className="w-4 h-4 text-[#C40D1B] shrink-0" strokeWidth={2.4} />
+                        <p className="font-display text-[16px] font-bold text-[#202A35] tabular-nums flex items-center gap-1.5">
+                          <Clock className="w-4 h-4 text-[#236CA9] shrink-0" strokeWidth={2.4} />
                           <span>
                             {todaySummary.ongoingSlot.startTime} – {todaySummary.ongoingSlot.endTime}
                           </span>
                         </p>
                         <div>
-                          <span className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-[#C40D1B] text-white font-display text-[16px] font-bold tracking-wide tabular-nums">
+                          <span className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-[#236CA9] text-white font-display text-[16px] font-bold tracking-wide tabular-nums">
                             <MapPin className="w-4 h-4 text-white shrink-0" strokeWidth={2.5} />
                             <span>ROOM: {todaySummary.ongoingSlot.room || 'Not Available'}</span>
                           </span>
@@ -754,24 +754,24 @@ export function TimetableScreens({
                     )}
                   </div>
 
-                  <div className="rounded-2xl p-3.5 bg-[#FAF9FA] border border-black/[0.06]">
+                  <div className="rounded-2xl p-3.5 bg-[#F5F7FA] border border-black/[0.06]">
                     <p className="text-[11px] font-extrabold uppercase tracking-wide text-[#4B5563]">
                       Up Next Today
                     </p>
                     {todaySummary.nextSlot ? (
                       <div className="mt-1.5 space-y-2">
-                        <p className="font-display text-[15px] font-semibold text-[#1A1A1E] leading-snug break-words">
+                        <p className="font-display text-[15px] font-semibold text-[#202A35] leading-snug break-words">
                           {todaySummary.nextSlot.subjectName}
                         </p>
-                        <p className="font-display text-[16px] font-bold text-[#1A1A1E] tabular-nums flex items-center gap-1.5">
-                          <Clock className="w-4 h-4 text-[#C40D1B] shrink-0" strokeWidth={2.4} />
+                        <p className="font-display text-[16px] font-bold text-[#202A35] tabular-nums flex items-center gap-1.5">
+                          <Clock className="w-4 h-4 text-[#236CA9] shrink-0" strokeWidth={2.4} />
                           <span>
                             {todaySummary.nextSlot.startTime} – {todaySummary.nextSlot.endTime}
                           </span>
                         </p>
                         <div>
-                          <span className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-[#FFF0F2] text-[#C40D1B] border-2 border-[#C40D1B]/30 font-display text-[16px] font-bold tracking-wide tabular-nums">
-                            <MapPin className="w-4 h-4 text-[#C40D1B] shrink-0" strokeWidth={2.5} />
+                          <span className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-[#EAF5FF] text-[#236CA9] border-2 border-[#236CA9]/30 font-display text-[16px] font-bold tracking-wide tabular-nums">
+                            <MapPin className="w-4 h-4 text-[#236CA9] shrink-0" strokeWidth={2.5} />
                             <span>ROOM: {todaySummary.nextSlot.room || 'Not Available'}</span>
                           </span>
                         </div>
@@ -797,17 +797,17 @@ export function TimetableScreens({
                     onClick={() =>
                       setSelectedDay(DAYS[(dayIdx - 1 + DAYS.length) % DAYS.length])
                     }
-                    className="min-h-[38px] min-w-[38px] rounded-full flex items-center justify-center hover:bg-[#FDECEF] text-[#C40D1B] active:scale-95 transition-all"
+                    className="min-h-[38px] min-w-[38px] rounded-full flex items-center justify-center hover:bg-[#EAF5FF] text-[#236CA9] active:scale-95 transition-all"
                   >
                     <ChevronLeft className="w-5 h-5" strokeWidth={2.4} />
                   </button>
                   <div className="flex items-center gap-2">
-                    <Calendar className="w-5 h-5 text-[#E51926] shrink-0" />
-                    <span className="font-display text-[16px] font-extrabold text-[#1A1A1E] tabular-nums">
+                    <Calendar className="w-5 h-5 text-[#4A9DE3] shrink-0" />
+                    <span className="font-display text-[16px] font-extrabold text-[#202A35] tabular-nums">
                       {selectedDayDateLabel}
                     </span>
                     {selectedDay === todayDay && (
-                      <span className="px-2 py-0.5 rounded-full bg-[#FFE2E6] text-[#C40D1B] text-[10px] font-bold">
+                      <span className="px-2 py-0.5 rounded-full bg-[#D7ECFF] text-[#236CA9] text-[10px] font-bold">
                         Today
                       </span>
                     )}
@@ -816,7 +816,7 @@ export function TimetableScreens({
                     type="button"
                     aria-label="Next day"
                     onClick={() => setSelectedDay(DAYS[(dayIdx + 1) % DAYS.length])}
-                    className="min-h-[38px] min-w-[38px] rounded-full flex items-center justify-center hover:bg-[#FDECEF] text-[#C40D1B] active:scale-95 transition-all"
+                    className="min-h-[38px] min-w-[38px] rounded-full flex items-center justify-center hover:bg-[#EAF5FF] text-[#236CA9] active:scale-95 transition-all"
                   >
                     <ChevronRight className="w-5 h-5" strokeWidth={2.4} />
                   </button>
@@ -834,9 +834,9 @@ export function TimetableScreens({
                         onClick={() => setSelectedDay(d)}
                         className={`h-8 rounded-full text-[12px] font-bold flex items-center justify-center transition-all border ${
                           active
-                            ? 'bg-[#C40D1B] text-white border-[#C40D1B] shadow-xs'
+                            ? 'bg-[#236CA9] text-white border-[#236CA9] shadow-xs'
                             : isToday
-                            ? 'bg-[#FFF5F6] text-[#C40D1B] border-[#C40D1B]/35'
+                            ? 'bg-[#EAF5FF] text-[#236CA9] border-[#236CA9]/35'
                             : 'bg-white text-[#374151] border-black/[0.05]'
                         }`}
                       >
@@ -861,8 +861,8 @@ export function TimetableScreens({
                       onClick={() => setCategoryFilter(f.id)}
                       className={`h-8 px-3.5 rounded-full text-[11.5px] font-bold border transition-colors ${
                         categoryFilter === f.id
-                          ? 'bg-[#1A1A1E] text-white border-[#1A1A1E]'
-                          : 'bg-white text-[#4B5563] border-black/[0.07] hover:border-[#C40D1B]/35'
+                          ? 'bg-[#202A35] text-white border-[#202A35]'
+                          : 'bg-white text-[#4B5563] border-black/[0.07] hover:border-[#236CA9]/35'
                       }`}
                     >
                       {f.label}
@@ -878,12 +878,12 @@ export function TimetableScreens({
                       pIndex === 2 && categoryFilter === 'all' ? (
                         <div
                           key={`${selectedDay}-transition-break`}
-                          className="lg:col-span-2 rounded-[18px] bg-[#FAF8F9] border border-black/[0.06] px-4 py-3 flex items-center justify-between gap-3 shadow-[0_2px_8px_rgba(0,0,0,0.03)]"
+                          className="lg:col-span-2 rounded-[18px] bg-[#F5F7FA] border border-black/[0.06] px-4 py-3 flex items-center justify-between gap-3 shadow-[0_2px_8px_rgba(0,0,0,0.03)]"
                         >
                           <div className="flex items-center gap-3">
-                            <Coffee className="w-6 h-6 text-[#C40D1B] shrink-0" strokeWidth={2.1} />
+                            <Coffee className="w-6 h-6 text-[#236CA9] shrink-0" strokeWidth={2.1} />
                             <div>
-                              <p className="font-display text-[14.5px] font-extrabold text-[#1A1A1E] leading-snug">
+                              <p className="font-display text-[14.5px] font-extrabold text-[#202A35] leading-snug">
                                 Break Time
                               </p>
                               <p className="text-[12.5px] font-bold text-[#374151] tabular-nums mt-0.5">
@@ -891,7 +891,7 @@ export function TimetableScreens({
                               </p>
                             </div>
                           </div>
-                          <span className="px-3 py-1 rounded-full bg-[#FFF0F2] text-[#C40D1B] text-[11px] font-bold">
+                          <span className="px-3 py-1 rounded-full bg-[#EAF5FF] text-[#236CA9] text-[11px] font-bold">
                             Break
                           </span>
                         </div>
@@ -906,14 +906,14 @@ export function TimetableScreens({
                           {breakCard}
                           <div className="rounded-[18px] bg-white/85 border border-dashed border-black/[0.1] px-4 py-3 flex items-center justify-between gap-2 text-[12.5px] text-[#6B7280]">
                             <div className="flex items-center gap-2.5 min-w-0">
-                              <span className="px-2 py-0.5 rounded-lg bg-[#F3F4F6] text-[#1A1A1E] font-bold text-[11px] tabular-nums shrink-0">
+                              <span className="px-2 py-0.5 rounded-lg bg-[#F3F4F6] text-[#202A35] font-bold text-[11px] tabular-nums shrink-0">
                                 {p.period}
                               </span>
                               <span className="font-bold text-[#374151] truncate">
                                 Free Period
                               </span>
                             </div>
-                            <span className="font-bold text-[#1A1A1E] tabular-nums text-[12px] shrink-0">
+                            <span className="font-bold text-[#202A35] tabular-nums text-[12px] shrink-0">
                               {p.startTime} – {p.endTime}
                             </span>
                           </div>
@@ -948,10 +948,10 @@ export function TimetableScreens({
                 </div>
 
                 {/* Day Summary Footer */}
-                <div className="rounded-[20px] bg-[#FFF2F4] border border-[#FDE4E7] px-4 py-3 flex items-center justify-between gap-3">
+                <div className="rounded-[20px] bg-[#EAF5FF] border border-[#D7ECFF] px-4 py-3 flex items-center justify-between gap-3">
                   <div className="flex items-center gap-2.5 min-w-0">
-                    <CalendarCheck className="w-5 h-5 text-[#E51926] shrink-0" />
-                    <span className="font-display text-[14px] font-extrabold text-[#C40D1B] tabular-nums truncate">
+                    <CalendarCheck className="w-5 h-5 text-[#4A9DE3] shrink-0" />
+                    <span className="font-display text-[14px] font-extrabold text-[#236CA9] tabular-nums truncate">
                       {selectedDay === todayDay ? 'Today' : selectedDay}: {selectedDaySlots.length} Classes
                     </span>
                   </div>
@@ -964,10 +964,10 @@ export function TimetableScreens({
                       hasData={overallPct !== null}
                       size={50}
                       strokeWidth={5}
-                      textClassName="text-[12px] font-extrabold text-[#1A1A1E]"
+                      textClassName="text-[12px] font-extrabold text-[#202A35]"
                     />
                     <div className="leading-tight">
-                      <p className="font-display text-[13px] font-extrabold text-[#1A1A1E]">
+                      <p className="font-display text-[13px] font-extrabold text-[#202A35]">
                         Attendance
                       </p>
                       <p className="text-[11.5px] text-[#4B5563]">
@@ -993,8 +993,8 @@ export function TimetableScreens({
                         onClick={() => setSelectedPeriod(p.period)}
                         className={`px-3 py-2.5 rounded-2xl text-left border transition-all ${
                           active
-                            ? 'bg-[#C40D1B] text-white border-[#C40D1B]'
-                            : 'bg-white text-[#1A1A1E] border-black/[0.06]'
+                            ? 'bg-[#236CA9] text-white border-[#236CA9]'
+                            : 'bg-white text-[#202A35] border-black/[0.06]'
                         }`}
                       >
                         <div className="flex items-center justify-between gap-1.5">
@@ -1005,8 +1005,8 @@ export function TimetableScreens({
                             <span
                               className={`px-1.5 py-0.2 rounded text-[9px] font-bold uppercase ${
                                 active
-                                  ? 'bg-white text-[#C40D1B]'
-                                  : 'bg-[#FDECEF] text-[#C40D1B]'
+                                  ? 'bg-white text-[#236CA9]'
+                                  : 'bg-[#EAF5FF] text-[#236CA9]'
                               }`}
                             >
                               {live}
@@ -1026,7 +1026,7 @@ export function TimetableScreens({
                 </div>
 
                 {periodDef && (
-                  <p className="text-[12.5px] font-bold text-[#1A1A1E] px-1 tabular-nums">
+                  <p className="text-[12.5px] font-bold text-[#202A35] px-1 tabular-nums">
                     Showing {periodDef.period} ({periodDef.startTime} – {periodDef.endTime}) across Monday–Saturday
                   </p>
                 )}
@@ -1041,16 +1041,16 @@ export function TimetableScreens({
                           key={`${day}-${selectedPeriod}`}
                           className={`rounded-[20px] p-4 border ${
                             isToday
-                              ? 'bg-[#FFF5F6] border-[#C40D1B]/35'
+                              ? 'bg-[#EAF5FF] border-[#236CA9]/35'
                               : 'bg-white border-black/[0.04]'
                           }`}
                         >
                           <div className="flex items-center justify-between gap-2 mb-1">
-                            <span className="font-display text-[14px] font-bold text-[#C40D1B]">
+                            <span className="font-display text-[14px] font-bold text-[#236CA9]">
                               {DAY_FULL[day]}
                             </span>
                             {isToday && (
-                              <span className="px-2 py-0.5 rounded-full bg-[#C40D1B] text-white text-[10px] font-bold">
+                              <span className="px-2 py-0.5 rounded-full bg-[#236CA9] text-white text-[10px] font-bold">
                                 TODAY
                               </span>
                             )}
@@ -1085,8 +1085,8 @@ export function TimetableScreens({
                       onClick={() => setWeekDayFilter('all')}
                       className={`h-9 px-3.5 rounded-full text-[12px] font-bold border transition-all ${
                         weekDayFilter === 'all'
-                          ? 'bg-[#C40D1B] text-white border-[#C40D1B]'
-                          : 'bg-white text-[#1A1A1E] border-black/[0.07]'
+                          ? 'bg-[#236CA9] text-white border-[#236CA9]'
+                          : 'bg-white text-[#202A35] border-black/[0.07]'
                       }`}
                     >
                       All (Mon–Sat)
@@ -1104,9 +1104,9 @@ export function TimetableScreens({
                           }}
                           className={`h-9 px-3 rounded-full text-[12px] font-bold border transition-all ${
                             active
-                              ? 'bg-[#C40D1B] text-white border-[#C40D1B]'
+                              ? 'bg-[#236CA9] text-white border-[#236CA9]'
                               : isToday
-                              ? 'bg-[#FFF0F2] text-[#C40D1B] border-[#C40D1B]/30'
+                              ? 'bg-[#EAF5FF] text-[#236CA9] border-[#236CA9]/30'
                               : 'bg-white text-[#374151] border-black/[0.07]'
                           }`}
                         >
@@ -1122,7 +1122,7 @@ export function TimetableScreens({
                       onClick={() => setWeekDisplay('cards')}
                       className={`h-8 px-3.5 rounded-full text-[11.5px] font-bold transition-colors ${
                         weekDisplay === 'cards'
-                          ? 'bg-[#1A1A1E] text-white'
+                          ? 'bg-[#202A35] text-white'
                           : 'text-[#4B5563]'
                       }`}
                     >
@@ -1133,7 +1133,7 @@ export function TimetableScreens({
                       onClick={() => setWeekDisplay('grid')}
                       className={`h-8 px-3.5 rounded-full text-[11.5px] font-bold transition-colors ${
                         weekDisplay === 'grid'
-                          ? 'bg-[#1A1A1E] text-white'
+                          ? 'bg-[#202A35] text-white'
                           : 'text-[#4B5563]'
                       }`}
                     >
@@ -1156,18 +1156,18 @@ export function TimetableScreens({
                           key={day}
                           className={`rounded-[24px] border p-3.5 sm:p-4 space-y-3 ${
                             isToday
-                              ? 'bg-[#FFF8F9] border-[#C40D1B]/35 shadow-[0_4px_18px_rgba(196,13,27,0.06)]'
+                              ? 'bg-[#F5FAFF] border-[#236CA9]/35 shadow-[0_4px_18px_rgba(35,108,169,0.06)]'
                               : 'bg-white border-black/[0.05] shadow-[0_4px_16px_rgba(0,0,0,0.04)]'
                           }`}
                         >
                           <div className="flex flex-wrap items-center justify-between gap-2 pb-1 border-b border-black/[0.05]">
                             <div className="flex items-center gap-2">
-                              <Calendar className="w-4.5 h-4.5 text-[#C40D1B] shrink-0" />
-                              <h3 className="font-display text-[16px] font-extrabold text-[#1A1A1E]">
+                              <Calendar className="w-4.5 h-4.5 text-[#236CA9] shrink-0" />
+                              <h3 className="font-display text-[16px] font-extrabold text-[#202A35]">
                                 {DAY_FULL[day]}
                               </h3>
                               {isToday && (
-                                <span className="px-2.5 py-0.5 rounded-full bg-[#C40D1B] text-white text-[10.5px] font-bold uppercase">
+                                <span className="px-2.5 py-0.5 rounded-full bg-[#236CA9] text-white text-[10.5px] font-bold uppercase">
                                   Today
                                 </span>
                               )}
@@ -1176,7 +1176,7 @@ export function TimetableScreens({
                               <span className="text-[11.5px] font-bold text-[#4B5563] tabular-nums">
                                 Break: 08:50 AM – 09:20 AM
                               </span>
-                              <span className="px-2.5 py-0.5 rounded-full bg-[#FFF0F2] text-[#C40D1B] text-[11px] font-bold tabular-nums">
+                              <span className="px-2.5 py-0.5 rounded-full bg-[#EAF5FF] text-[#236CA9] text-[11px] font-bold tabular-nums">
                                 {daySlots.length} {daySlots.length === 1 ? 'Class' : 'Classes'}
                               </span>
                             </div>
@@ -1208,9 +1208,9 @@ export function TimetableScreens({
                     <div className="overflow-x-auto">
                       <table className="w-full min-w-[920px] border-collapse text-left">
                         <thead>
-                          <tr className="bg-[#FFF9FA] border-b border-black/[0.06]">
+                          <tr className="bg-[#F5FAFF] border-b border-black/[0.06]">
                             <th className="sticky left-0 z-10 bg-white p-2.5 w-[150px] border-r border-black/[0.05]">
-                              <div className="bg-[#C40D1B] text-white rounded-xl py-2 px-2 text-center font-display text-[13px] font-extrabold">
+                              <div className="bg-[#236CA9] text-white rounded-xl py-2 px-2 text-center font-display text-[13px] font-extrabold">
                                 Time
                               </div>
                             </th>
@@ -1221,18 +1221,18 @@ export function TimetableScreens({
                                 <th
                                   key={day}
                                   className={`p-2.5 text-center min-w-[140px] ${
-                                    isToday ? 'bg-[#FFF3F5]' : isSel ? 'bg-[#FAF9FA]' : ''
+                                    isToday ? 'bg-[#EAF5FF]' : isSel ? 'bg-[#F5F7FA]' : ''
                                   }`}
                                 >
                                   <span
                                     className={`font-display text-[14px] font-extrabold ${
-                                      isToday ? 'text-[#C40D1B]' : 'text-[#9E0B16]'
+                                      isToday ? 'text-[#236CA9]' : 'text-[#1B5587]'
                                     }`}
                                   >
                                     {day}
                                   </span>
                                   {isToday && (
-                                    <span className="ml-1 inline-block px-1.5 py-0.2 rounded bg-[#C40D1B] text-white text-[9px] font-bold uppercase align-middle">
+                                    <span className="ml-1 inline-block px-1.5 py-0.2 rounded bg-[#236CA9] text-white text-[9px] font-bold uppercase align-middle">
                                       Today
                                     </span>
                                   )}
@@ -1250,14 +1250,14 @@ export function TimetableScreens({
                             return (
                               <Fragment key={p.period}>
                                 {idx === 2 && (
-                                  <tr className="bg-[#FFF8F9]">
-                                    <td className="sticky left-0 z-10 bg-[#FFF8F9] px-2.5 py-2.5 text-center border-r border-black/[0.05]">
-                                      <p className="text-[12.5px] font-extrabold text-[#1A1A1E] tabular-nums leading-tight">
+                                  <tr className="bg-[#F5FAFF]">
+                                    <td className="sticky left-0 z-10 bg-[#F5FAFF] px-2.5 py-2.5 text-center border-r border-black/[0.05]">
+                                      <p className="text-[12.5px] font-extrabold text-[#202A35] tabular-nums leading-tight">
                                         08:50 AM – 09:20 AM
                                       </p>
                                     </td>
                                     <td colSpan={6} className="p-2">
-                                      <div className="rounded-xl bg-[#FFF0F2] py-2 px-3 flex items-center justify-center gap-2 text-[#C40D1B] font-display text-[13px] font-extrabold">
+                                      <div className="rounded-xl bg-[#EAF5FF] py-2 px-3 flex items-center justify-center gap-2 text-[#236CA9] font-display text-[13px] font-extrabold">
                                         <Utensils className="w-4 h-4 shrink-0" />
                                         <span>Break Time (08:50 AM – 09:20 AM)</span>
                                       </div>
@@ -1265,22 +1265,22 @@ export function TimetableScreens({
                                   </tr>
                                 )}
 
-                                <tr className={isLiveRow ? 'bg-[#FFFDFD]' : 'bg-white'}>
+                                <tr className={isLiveRow ? 'bg-[#FAFCFF]' : 'bg-white'}>
                                   <td
                                     className={`sticky left-0 z-10 px-2.5 py-3 text-center border-r border-black/[0.05] ${
-                                      isLiveRow ? 'bg-[#FFF3F5]' : 'bg-white'
+                                      isLiveRow ? 'bg-[#EAF5FF]' : 'bg-white'
                                     }`}
                                   >
                                     <span
                                       className={`inline-block px-2 py-0.5 rounded-lg text-[11.5px] font-extrabold tabular-nums ${
                                         isLiveRow
-                                          ? 'bg-[#C40D1B] text-white'
-                                          : 'bg-[#FDECEF] text-[#C40D1B]'
+                                          ? 'bg-[#236CA9] text-white'
+                                          : 'bg-[#EAF5FF] text-[#236CA9]'
                                       }`}
                                     >
                                       {p.period}
                                     </span>
-                                    <p className="font-display text-[13px] font-bold text-[#1A1A1E] mt-1 tabular-nums leading-snug">
+                                    <p className="font-display text-[13px] font-bold text-[#202A35] mt-1 tabular-nums leading-snug">
                                       {p.startTime}
                                       <br />
                                       {p.endTime}
@@ -1316,13 +1316,13 @@ export function TimetableScreens({
                                           onClick={() => setInspectedSlot(slot)}
                                           className={`w-full min-h-[104px] rounded-xl p-2.5 text-center border transition-all flex flex-col items-center justify-center gap-1.5 ${
                                             isCellNow
-                                              ? 'bg-[#C40D1B] text-white border-[#C40D1B] shadow-sm'
+                                              ? 'bg-[#236CA9] text-white border-[#236CA9] shadow-sm'
                                               : cellTheme.cellSurface
                                           }`}
                                         >
                                           <p
                                             className={`text-[12px] font-semibold leading-snug ${
-                                              isCellNow ? 'text-white' : 'text-[#1A1A1E]'
+                                              isCellNow ? 'text-white' : 'text-[#202A35]'
                                             }`}
                                           >
                                             {slot.subjectName}
@@ -1337,8 +1337,8 @@ export function TimetableScreens({
                                           <span
                                             className={`inline-block px-2.5 py-1 rounded-lg font-display text-[13.5px] font-bold tracking-wide tabular-nums ${
                                               isCellNow
-                                                ? 'bg-white text-[#C40D1B]'
-                                                : 'bg-[#FFF0F2] text-[#C40D1B] border border-[#C40D1B]/30'
+                                                ? 'bg-white text-[#236CA9]'
+                                                : 'bg-[#EAF5FF] text-[#236CA9] border border-[#236CA9]/30'
                                             }`}
                                           >
                                             ROOM: {slot.room || 'Not Available'}
@@ -1359,37 +1359,37 @@ export function TimetableScreens({
 
                 {/* Weekly Summary */}
                 <div className="bg-white rounded-[24px] border border-black/[0.04] shadow-[0_6px_22px_rgba(0,0,0,0.05)] overflow-hidden">
-                  <div className="bg-[#FFF2F4] px-4 py-2.5 flex items-center gap-2">
-                    <BarChart2 className="w-4 h-4 text-[#C40D1B]" />
-                    <h3 className="font-display text-[15px] font-extrabold text-[#C40D1B]">
+                  <div className="bg-[#EAF5FF] px-4 py-2.5 flex items-center gap-2">
+                    <BarChart2 className="w-4 h-4 text-[#236CA9]" />
+                    <h3 className="font-display text-[15px] font-extrabold text-[#236CA9]">
                       Weekly Summary
                     </h3>
                   </div>
                   <div className="p-4 grid grid-cols-4 gap-2 divide-x divide-black/[0.06] text-center">
                     <div className="px-1">
-                      <Layers className="w-5 h-5 text-[#E51926] mx-auto" />
-                      <p className="font-display text-[18px] font-extrabold text-[#1A1A1E] tabular-nums mt-1">
+                      <Layers className="w-5 h-5 text-[#4A9DE3] mx-auto" />
+                      <p className="font-display text-[18px] font-extrabold text-[#202A35] tabular-nums mt-1">
                         {uniqueWeekSubjects}
                       </p>
                       <p className="text-[10.5px] text-[#6B7280] font-medium">Subjects</p>
                     </div>
                     <div className="px-1">
-                      <BookOpen className="w-5 h-5 text-[#E51926] mx-auto" />
-                      <p className="font-display text-[18px] font-extrabold text-[#1A1A1E] tabular-nums mt-1">
+                      <BookOpen className="w-5 h-5 text-[#4A9DE3] mx-auto" />
+                      <p className="font-display text-[18px] font-extrabold text-[#202A35] tabular-nums mt-1">
                         {timetable.length}
                       </p>
                       <p className="text-[10.5px] text-[#6B7280] font-medium">Classes</p>
                     </div>
                     <div className="px-1">
-                      <FlaskConical className="w-5 h-5 text-[#E51926] mx-auto" />
-                      <p className="font-display text-[18px] font-extrabold text-[#1A1A1E] tabular-nums mt-1">
+                      <FlaskConical className="w-5 h-5 text-[#4A9DE3] mx-auto" />
+                      <p className="font-display text-[18px] font-extrabold text-[#202A35] tabular-nums mt-1">
                         {practicalAndSkillCount}
                       </p>
                       <p className="text-[10.5px] text-[#6B7280] font-medium">Lab &amp; Skill</p>
                     </div>
                     <div className="px-1">
-                      <Calendar className="w-5 h-5 text-[#E51926] mx-auto" />
-                      <p className="font-display text-[18px] font-extrabold text-[#1A1A1E] tabular-nums mt-1">
+                      <Calendar className="w-5 h-5 text-[#4A9DE3] mx-auto" />
+                      <p className="font-display text-[18px] font-extrabold text-[#202A35] tabular-nums mt-1">
                         1
                       </p>
                       <p className="text-[10.5px] text-[#6B7280] font-medium">Break / Day</p>
@@ -1415,14 +1415,14 @@ export function TimetableScreens({
             <div className="flex items-start justify-between gap-3">
               <div>
                 <div className="flex items-center gap-1.5 flex-wrap">
-                  <span className="px-2.5 py-0.5 rounded-full bg-[#FDECEF] text-[#C40D1B] text-[11px] font-bold tabular-nums">
+                  <span className="px-2.5 py-0.5 rounded-full bg-[#EAF5FF] text-[#236CA9] text-[11px] font-bold tabular-nums">
                     {DAY_FULL[inspectedSlot.dayOfWeek]} · {inspectedSlot.period || `Period ${inspectedSlot.sortOrder}`}
                   </span>
-                  <span className="px-2.5 py-0.5 rounded-full bg-[#1A1A1E] text-white text-[11px] font-bold">
+                  <span className="px-2.5 py-0.5 rounded-full bg-[#202A35] text-white text-[11px] font-bold">
                     {getSlotCategoryLabel(inspectedSlot)}
                   </span>
                 </div>
-                <h3 className="font-display text-[18px] font-extrabold text-[#1A1A1E] mt-2">
+                <h3 className="font-display text-[18px] font-extrabold text-[#202A35] mt-2">
                   {inspectedSlot.subjectName}
                 </h3>
               </div>
@@ -1438,18 +1438,18 @@ export function TimetableScreens({
 
             {/* Highlighted Time + Room Banner in Modal */}
             <div className="space-y-2.5">
-              <div className="rounded-2xl bg-[#FAF9FA] border border-black/[0.08] p-3.5">
+              <div className="rounded-2xl bg-[#F5F7FA] border border-black/[0.08] p-3.5">
                 <p className="text-[11px] font-bold uppercase text-[#6B7280]">Class Timing</p>
-                <p className="font-display text-[17px] sm:text-[18px] font-bold text-[#1A1A1E] tabular-nums mt-0.5 flex items-center gap-2">
-                  <Clock className="w-4.5 h-4.5 text-[#C40D1B] shrink-0" strokeWidth={2.4} />
+                <p className="font-display text-[17px] sm:text-[18px] font-bold text-[#202A35] tabular-nums mt-0.5 flex items-center gap-2">
+                  <Clock className="w-4.5 h-4.5 text-[#236CA9] shrink-0" strokeWidth={2.4} />
                   <span>
                     {inspectedSlot.startTime} – {inspectedSlot.endTime}
                   </span>
                 </p>
               </div>
-              <div className="rounded-2xl bg-[#FFF0F2] border-2 border-[#C40D1B]/30 text-[#C40D1B] p-3.5">
-                <p className="text-[11px] font-bold uppercase text-[#C40D1B]/80 flex items-center gap-1">
-                  <MapPin className="w-3.5 h-3.5 text-[#C40D1B]" /> Room Number
+              <div className="rounded-2xl bg-[#EAF5FF] border-2 border-[#236CA9]/30 text-[#236CA9] p-3.5">
+                <p className="text-[11px] font-bold uppercase text-[#236CA9]/80 flex items-center gap-1">
+                  <MapPin className="w-3.5 h-3.5 text-[#236CA9]" /> Room Number
                 </p>
                 <p className="font-display text-[18px] font-bold tracking-wide tabular-nums mt-0.5">
                   ROOM: {inspectedSlot.room || 'Not Available'}
@@ -1457,22 +1457,22 @@ export function TimetableScreens({
               </div>
             </div>
 
-            <div className="rounded-2xl bg-[#FAF9FA] divide-y divide-black/[0.05] text-[13px]">
+            <div className="rounded-2xl bg-[#F5F7FA] divide-y divide-black/[0.05] text-[13px]">
               <div className="px-3.5 py-2.5 flex items-center justify-between">
                 <span className="text-[#6B7280]">Subject Code</span>
-                <span className="font-bold text-[#C40D1B] tabular-nums">
+                <span className="font-bold text-[#236CA9] tabular-nums">
                   {inspectedSlot.subjectCode || 'Not Available'}
                 </span>
               </div>
               <div className="px-3.5 py-2.5 flex items-center justify-between">
                 <span className="text-[#6B7280]">Section</span>
-                <span className="font-bold text-[#1A1A1E]">
+                <span className="font-bold text-[#202A35]">
                   {inspectedSlot.section || 'Not Available'}
                 </span>
               </div>
               <div className="px-3.5 py-2.5 flex items-center justify-between gap-4">
                 <span className="text-[#6B7280] shrink-0">Faculty</span>
-                <span className="font-bold text-[#1A1A1E] text-right">
+                <span className="font-bold text-[#202A35] text-right">
                   {inspectedSlot.faculty || 'Not Available'}
                 </span>
               </div>

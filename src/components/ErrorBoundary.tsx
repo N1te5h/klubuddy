@@ -18,31 +18,31 @@ export class ErrorBoundary extends Component<Props, State> {
   public static getDerivedStateFromError(error: Error): State {
     return {
       hasError: true,
-      message: error.message || 'Something went wrong while loading KLU Buddy.',
+      message: error.message || 'Something went wrong while loading KLEF Buddy.',
     };
   }
 
   public componentDidCatch(error: Error, errorInfo: ErrorInfo) {
-    console.error('KLU Buddy ErrorBoundary:', error, errorInfo);
+    console.error('KLEF Buddy ErrorBoundary:', error, errorInfo);
   }
 
   public render() {
     if (this.state.hasError) {
       return (
-        <div className="min-h-dvh w-full max-w-[430px] mx-auto bg-[#FAF9FA] flex flex-col items-center justify-center p-6 text-center">
-          <div className="w-14 h-14 rounded-2xl bg-[#FDECEF] text-[#C40D1B] flex items-center justify-center mb-4 font-bold text-xl">
+        <div className="min-h-dvh w-full max-w-[430px] mx-auto bg-[#F5F7FA] flex flex-col items-center justify-center p-6 text-center">
+          <div className="w-14 h-14 rounded-2xl bg-[#EAF5FF] text-[#236CA9] flex items-center justify-center mb-4 font-bold text-xl">
             !
           </div>
-          <h2 className="font-display text-lg font-bold text-[#1A1A1E] mb-1">
+          <h2 className="font-display text-lg font-bold text-[#202A35] mb-1">
             Unable to load screen
           </h2>
-          <p className="text-xs text-[#6B7280] mb-5 max-w-[280px] break-words">
+          <p className="text-xs text-[#778391] mb-5 max-w-[280px] break-words">
             {this.state.message}
           </p>
           <button
             type="button"
             onClick={() => window.location.reload()}
-            className="px-5 py-2.5 rounded-full bg-[#C40D1B] text-white text-sm font-semibold shadow-sm active:scale-[0.98] transition-transform"
+            className="px-5 py-2.5 rounded-full bg-[#236CA9] text-white text-sm font-semibold shadow-sm active:scale-[0.98] transition-transform"
           >
             Reload App
           </button>

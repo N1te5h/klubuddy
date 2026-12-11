@@ -3,11 +3,13 @@ import { onAuthStateChanged, signInWithPopup, signOut } from 'firebase/auth';
 import { BottomNav } from './components/BottomNav';
 import { DesktopSidebar } from './components/DesktopSidebar';
 import { ErrorBoundary } from './components/ErrorBoundary';
+import { MobileDrawer } from './components/MobileDrawer';
 import { OfflineIndicator } from './components/PWAInstallBanner';
 import { auth, googleProvider, testConnection } from './lib/firebase';
-import { AllPagesScreen } from './screens/AllPagesScreen';
+import { AdminDashboardScreens } from './screens/AdminDashboardScreens';
 import { AttendanceScreens } from './screens/AttendanceScreens';
 import { CalendarAndAlertsScreens } from './screens/CalendarAndAlertsScreens';
+import { CampusServicesScreens } from './screens/CampusServicesScreens';
 import { FacultyScreens } from './screens/FacultyScreens';
 import { FriendsAndSupportScreens } from './screens/FriendsAndSupportScreens';
 import { HomeScreen } from './screens/HomeScreen';
@@ -15,6 +17,7 @@ import { LoginScreen } from './screens/LoginScreen';
 import { OnboardingScreen } from './screens/OnboardingScreen';
 import { ProfileScreens } from './screens/ProfileScreens';
 import { SplashScreen } from './screens/SplashScreen';
+import { StudyHubScreens } from './screens/StudyHubScreens';
 import { SubjectsAndCurriculumScreens } from './screens/SubjectsAndCurriculumScreens';
 import { TimetableScreens } from './screens/TimetableScreens';
 import { TokenVerifyScreen } from './screens/TokenVerifyScreen';
@@ -40,9 +43,11 @@ import {
   setActiveRegNoSession,
   type KluAppData,
 } from './services/kluStore';
+import { checkIsVerifiedAdmin } from './services/pyqService';
 import type {
   FacultyDirectoryEntry,
   FriendRecord,
+  PyqPaper,
   ScreenName,
   SectionOffering,
   StudentDirectoryRecord,
@@ -60,7 +65,6 @@ const BOTTOM_NAV_SCREENS: ScreenName[] = [
   'academic-calendar',
   'faculty-directory',
   'notifications',
-  'all-pages',
   'my-details',
   'section-picker',
   'privacy-permissions',
@@ -84,6 +88,24 @@ const BOTTOM_NAV_SCREENS: ScreenName[] = [
   'classmate-profile',
   'help-support',
   'token-verify',
+  'study-hub',
+  'pyq-categories',
+  'pyq-subject',
+  'pyq-exam',
+  'pyq-viewer',
+  'pyq-search',
+  'pyq-bookmarks',
+  'study-materials',
+  'admin-dashboard',
+  'admin-upload',
+  'admin-ocr-review',
+  'admin-question-review',
+  'admin-pyq-manage',
+  'admin-subjects',
+  'admin-data-import',
+  'fees-hub',
+  'assessment-hub',
+  'student-services',
 ];
 
 const ENTRY_SCREENS: ScreenName[] = ['splash', 'onboarding', 'login'];
@@ -96,6 +118,8 @@ function AppShell() {
   const [authReady, setAuthReady] = useState(false);
   const [isAuthenticating, setIsAuthenticating] = useState(false);
   const [authError, setAuthError] = useState<string | null>(null);
+  const [isAdmin, setIsAdmin] = useState(false);
+  const [drawerOpen, setDrawerOpen] = useState(false);
   const [pendingGoogleUser, setPendingGoogleUser] = useState<{
     uid: string;
     email?: string | null;
@@ -107,6 +131,7 @@ function AppShell() {
   const [selectedSubject, setSelectedSubject] = useState<Subject | null>(null);
   const [selectedFaculty, setSelectedFaculty] = useState<FacultyDirectoryEntry | null>(null);
   const [selectedClassmate, setSelectedClassmate] = useState<StudentDirectoryRecord | null>(null);
+  const [selectedPaper, setSelectedPaper] = useState<PyqPaper | null>(null);
 
   const hydrateStudentSession = useCallback(
     (
@@ -197,6 +222,8 @@ function AppShell() {
 
     const unsubscribe = onAuthStateChanged(auth, async (firebaseUser) => {
       if (firebaseUser) {
+        const verifiedAdmin = await checkIsVerifiedAdmin(firebaseUser);
+        setIsAdmin(verifiedAdmin);
         try {
           const linkedReg = await fetchLinkedFirebaseRegNo(firebaseUser.uid);
           const sessionReg = linkedReg || getActiveRegNoSession();
@@ -242,6 +269,8 @@ function AppShell() {
             });
           }
         }
+      } else {
+        setIsAdmin(false);
       }
       setAuthReady(true);
     });
@@ -348,6 +377,8 @@ function AppShell() {
     try {
       const result = await signInWithPopup(auth, googleProvider);
       if (result.user) {
+        const verifiedAdmin = await checkIsVerifiedAdmin(result.user);
+        setIsAdmin(verifiedAdmin);
         let linkedReg: string | null = null;
         try {
           linkedReg = await fetchLinkedFirebaseRegNo(result.user.uid);
@@ -363,7 +394,7 @@ function AppShell() {
             photoUrl: result.user.photoURL,
           });
           setHistory([]);
-          setScreen('home');
+          setScreen((curr) => (curr.startsWith('admin-') ? curr : 'home'));
         } else {
           setPendingGoogleUser({
             uid: result.user.uid,
@@ -390,6 +421,7 @@ function AppShell() {
 
   const handleCancelPendingGoogle = async () => {
     setPendingGoogleUser(null);
+    setIsAdmin(false);
     if (auth.currentUser) {
       try {
         await signOut(auth);
@@ -405,7 +437,10 @@ function AppShell() {
     setSelectedSubject(null);
     setSelectedFaculty(null);
     setSelectedClassmate(null);
+    setSelectedPaper(null);
     setPendingGoogleUser(null);
+    setIsAdmin(false);
+    setDrawerOpen(false);
     setHistory([]);
     if (auth.currentUser) {
       try {
@@ -569,16 +604,16 @@ function AppShell() {
 
   if (dbError) {
     return (
-      <div className="min-h-dvh w-full bg-[#FAF9FA] flex items-center justify-center p-6">
-        <div className="max-w-[420px] bg-white rounded-3xl p-6 border border-black/[0.06] text-center space-y-3">
-          <h1 className="font-display text-[18px] font-bold text-[#C40D1B]">
-            Unable to Load KLU Database
+      <div className="min-h-dvh w-full bg-[#F5F7FA] flex items-center justify-center p-6">
+        <div className="max-w-[420px] bg-white rounded-3xl p-6 border border-[#236CA9]/15 text-center space-y-3">
+          <h1 className="font-display text-[18px] font-bold text-[#236CA9]">
+            Unable to Load KLEF Database
           </h1>
-          <p className="text-[13px] text-[#4B5563]">{dbError}</p>
+          <p className="text-[13px] text-[#5E6D7E]">{dbError}</p>
           <button
             type="button"
             onClick={() => window.location.reload()}
-            className="h-10 px-6 rounded-full bg-[#C40D1B] text-white text-[13px] font-semibold"
+            className="h-10 px-6 rounded-full bg-[#236CA9] text-white text-[13px] font-semibold"
           >
             Retry
           </button>
@@ -608,7 +643,7 @@ function AppShell() {
   // Pre-login Token Verification lookup
   if (screen === 'token-verify' && !appData) {
     return (
-      <div className="min-h-dvh w-full bg-[#FAF9FA] overflow-x-hidden">
+      <div className="min-h-dvh w-full bg-[#F5F7FA] overflow-x-hidden">
         <div className="max-w-[1160px] mx-auto lg:px-8 lg:py-5">
           <TokenVerifyScreen
             kluDb={kluDb}
@@ -652,11 +687,23 @@ function AppShell() {
 
   return (
     <>
-      <div className="min-h-dvh w-full bg-[#FAF9FA] flex flex-col lg:flex-row overflow-x-clip">
+      <div className="min-h-dvh w-full bg-[#F5F7FA] flex flex-col lg:flex-row overflow-x-clip">
         <DesktopSidebar
           activeScreen={screen}
           profile={appData.profile}
           unreadCount={unreadCount}
+          isAdmin={isAdmin}
+          onNavigate={navigate}
+          onLogout={() => {
+            void handleLogout();
+          }}
+        />
+
+        <MobileDrawer
+          open={drawerOpen}
+          onClose={() => setDrawerOpen(false)}
+          profile={appData.profile}
+          isAdmin={isAdmin}
           onNavigate={navigate}
           onLogout={() => {
             void handleLogout();
@@ -671,19 +718,62 @@ function AppShell() {
           <div className="flex-1 w-full max-w-[1160px] mx-auto lg:px-8 lg:py-5 flex flex-col">
           {screen === 'home' && (
             <HomeScreen
-              kluDb={kluDb}
               profile={appData.profile}
               subjects={appData.subjects}
               todayClasses={todayClasses}
-              friends={appData.friends}
               unreadCount={unreadCount}
+              onOpenDrawer={() => setDrawerOpen(true)}
               onNavigate={navigate}
-              onSelectSubject={setSelectedSubject}
             />
           )}
 
-          {screen === 'all-pages' && (
-            <AllPagesScreen onNavigate={navigate} onBack={goBack} />
+          {(screen === 'study-hub' ||
+            screen === 'pyq-categories' ||
+            screen === 'pyq-subject' ||
+            screen === 'pyq-exam' ||
+            screen === 'pyq-viewer' ||
+            screen === 'pyq-search' ||
+            screen === 'pyq-bookmarks' ||
+            screen === 'study-materials') && (
+            <StudyHubScreens
+              screen={screen}
+              profile={appData.profile}
+              isAdmin={isAdmin}
+              selectedPaper={selectedPaper}
+              onSelectPaper={setSelectedPaper}
+              onNavigate={navigate}
+              onBack={goBack}
+            />
+          )}
+
+          {(screen === 'admin-dashboard' ||
+            screen === 'admin-upload' ||
+            screen === 'admin-ocr-review' ||
+            screen === 'admin-question-review' ||
+            screen === 'admin-pyq-manage' ||
+            screen === 'admin-subjects' ||
+            screen === 'admin-data-import') && (
+            <AdminDashboardScreens
+              kluDb={kluDb}
+              screen={screen}
+              isAdmin={isAdmin}
+              onGoogleLogin={handleGoogleLogin}
+              onNavigate={navigate}
+              onBack={goBack}
+            />
+          )}
+
+          {(screen === 'fees-hub' ||
+            screen === 'assessment-hub' ||
+            screen === 'student-services') && (
+            <CampusServicesScreens
+              kluDb={kluDb}
+              screen={screen}
+              profile={appData.profile}
+              isAdmin={isAdmin}
+              onNavigate={navigate}
+              onBack={goBack}
+            />
           )}
 
           {screen === 'token-verify' && (

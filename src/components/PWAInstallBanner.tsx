@@ -13,14 +13,14 @@ export function PWAInstallButton({
   if (isInstalled) {
     if (variant === 'card') {
       return (
-        <div className="w-full bg-white rounded-[18px] px-4 py-3.5 shadow-[0_3px_12px_rgba(0,0,0,0.04)] border border-black/[0.03] flex items-center justify-between gap-3">
+        <div className="w-full bg-white rounded-[18px] px-4 py-3.5 shadow-[0_3px_12px_rgba(35,108,169,0.06)] border border-black/[0.03] flex items-center justify-between gap-3">
           <div className="flex items-center gap-3.5 min-w-0">
             <Smartphone className="w-5 h-5 text-[#16A34A] shrink-0" />
             <div className="min-w-0">
-              <p className="font-display text-[14.5px] font-extrabold text-[#1A1A1E]">
+              <p className="font-display text-[14.5px] font-extrabold text-[#202A35]">
                 Installed App &amp; Offline Ready
               </p>
-              <p className="text-[11.5px] text-[#6B7280] truncate">
+              <p className="text-[11.5px] text-[#778391] truncate">
                 Your timetable &amp; student data work without internet
               </p>
             </div>
@@ -53,15 +53,15 @@ export function PWAInstallButton({
         <button
           type="button"
           onClick={() => void handlePress()}
-          className="w-full bg-white rounded-[18px] px-4 py-3.5 shadow-[0_3px_12px_rgba(0,0,0,0.04)] border border-[#C40D1B]/15 flex items-center justify-between gap-3 text-left hover:bg-[#FFF9FA] transition-colors"
+          className="w-full bg-white rounded-[18px] px-4 py-3.5 shadow-[0_3px_12px_rgba(35,108,169,0.06)] border border-[#236CA9]/15 flex items-center justify-between gap-3 text-left hover:bg-[#EAF5FF]/60 transition-colors"
         >
           <div className="flex items-center gap-3.5 min-w-0">
-            <Download className="w-5 h-5 text-[#E51926] shrink-0" />
+            <Download className="w-5 h-5 text-[#236CA9] shrink-0" />
             <div className="min-w-0">
-              <p className="font-display text-[14.5px] font-extrabold text-[#1A1A1E]">
-                Install KLU Buddy App
+              <p className="font-display text-[14.5px] font-extrabold text-[#202A35]">
+                Install KLEF Buddy App
               </p>
-              <p className="text-[11.5px] text-[#6B7280] truncate">
+              <p className="text-[11.5px] text-[#778391] truncate">
                 {isInstallable
                   ? 'Add to home screen for instant offline access'
                   : isIOS
@@ -70,7 +70,7 @@ export function PWAInstallButton({
               </p>
             </div>
           </div>
-          <span className="px-3 py-1.5 rounded-full bg-[#C40D1B] text-white text-[11.5px] font-bold shrink-0">
+          <span className="px-3 py-1.5 rounded-full bg-[#236CA9] text-white text-[11.5px] font-bold shrink-0">
             Install
           </span>
         </button>
@@ -78,7 +78,7 @@ export function PWAInstallButton({
         <button
           type="button"
           onClick={() => void handlePress()}
-          className="w-full h-9 px-3 rounded-xl flex items-center gap-2.5 text-[13px] font-semibold bg-[#FDECEF] text-[#C40D1B] hover:bg-[#FADCE1] transition-colors"
+          className="w-full h-9 px-3 rounded-xl flex items-center gap-2.5 text-[13px] font-semibold bg-[#EAF5FF] text-[#236CA9] hover:bg-[#D7ECFF] transition-colors"
         >
           <Download className="w-4 h-4 shrink-0" />
           <span>{isIOS && !isInstallable ? 'Install on iOS' : 'Install App'}</span>
@@ -87,7 +87,7 @@ export function PWAInstallButton({
         <button
           type="button"
           onClick={() => void handlePress()}
-          className="h-8 px-3 rounded-full bg-[#FDECEF] text-[#C40D1B] hover:bg-[#FADCE1] text-[11.5px] font-bold inline-flex items-center gap-1.5 active:scale-95 transition-all shrink-0"
+          className="h-8 px-3 rounded-full bg-[#EAF5FF] text-[#236CA9] hover:bg-[#D7ECFF] text-[11.5px] font-bold inline-flex items-center gap-1.5 active:scale-95 transition-all shrink-0"
         >
           <Download className="w-3.5 h-3.5" />
           <span>{isIOS && !isInstallable ? 'Add App' : 'Install App'}</span>
@@ -105,28 +105,28 @@ export function PWAInstallButton({
           >
             <div className="flex items-start justify-between gap-2">
               <div className="flex items-center gap-2.5">
-                <div className="w-10 h-10 rounded-2xl bg-[#FDECEF] text-[#C40D1B] flex items-center justify-center shrink-0">
+                <div className="w-10 h-10 rounded-2xl bg-[#EAF5FF] text-[#236CA9] flex items-center justify-center shrink-0">
                   {isIOS ? <Share className="w-5 h-5" /> : <Smartphone className="w-5 h-5" />}
                 </div>
                 <div>
-                  <h3 className="font-display text-[16px] font-extrabold text-[#1A1A1E]">
-                    {isIOS ? 'Install on iPhone / iPad' : 'Install KLU Buddy App'}
+                  <h3 className="font-display text-[16px] font-extrabold text-[#202A35]">
+                    {isIOS ? 'Install on iPhone / iPad' : 'Install KLEF Buddy App'}
                   </h3>
-                  <p className="text-[11.5px] text-[#6B7280]">Works offline after login</p>
+                  <p className="text-[11.5px] text-[#778391]">Works offline after login</p>
                 </div>
               </div>
               <button
                 type="button"
                 aria-label="Close"
                 onClick={() => setShowGuide(false)}
-                className="min-h-[36px] min-w-[36px] rounded-full flex items-center justify-center text-[#6B7280] hover:bg-black/5"
+                className="min-h-[36px] min-w-[36px] rounded-full flex items-center justify-center text-[#778391] hover:bg-black/5"
               >
                 <X className="w-4.5 h-4.5" />
               </button>
             </div>
 
             {isIOS ? (
-              <ol className="text-[13px] text-[#374151] space-y-2 rounded-2xl bg-[#FAF9FA] p-3.5">
+              <ol className="text-[13px] text-[#334155] space-y-2 rounded-2xl bg-[#F5F7FA] p-3.5">
                 <li>
                   1. Tap the <strong>Share</strong> icon in the Safari toolbar.
                 </li>
@@ -134,11 +134,11 @@ export function PWAInstallButton({
                   2. Scroll down and tap <strong>Add to Home Screen</strong>.
                 </li>
                 <li>
-                  3. Open <strong>KLU Buddy</strong> from your home screen — your logged-in timetable and profile work offline.
+                  3. Open <strong>KLEF Buddy</strong> from your home screen — your logged-in timetable and profile work offline.
                 </li>
               </ol>
             ) : (
-              <ol className="text-[13px] text-[#374151] space-y-2 rounded-2xl bg-[#FAF9FA] p-3.5">
+              <ol className="text-[13px] text-[#334155] space-y-2 rounded-2xl bg-[#F5F7FA] p-3.5">
                 <li>
                   1. Open your browser menu (<strong>⋮</strong> in Chrome or Edge).
                 </li>
@@ -146,7 +146,7 @@ export function PWAInstallButton({
                   2. Tap <strong>Install App</strong> or <strong>Add to Home screen</strong>.
                 </li>
                 <li>
-                  3. Launch <strong>KLU Buddy</strong> anytime — once logged in, it runs offline automatically.
+                  3. Launch <strong>KLEF Buddy</strong> anytime — once logged in, it runs offline automatically.
                 </li>
               </ol>
             )}
@@ -154,7 +154,7 @@ export function PWAInstallButton({
             <button
               type="button"
               onClick={() => setShowGuide(false)}
-              className="w-full h-11 rounded-full bg-[#C40D1B] text-white font-display font-bold text-[14px]"
+              className="w-full h-11 rounded-full bg-[#236CA9] text-white font-display font-bold text-[14px]"
             >
               Got it
             </button>
@@ -173,9 +173,9 @@ export function OfflineIndicator() {
     <div
       role="status"
       aria-live="polite"
-      className="fixed bottom-[calc(4.9rem+env(safe-area-inset-bottom))] lg:bottom-5 left-1/2 -translate-x-1/2 z-50 px-3.5 py-2 rounded-full bg-[#1A1A1E] text-white text-[12px] font-semibold shadow-lg flex items-center gap-2 whitespace-nowrap border border-white/10"
+      className="fixed bottom-[calc(4.9rem+env(safe-area-inset-bottom))] lg:bottom-5 left-1/2 -translate-x-1/2 z-50 px-3.5 py-2 rounded-full bg-[#202A35] text-white text-[12px] font-semibold shadow-lg flex items-center gap-2 whitespace-nowrap border border-white/10"
     >
-      <WifiOff className="w-3.5 h-3.5 text-[#FDE8EB] shrink-0" />
+      <WifiOff className="w-3.5 h-3.5 text-[#BAE0FD] shrink-0" />
       <span>Offline Mode — Saved data active</span>
     </div>
   );

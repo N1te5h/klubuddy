@@ -66,7 +66,7 @@ export function AttendanceScreens({
 
   if (screen === 'attendance-weekly') {
     return (
-      <div className="flex-1 bg-[#FAF9FA] pb-6 lg:pb-8">
+      <div className="flex-1 bg-[#F5F7FA] pb-6 lg:pb-8">
         <PageHeader
           title="Weekly Attendance Trend"
           subtitle="Week-by-week attendance records"
@@ -80,7 +80,7 @@ export function AttendanceScreens({
               <button
                 type="button"
                 onClick={() => onNavigate('attendance-subjects')}
-                className="px-4 py-2 rounded-full bg-[#C40D1B] text-white text-[12.5px] font-semibold"
+                className="px-4 py-2 rounded-full bg-[#236CA9] text-white text-[12.5px] font-semibold"
               >
                 Open Subject Attendance
               </button>
@@ -104,7 +104,7 @@ export function AttendanceScreens({
         : `Below ${profile.attendanceGoal}% — attend the next ${Math.max(1, Math.ceil((goal * tVal - pVal) / (1 - goal)))} classes continuously.`;
 
     return (
-      <div className="flex-1 bg-[#FAF9FA] pb-6 lg:pb-8">
+      <div className="flex-1 bg-[#F5F7FA] pb-6 lg:pb-8">
         <PageHeader
           title="Eligibility & Detention Planner"
           subtitle={`Minimum goal: ${profile.attendanceGoal}%`}
@@ -112,7 +112,7 @@ export function AttendanceScreens({
         />
         <div className="px-4 lg:px-0 space-y-4 max-w-[760px]">
           <div className="bg-white rounded-3xl p-4 lg:p-5 border border-black/[0.04] space-y-3.5 shadow-[0_4px_16px_rgba(0,0,0,0.04)]">
-            <div className="flex items-center gap-2 text-[#C40D1B]">
+            <div className="flex items-center gap-2 text-[#236CA9]">
               <Calculator className="w-4.5 h-4.5" />
               <h2 className="font-display text-[15.5px] font-bold">
                 Target Attendance Calculator
@@ -129,7 +129,7 @@ export function AttendanceScreens({
                   value={simPresent}
                   onChange={(e) => setSimPresent(e.target.value)}
                   placeholder={totalHeld > 0 ? String(totalPresent) : '0'}
-                  className="w-full h-10 rounded-xl bg-[#F5F4F6] px-3 text-[14px] tabular-nums outline-none focus:ring-2 focus:ring-[#C40D1B]/20"
+                  className="w-full h-10 rounded-xl bg-[#EFF4F9] px-3 text-[14px] tabular-nums outline-none focus:ring-2 focus:ring-[#236CA9]/20"
                 />
               </div>
               <div>
@@ -142,31 +142,31 @@ export function AttendanceScreens({
                   value={simTotal}
                   onChange={(e) => setSimTotal(e.target.value)}
                   placeholder={totalHeld > 0 ? String(totalHeld) : '0'}
-                  className="w-full h-10 rounded-xl bg-[#F5F4F6] px-3 text-[14px] tabular-nums outline-none focus:ring-2 focus:ring-[#C40D1B]/20"
+                  className="w-full h-10 rounded-xl bg-[#EFF4F9] px-3 text-[14px] tabular-nums outline-none focus:ring-2 focus:ring-[#236CA9]/20"
                 />
               </div>
             </div>
-            <div className="rounded-2xl bg-[#FDECEF]/70 p-3.5">
-              <p className="font-display text-[15px] font-bold text-[#C40D1B] tabular-nums">
+            <div className="rounded-2xl bg-[#EAF5FF]/70 p-3.5">
+              <p className="font-display text-[15px] font-bold text-[#236CA9] tabular-nums">
                 {pct !== null ? `Calculated Attendance: ${pct}%` : 'Calculated Attendance: Data Not Entered'}
               </p>
-              <p className="text-[12.5px] text-[#6E0D14] mt-0.5">{advice}</p>
+              <p className="text-[12.5px] text-[#184F80] mt-0.5">{advice}</p>
             </div>
           </div>
 
           <div className="bg-white rounded-3xl p-4 lg:p-5 border border-black/[0.04] space-y-2.5 shadow-[0_4px_16px_rgba(0,0,0,0.04)]">
-            <h3 className="font-display text-[15px] font-bold text-[#C40D1B]">
+            <h3 className="font-display text-[15px] font-bold text-[#236CA9]">
               Official Detention List Declaration Dates
             </h3>
             {detentionDates.map((d) => (
               <div
                 key={d.date}
-                className="rounded-xl bg-[#FAF9FA] px-3.5 py-2.5 flex items-center justify-between text-[13px]"
+                className="rounded-xl bg-[#F5F7FA] px-3.5 py-2.5 flex items-center justify-between text-[13px]"
               >
-                <span className="font-medium text-[#1A1A1E]">
+                <span className="font-medium text-[#202A35]">
                   {d.term}: {d.description}
                 </span>
-                <span className="font-bold text-[#C40D1B] tabular-nums">{d.dateLabel}</span>
+                <span className="font-bold text-[#236CA9] tabular-nums">{d.dateLabel}</span>
               </div>
             ))}
           </div>
@@ -177,7 +177,7 @@ export function AttendanceScreens({
 
   // 'attendance' and 'attendance-subjects' matching image_51d6e1bf.png
   return (
-    <div className="flex-1 bg-[#FAF9FA] pb-6 lg:pb-8">
+    <div className="flex-1 bg-[#F5F7FA] pb-6 lg:pb-8">
       <PageHeader
         title={screen === 'attendance-subjects' ? 'Subject Attendance' : 'Attendance'}
         onBack={onBack}
@@ -186,7 +186,7 @@ export function AttendanceScreens({
             type="button"
             aria-label="Detention & Target Calculator"
             onClick={() => onNavigate('attendance-calculator')}
-            className="min-h-[40px] min-w-[40px] rounded-full flex items-center justify-center text-[#C40D1B] hover:bg-[#FDECEF] active:scale-95 transition-all"
+            className="min-h-[40px] min-w-[40px] rounded-full flex items-center justify-center text-[#236CA9] hover:bg-[#EAF5FF] active:scale-95 transition-all"
           >
             <Calculator className="w-5 h-5" strokeWidth={2.1} />
           </button>
@@ -195,14 +195,14 @@ export function AttendanceScreens({
 
       <div className="px-4 lg:px-0 space-y-3.5 lg:space-y-5">
         {screen === 'attendance' && (
-          <div className="bg-[#FFF0F2] p-0.5 rounded-full grid grid-cols-2 max-w-[460px] mx-auto lg:mx-0">
+          <div className="bg-[#EAF5FF] p-0.5 rounded-full grid grid-cols-2 max-w-[460px] mx-auto lg:mx-0">
             <button
               type="button"
               onClick={() => setTopTab('mine')}
               className={`h-10.5 rounded-full text-[13.5px] font-bold transition-all ${
                 topTab === 'mine'
-                  ? 'bg-[#C40D1B] text-white shadow-[0_3px_10px_rgba(196,13,27,0.22)]'
-                  : 'text-[#C40D1B] hover:bg-white/40'
+                  ? 'bg-[#236CA9] text-white shadow-[0_3px_10px_rgba(35,108,169,0.22)]'
+                  : 'text-[#236CA9] hover:bg-white/40'
               }`}
             >
               My Attendance
@@ -212,8 +212,8 @@ export function AttendanceScreens({
               onClick={() => setTopTab('friends')}
               className={`h-10.5 rounded-full text-[13.5px] font-bold transition-all tabular-nums ${
                 topTab === 'friends'
-                  ? 'bg-[#C40D1B] text-white shadow-[0_3px_10px_rgba(196,13,27,0.22)]'
-                  : 'text-[#C40D1B] hover:bg-white/40'
+                  ? 'bg-[#236CA9] text-white shadow-[0_3px_10px_rgba(35,108,169,0.22)]'
+                  : 'text-[#236CA9] hover:bg-white/40'
               }`}
             >
               Friends ({friends.length})
@@ -239,11 +239,11 @@ export function AttendanceScreens({
                     strokeWidth={11}
                     textClassName={
                       overallPct !== null
-                        ? 'text-[27px] text-[#8B0A14] leading-none'
+                        ? 'text-[27px] text-[#184F80] leading-none'
                         : 'text-[16px] text-[#6B7280]'
                     }
                     subLabel={overallPct !== null ? 'Overall\nAttendance' : 'Data N/A'}
-                    subLabelClassName="text-[11px] font-semibold text-[#1A1A1E] max-w-[82px]"
+                    subLabelClassName="text-[11px] font-semibold text-[#202A35] max-w-[82px]"
                   />
 
                   <div className="w-px h-24 bg-black/[0.08]" />
@@ -254,7 +254,7 @@ export function AttendanceScreens({
                         className={`inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full text-[11px] font-bold whitespace-nowrap ${
                           overallPct !== null && overallPct >= profile.attendanceGoal
                             ? 'bg-[#E5F7E8] text-[#15803D]'
-                            : 'bg-[#FFF0F2] text-[#C40D1B]'
+                            : 'bg-[#EAF5FF] text-[#236CA9]'
                         }`}
                       >
                         {overallPct !== null
@@ -266,31 +266,31 @@ export function AttendanceScreens({
                     </div>
 
                     <div className="flex items-center justify-between gap-2">
-                      <span className="inline-flex items-center gap-2 font-medium text-[#1A1A1E]">
+                      <span className="inline-flex items-center gap-2 font-medium text-[#202A35]">
                         <span className="w-2.5 h-2.5 rounded-full bg-[#16A34A]" />
                         Present
                       </span>
-                      <span className="font-extrabold text-[#1A1A1E] text-[14px]">
+                      <span className="font-extrabold text-[#202A35] text-[14px]">
                         {totalHeld > 0 ? totalPresent : 'N/A'}
                       </span>
                     </div>
 
                     <div className="flex items-center justify-between gap-2">
-                      <span className="inline-flex items-center gap-2 font-medium text-[#1A1A1E]">
-                        <span className="w-2.5 h-2.5 rounded-full bg-[#E51926]" />
+                      <span className="inline-flex items-center gap-2 font-medium text-[#202A35]">
+                        <span className="w-2.5 h-2.5 rounded-full bg-[#4A9DE3]" />
                         Absent
                       </span>
-                      <span className="font-extrabold text-[#1A1A1E] text-[14px]">
+                      <span className="font-extrabold text-[#202A35] text-[14px]">
                         {totalHeld > 0 ? totalAbsent : 'N/A'}
                       </span>
                     </div>
 
                     <div className="flex items-center justify-between gap-2">
-                      <span className="inline-flex items-center gap-1.5 font-medium text-[#1A1A1E]">
-                        <Calendar className="w-3.5 h-3.5 text-[#E51926]" />
+                      <span className="inline-flex items-center gap-1.5 font-medium text-[#202A35]">
+                        <Calendar className="w-3.5 h-3.5 text-[#4A9DE3]" />
                         Total
                       </span>
-                      <span className="font-extrabold text-[#1A1A1E] text-[14px]">
+                      <span className="font-extrabold text-[#202A35] text-[14px]">
                         {totalHeld > 0 ? totalHeld : 'N/A'}
                       </span>
                     </div>
@@ -301,14 +301,14 @@ export function AttendanceScreens({
 
             {/* Right / Bottom Section: By Subject | By Week toggle + Progress Rows */}
             <div className="lg:col-span-7 space-y-3">
-              <div className="bg-[#FFF0F2] p-0.5 rounded-full grid grid-cols-2 max-w-[460px] mx-auto lg:mx-0">
+              <div className="bg-[#EAF5FF] p-0.5 rounded-full grid grid-cols-2 max-w-[460px] mx-auto lg:mx-0">
                 <button
                   type="button"
                   onClick={() => setSubTab('subject')}
                   className={`h-10 rounded-full text-[13.5px] font-bold transition-all ${
                     subTab === 'subject'
-                      ? 'bg-[#C40D1B] text-white shadow-[0_3px_10px_rgba(196,13,27,0.22)]'
-                      : 'text-[#C40D1B] hover:bg-white/40'
+                      ? 'bg-[#236CA9] text-white shadow-[0_3px_10px_rgba(35,108,169,0.22)]'
+                      : 'text-[#236CA9] hover:bg-white/40'
                   }`}
                 >
                   By Subject
@@ -318,8 +318,8 @@ export function AttendanceScreens({
                   onClick={() => setSubTab('week')}
                   className={`h-10 rounded-full text-[13.5px] font-bold transition-all ${
                     subTab === 'week'
-                      ? 'bg-[#C40D1B] text-white shadow-[0_3px_10px_rgba(196,13,27,0.22)]'
-                      : 'text-[#C40D1B] hover:bg-white/40'
+                      ? 'bg-[#236CA9] text-white shadow-[0_3px_10px_rgba(35,108,169,0.22)]'
+                      : 'text-[#236CA9] hover:bg-white/40'
                   }`}
                 >
                   By Week
@@ -334,7 +334,7 @@ export function AttendanceScreens({
                     <button
                       type="button"
                       onClick={() => onNavigate('attendance-calculator')}
-                      className="px-4 py-2 rounded-full bg-[#C40D1B] text-white text-[12.5px] font-semibold"
+                      className="px-4 py-2 rounded-full bg-[#236CA9] text-white text-[12.5px] font-semibold"
                     >
                       Open Detention Planner
                     </button>
@@ -357,19 +357,19 @@ export function AttendanceScreens({
                             key={subject.id}
                             type="button"
                             onClick={() => setEditingSubject(subject)}
-                            className="w-full text-left bg-white rounded-[20px] px-3.5 py-3 shadow-[0_3px_14px_rgba(0,0,0,0.04)] border border-black/[0.03] flex items-center gap-3.5 hover:bg-[#FFF9FA] transition-colors"
+                            className="w-full text-left bg-white rounded-[20px] px-3.5 py-3 shadow-[0_3px_14px_rgba(0,0,0,0.04)] border border-black/[0.03] flex items-center gap-3.5 hover:bg-[#F5FAFF] transition-colors"
                           >
-                            <div className="w-11 h-11 rounded-[14px] bg-[#FFF0F2] text-[#E51926] flex items-center justify-center shrink-0">
+                            <div className="w-11 h-11 rounded-[14px] bg-[#EAF5FF] text-[#4A9DE3] flex items-center justify-center shrink-0">
                               <BookOpen className="w-5 h-5" />
                             </div>
                             <div className="flex-1 min-w-0">
-                              <p className="font-display text-[14.5px] font-bold text-[#1A1A1E] truncate leading-snug">
+                              <p className="font-display text-[14.5px] font-bold text-[#202A35] truncate leading-snug">
                                 {subject.name}
                               </p>
-                              <div className="mt-2 h-2.5 w-full rounded-full bg-[#FBE3E6] overflow-hidden">
+                              <div className="mt-2 h-2.5 w-full rounded-full bg-[#D7ECFF] overflow-hidden">
                                 {pct !== null && (
                                   <div
-                                    className="h-full rounded-full bg-[#E51926] transition-[width] duration-300"
+                                    className="h-full rounded-full bg-[#4A9DE3] transition-[width] duration-300"
                                     style={{ width: `${pct}%` }}
                                   />
                                 )}
@@ -378,7 +378,7 @@ export function AttendanceScreens({
                             <span
                               className={`font-display font-extrabold tabular-nums shrink-0 min-w-[44px] text-right ${
                                 pct !== null
-                                  ? 'text-[14.5px] text-[#1A1A1E]'
+                                  ? 'text-[14.5px] text-[#202A35]'
                                   : 'text-[11.5px] text-[#6B7280]'
                               }`}
                             >
@@ -409,7 +409,7 @@ export function AttendanceScreens({
                   <button
                     type="button"
                     onClick={() => onNavigate('friends')}
-                    className="px-4 py-2 rounded-full bg-[#C40D1B] text-white text-[12.5px] font-semibold inline-flex items-center gap-1"
+                    className="px-4 py-2 rounded-full bg-[#236CA9] text-white text-[12.5px] font-semibold inline-flex items-center gap-1"
                   >
                     <span>Browse Classmates</span>
                     <ArrowRight className="w-3.5 h-3.5" />
@@ -448,11 +448,11 @@ export function AttendanceScreens({
                           }
                         }
                       }}
-                      className="bg-white rounded-2xl p-3.5 border border-black/[0.04] shadow-[0_3px_12px_rgba(0,0,0,0.03)] flex items-center gap-3 cursor-pointer hover:bg-[#FFF9FA] transition-colors"
+                      className="bg-white rounded-2xl p-3.5 border border-black/[0.04] shadow-[0_3px_12px_rgba(0,0,0,0.03)] flex items-center gap-3 cursor-pointer hover:bg-[#F5FAFF] transition-colors"
                     >
                       <StudentAvatar name={f.name} sizeClass="w-11 h-11" />
                       <div className="flex-1 min-w-0">
-                        <p className="font-display text-[13.5px] font-bold text-[#1A1A1E] truncate">
+                        <p className="font-display text-[13.5px] font-bold text-[#202A35] truncate">
                           {f.name}
                         </p>
                         <p className="text-[11px] text-[#6B7280] truncate">
@@ -465,7 +465,7 @@ export function AttendanceScreens({
                             Hidden by Student Permission
                           </p>
                         ) : (
-                          <p className="text-[12px] font-semibold text-[#C40D1B] tabular-nums mt-0.5">
+                          <p className="text-[12px] font-semibold text-[#236CA9] tabular-nums mt-0.5">
                             {att !== null ? `${att}% Overall` : tt ? `${tt.slots.length} weekly classes` : 'View Profile'}
                           </p>
                         )}
@@ -490,10 +490,10 @@ export function AttendanceScreens({
           >
             <div className="flex items-center justify-between mb-3">
               <div>
-                <p className="text-[11.5px] font-semibold text-[#C40D1B] tabular-nums">
+                <p className="text-[11.5px] font-semibold text-[#236CA9] tabular-nums">
                   {editingSubject.code}
                 </p>
-                <h3 className="font-display text-[17px] font-bold text-[#1A1A1E]">
+                <h3 className="font-display text-[17px] font-bold text-[#202A35]">
                   {editingSubject.name}
                 </h3>
               </div>
@@ -507,7 +507,7 @@ export function AttendanceScreens({
               </button>
             </div>
             <div className="grid grid-cols-2 gap-3 mb-4">
-              <div className="rounded-2xl bg-[#FAF9FA] p-3 text-center">
+              <div className="rounded-2xl bg-[#F5F7FA] p-3 text-center">
                 <p className="text-[12px] text-[#4B5563] mb-1">Present</p>
                 <div className="flex items-center justify-center gap-3">
                   <button
@@ -539,7 +539,7 @@ export function AttendanceScreens({
                   </button>
                 </div>
               </div>
-              <div className="rounded-2xl bg-[#FAF9FA] p-3 text-center">
+              <div className="rounded-2xl bg-[#F5F7FA] p-3 text-center">
                 <p className="text-[12px] text-[#4B5563] mb-1">Absent</p>
                 <div className="flex items-center justify-center gap-3">
                   <button
@@ -565,7 +565,7 @@ export function AttendanceScreens({
                       setEditingSubject({ ...editingSubject, absentCount: next });
                       onUpdateSubjectCounts(editingSubject.id, editingSubject.presentCount, next);
                     }}
-                    className="w-8 h-8 rounded-full bg-[#C40D1B] text-white flex items-center justify-center"
+                    className="w-8 h-8 rounded-full bg-[#236CA9] text-white flex items-center justify-center"
                   >
                     <Plus className="w-3.5 h-3.5" />
                   </button>
@@ -575,7 +575,7 @@ export function AttendanceScreens({
             <button
               type="button"
               onClick={() => setEditingSubject(null)}
-              className="w-full h-11 rounded-full bg-[#C40D1B] text-white font-semibold text-[14px] flex items-center justify-center gap-1.5"
+              className="w-full h-11 rounded-full bg-[#236CA9] text-white font-semibold text-[14px] flex items-center justify-center gap-1.5"
             >
               <Check className="w-4 h-4" />
               <span>Done</span>

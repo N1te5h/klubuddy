@@ -8,11 +8,8 @@ export function KluCapIcon({ className = 'w-6 h-6 text-white' }: { className?: s
       className={className}
       aria-hidden="true"
     >
-      {/* Mortarboard top diamond */}
       <path d="M32 10L4 23.5L32 37L60 23.5L32 10Z" />
-      {/* Cap base */}
       <path d="M16 32.5V44.2C16 48.2 23.2 52.5 32 52.5C40.8 52.5 48 48.2 48 44.2V32.5L32 40.3L16 32.5Z" />
-      {/* Tassel cord and knob */}
       <path
         d="M54 26.2V42.5"
         stroke="currentColor"
@@ -29,7 +26,7 @@ export const KLU_LOGO_SRC = '/assets/aistudio/image_bc138e33.png';
 
 export function KluLogo({
   className = 'w-11 h-11',
-  alt = 'KLU Buddy Logo',
+  alt = 'KLEF Buddy Logo',
   variant = 'badge',
 }: {
   className?: string;
@@ -47,7 +44,7 @@ export function KluLogo({
   }
   return (
     <div
-      className={`rounded-full bg-white border border-black/[0.06] shadow-[0_3px_12px_rgba(0,0,0,0.08)] p-[2px] flex items-center justify-center overflow-hidden shrink-0 ${className}`}
+      className={`rounded-full bg-white border border-[#236CA9]/15 shadow-[0_3px_12px_rgba(35,108,169,0.12)] p-[2px] flex items-center justify-center overflow-hidden shrink-0 ${className}`}
     >
       <img
         src={KLU_LOGO_SRC}
@@ -58,7 +55,13 @@ export function KluLogo({
   );
 }
 
-export function KluWordmark({ size = 'md' }: { size?: 'sm' | 'md' | 'lg' | 'xl' }) {
+export function KluWordmark({
+  size = 'md',
+  light = false,
+}: {
+  size?: 'sm' | 'md' | 'lg' | 'xl';
+  light?: boolean;
+}) {
   const textSize =
     size === 'xl'
       ? 'text-[34px]'
@@ -69,8 +72,8 @@ export function KluWordmark({ size = 'md' }: { size?: 'sm' | 'md' | 'lg' | 'xl' 
       : 'text-[20px]';
   return (
     <span className={`font-display font-extrabold tracking-tight leading-none ${textSize}`}>
-      <span className="text-[#1A1A1E]">KLU</span>
-      <span className="text-[#C40D1B]"> Buddy</span>
+      <span className={light ? 'text-white' : 'text-[#202A35]'}>KLEF</span>
+      <span className={light ? 'text-[#DCEEFF]' : 'text-[#236CA9]'}> Buddy</span>
     </span>
   );
 }
@@ -85,16 +88,16 @@ export function TopCornerWave({ compact = false }: { compact?: boolean }) {
     >
       <path
         d="M0,0 L285,0 C215,38 158,48 92,82 C48,105 18,118 0,126 Z"
-        fill="#FDE8EB"
+        fill="#EAF5FF"
       />
       <path
         d="M0,0 L236,0 C175,30 128,44 74,76 C38,97 14,108 0,114 Z"
-        fill="#E51926"
-        opacity="0.18"
+        fill="#4A9DE3"
+        opacity="0.22"
       />
       <path
         d="M0,0 L195,0 C142,24 105,36 58,64 C28,82 10,92 0,98 Z"
-        fill="#C40D1B"
+        fill="#236CA9"
       />
     </svg>
   );
@@ -119,35 +122,33 @@ export function BottomCornerWave({
       >
         <path
           d="M390,155 L28,155 C98,108 188,88 268,54 C322,31 360,12 390,0 Z"
-          fill="#FDE8EB"
+          fill="#EAF5FF"
         />
         <path
           d="M390,155 L58,155 C124,110 212,92 292,58 C340,38 370,18 390,5 Z"
-          fill="#F32C38"
+          fill="#4A9DE3"
           opacity="0.28"
         />
         <path
           d="M390,155 L82,155 C144,116 228,96 306,65 C348,48 374,30 390,16 Z"
-          fill="#C40D1B"
+          fill="#236CA9"
         />
         {showCampus && (
           <g transform="translate(155, 64)" opacity="0.24" fill="#FFFFFF">
-            {/* Central pediment + columns */}
             <polygon points="44,16 86,2 128,16" />
             <rect x="44" y="16" width="84" height="6" />
             <rect x="48" y="22" width="76" height="44" />
             <rect x="2" y="28" width="42" height="38" />
             <rect x="128" y="28" width="42" height="38" />
-            {/* Dark crimson window cutouts via opacity contrast */}
-            <rect x="58" y="30" width="9" height="12" fill="#9E0914" />
-            <rect x="74" y="30" width="9" height="12" fill="#9E0914" />
-            <rect x="90" y="30" width="9" height="12" fill="#9E0914" />
-            <rect x="106" y="30" width="9" height="12" fill="#9E0914" />
-            <rect x="76" y="47" width="20" height="19" fill="#9E0914" />
-            <rect x="10" y="36" width="9" height="12" fill="#9E0914" />
-            <rect x="25" y="36" width="9" height="12" fill="#9E0914" />
-            <rect x="138" y="36" width="9" height="12" fill="#9E0914" />
-            <rect x="153" y="36" width="9" height="12" fill="#9E0914" />
+            <rect x="58" y="30" width="9" height="12" fill="#184F80" />
+            <rect x="74" y="30" width="9" height="12" fill="#184F80" />
+            <rect x="90" y="30" width="9" height="12" fill="#184F80" />
+            <rect x="106" y="30" width="9" height="12" fill="#184F80" />
+            <rect x="76" y="47" width="20" height="19" fill="#184F80" />
+            <rect x="10" y="36" width="9" height="12" fill="#184F80" />
+            <rect x="25" y="36" width="9" height="12" fill="#184F80" />
+            <rect x="138" y="36" width="9" height="12" fill="#184F80" />
+            <rect x="153" y="36" width="9" height="12" fill="#184F80" />
           </g>
         )}
       </svg>
@@ -183,13 +184,13 @@ export function CardWaveAccent({
     >
       <path
         d="M0,90 C55,68 95,78 145,45 C178,24 202,12 220,0 L220,90 Z"
-        fill={tone === 'crimson' ? '#FDECEF' : '#FDECEF'}
-        opacity={tone === 'crimson' ? 0.95 : 0.9}
+        fill="#EAF5FF"
+        opacity="0.95"
       />
       <path
         d="M35,90 C88,72 128,82 172,52 C196,35 210,24 220,16 L220,90 Z"
-        fill={tone === 'crimson' ? '#E51926' : '#F9C4CC'}
-        opacity={tone === 'crimson' ? 0.85 : 0.75}
+        fill={tone === 'crimson' ? '#4A9DE3' : '#BFDBFE'}
+        opacity={tone === 'crimson' ? 0.8 : 0.7}
       />
     </svg>
   );
@@ -205,13 +206,13 @@ export function SimplifiedUnderlineSwash({ className = 'w-36 h-4' }: { className
     >
       <path
         d="M6 12C48 5.5 112 3.5 174 8.5"
-        stroke="#C40D1B"
+        stroke="#236CA9"
         strokeWidth="3.2"
         strokeLinecap="round"
       />
       <path
         d="M28 15.5C68 10.5 116 9.5 154 12"
-        stroke="#E51926"
+        stroke="#4A9DE3"
         strokeWidth="2.1"
         strokeLinecap="round"
         opacity="0.85"
@@ -227,8 +228,8 @@ export function AttendanceRing({
   strokeWidth = 9,
   centerLabel,
   subLabel,
-  textClassName = 'text-[22px] text-[#8B0A14]',
-  subLabelClassName = 'text-[9.5px] font-semibold text-[#4B5563] max-w-[78px]',
+  textClassName = 'text-[22px] text-[#236CA9]',
+  subLabelClassName = 'text-[9.5px] font-semibold text-[#5E6D7E] max-w-[78px]',
 }: {
   percentage: number;
   hasData?: boolean;
@@ -255,7 +256,7 @@ export function AttendanceRing({
           cy={size / 2}
           r={radius}
           fill="none"
-          stroke="#FBE3E6"
+          stroke="#EAF5FF"
           strokeWidth={strokeWidth}
         />
         {hasData && (
@@ -264,7 +265,7 @@ export function AttendanceRing({
             cy={size / 2}
             r={radius}
             fill="none"
-            stroke="#E51926"
+            stroke="#4A9DE3"
             strokeWidth={strokeWidth}
             strokeDasharray={circumference}
             strokeDashoffset={offset}
@@ -311,7 +312,7 @@ export function StudentAvatar({
 
   const dotColor =
     statusTone === 'amber'
-      ? 'bg-[#EAB308]'
+      ? 'bg-[#E9A23B]'
       : statusTone === 'olive'
       ? 'bg-[#65A30D]'
       : statusTone === 'green'
@@ -321,7 +322,7 @@ export function StudentAvatar({
   return (
     <div
       className={`relative inline-flex shrink-0 ${sizeClass} ${
-        bordered ? 'rounded-full ring-2 ring-[#C40D1B] p-0.5 bg-white' : ''
+        bordered ? 'rounded-full ring-2 ring-[#4A9DE3] p-0.5 bg-white' : ''
       } ${className}`}
     >
       {photoUrl && !failed ? (
@@ -330,10 +331,10 @@ export function StudentAvatar({
           alt={name}
           referrerPolicy="no-referrer"
           onError={() => setFailed(true)}
-          className="w-full h-full rounded-full object-cover bg-[#F3F1F4]"
+          className="w-full h-full rounded-full object-cover bg-[#EAF5FF]"
         />
       ) : (
-        <div className="w-full h-full rounded-full bg-[#FDECEF] text-[#C40D1B] font-display font-bold text-sm flex items-center justify-center border border-[#C40D1B]/15">
+        <div className="w-full h-full rounded-full bg-[#EAF5FF] text-[#236CA9] font-display font-bold text-sm flex items-center justify-center border border-[#236CA9]/20">
           {initials}
         </div>
       )}
@@ -349,76 +350,71 @@ export function StudentAvatar({
 
 export function CampusIllustration() {
   return (
-    <div className="w-full rounded-3xl bg-gradient-to-b from-[#EEF4FA] via-[#F7F9FC] to-[#F4EFE6] px-4 pt-5 pb-3 flex items-center justify-center overflow-hidden border border-black/[0.04] shadow-[0_6px_24px_rgba(0,0,0,0.03)]">
+    <div className="w-full rounded-3xl bg-gradient-to-b from-[#EAF5FF] via-[#F5FAFF] to-[#F1F5F9] px-4 pt-5 pb-3 flex items-center justify-center overflow-hidden border border-[#236CA9]/10 shadow-[0_6px_24px_rgba(35,108,169,0.06)]">
       <svg
         viewBox="0 0 320 184"
         className="w-full max-w-[275px] h-auto"
         role="img"
-        aria-label="KL University Campus"
+        aria-label="KLEF KL University Campus"
       >
-        {/* Soft pink clouds like onboarding reference */}
         <path
           d="M52 28 C52 22 60 19 66 22 C70 16 82 17 85 24 C91 24 94 28 94 31 L50 31 Z"
-          fill="#FADCE1"
-          opacity="0.85"
+          fill="#CFE7FD"
+          opacity="0.9"
         />
         <path
           d="M170 20 C170 12 182 9 189 13 C196 4 214 6 218 15 C226 15 231 20 231 24 L166 24 Z"
-          fill="#FADCE1"
-          opacity="0.85"
+          fill="#CFE7FD"
+          opacity="0.9"
         />
-        {/* Ground & Lawn */}
-        <rect x="12" y="150" width="296" height="18" rx="9" fill="#E3D9C9" />
-        <path d="M22 150 Q160 142 298 150 L298 154 L22 154 Z" fill="#82A953" />
+        <rect x="12" y="150" width="296" height="18" rx="9" fill="#DCE5EE" />
+        <path d="M22 150 Q160 142 298 150 L298 154 L22 154 Z" fill="#6AA85E" />
 
-        {/* Left & Right campus buildings */}
-        <rect x="52" y="86" width="54" height="64" rx="2" fill="#E9E1CD" />
-        <rect x="214" y="86" width="54" height="64" rx="2" fill="#E9E1CD" />
-        <rect x="49" y="82" width="58" height="5" rx="1.5" fill="#CBBFA5" />
-        <rect x="213" y="82" width="58" height="5" rx="1.5" fill="#CBBFA5" />
+        <rect x="52" y="86" width="54" height="64" rx="2" fill="#E8EFF7" />
+        <rect x="214" y="86" width="54" height="64" rx="2" fill="#E8EFF7" />
+        <rect x="49" y="82" width="58" height="5" rx="1.5" fill="#C4D6E8" />
+        <rect x="213" y="82" width="58" height="5" rx="1.5" fill="#C4D6E8" />
         {[62, 82].map((x) =>
           [96, 116].map((y) => (
-            <rect key={`lw-${x}-${y}`} x={x} y={y} width="12" height="14" rx="1.5" fill="#5D7489" />
+            <rect key={`lw-${x}-${y}`} x={x} y={y} width="12" height="14" rx="1.5" fill="#4A9DE3" />
           )),
         )}
         {[226, 246].map((x) =>
           [96, 116].map((y) => (
-            <rect key={`rw-${x}-${y}`} x={x} y={y} width="12" height="14" rx="1.5" fill="#5D7489" />
+            <rect key={`rw-${x}-${y}`} x={x} y={y} width="12" height="14" rx="1.5" fill="#4A9DE3" />
           )),
         )}
 
-        {/* Center Main Block */}
-        <rect x="98" y="64" width="124" height="86" rx="2" fill="#F2ECE0" />
-        <rect x="94" y="59" width="132" height="6" rx="2" fill="#C9BCA1" />
-        <polygon points="94,59 160,36 226,59" fill="#DDD2BC" />
-        <polygon points="104,59 160,40 216,59" fill="#F2ECE0" />
+        <rect x="98" y="64" width="124" height="86" rx="2" fill="#F8FBFF" />
+        <rect x="94" y="59" width="132" height="6" rx="2" fill="#BDD2E6" />
+        <polygon points="94,59 160,36 226,59" fill="#D9E8F6" />
+        <polygon points="104,59 160,40 216,59" fill="#F8FBFF" />
         <text
           x="160"
           y="32"
           textAnchor="middle"
-          fill="#C40D1B"
-          fontSize="24"
+          fill="#236CA9"
+          fontSize="22"
           fontWeight="800"
           fontFamily="Plus Jakarta Sans, sans-serif"
         >
-          KL
+          KLEF
         </text>
         {[110, 128, 184, 202].map((cx) => (
-          <rect key={`col-${cx}`} x={cx} y="65" width="7" height="85" fill="#DDD3BE" />
+          <rect key={`col-${cx}`} x={cx} y="65" width="7" height="85" fill="#D5E3F0" />
         ))}
-        <rect x="142" y="72" width="36" height="14" rx="2" fill="#5D7489" />
-        <rect x="142" y="92" width="36" height="14" rx="2" fill="#5D7489" />
-        <rect x="144" y="114" width="32" height="36" rx="2" fill="#463E3A" />
-        <line x1="160" y1="114" x2="160" y2="150" stroke="#2D2724" strokeWidth="2" />
-        <rect x="134" y="148" width="52" height="4" rx="1" fill="#C9BCA1" />
+        <rect x="142" y="72" width="36" height="14" rx="2" fill="#4A9DE3" />
+        <rect x="142" y="92" width="36" height="14" rx="2" fill="#4A9DE3" />
+        <rect x="144" y="114" width="32" height="36" rx="2" fill="#236CA9" />
+        <line x1="160" y1="114" x2="160" y2="150" stroke="#1A4E7C" strokeWidth="2" />
+        <rect x="134" y="148" width="52" height="4" rx="1" fill="#BDD2E6" />
 
-        {/* Trees */}
-        <rect x="33" y="116" width="6" height="36" rx="2" fill="#8C6239" />
-        <ellipse cx="36" cy="102" rx="22" ry="26" fill="#7CA34D" />
-        <ellipse cx="44" cy="108" rx="15" ry="18" fill="#6B923E" />
-        <rect x="281" y="116" width="6" height="36" rx="2" fill="#8C6239" />
-        <ellipse cx="284" cy="102" rx="22" ry="26" fill="#7CA34D" />
-        <ellipse cx="276" cy="108" rx="15" ry="18" fill="#6B923E" />
+        <rect x="33" y="116" width="6" height="36" rx="2" fill="#7D5C40" />
+        <ellipse cx="36" cy="102" rx="22" ry="26" fill="#5CA35A" />
+        <ellipse cx="44" cy="108" rx="15" ry="18" fill="#4C8F4B" />
+        <rect x="281" y="116" width="6" height="36" rx="2" fill="#7D5C40" />
+        <ellipse cx="284" cy="102" rx="22" ry="26" fill="#5CA35A" />
+        <ellipse cx="276" cy="108" rx="15" ry="18" fill="#4C8F4B" />
       </svg>
     </div>
   );

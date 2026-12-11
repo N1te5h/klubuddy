@@ -9,9 +9,9 @@ export interface SubjectColorTheme {
 
 const SUBJECT_THEMES: SubjectColorTheme[] = [
   {
-    bar: 'bg-[#E51926]',
-    cellSurface: 'bg-[#FFF1F3] border-[#F9C6CE] hover:border-[#E51926]',
-    codePill: 'bg-[#FFF0F2] text-[#C40D1B] border-[#F9C6CE]/70',
+    bar: 'bg-[#236CA9]',
+    cellSurface: 'bg-[#EAF5FF] border-[#BAE0FD] hover:border-[#4A9DE3]',
+    codePill: 'bg-[#EAF5FF] text-[#236CA9] border-[#BAE0FD]',
   },
   {
     bar: 'bg-[#2563EB]',
@@ -100,14 +100,14 @@ export function TimetableClassCard({
       : 'Not Available';
   const facultyText = slot.faculty?.trim() ? slot.faculty.trim() : 'Not Available';
 
-  const containerClasses = `w-full text-left rounded-[22px] border transition-all flex items-stretch gap-3 shadow-[0_3px_14px_rgba(0,0,0,0.045)] ${
+  const containerClasses = `w-full text-left rounded-[22px] border transition-all flex items-stretch gap-3 shadow-[0_3px_14px_rgba(35,108,169,0.06)] ${
     compact ? 'p-3.5' : 'p-4'
   } ${
     isNow
-      ? 'bg-[#FFF2F4] border-[#C40D1B]/50 ring-1 ring-[#C40D1B]/15'
+      ? 'bg-[#EAF5FF] border-[#236CA9]/60 ring-1 ring-[#4A9DE3]/30'
       : isDone
-      ? 'bg-[#FAFAFB] border-black/[0.06] opacity-85 hover:opacity-100'
-      : 'bg-white border-black/[0.06] hover:border-[#C40D1B]/35'
+      ? 'bg-[#F8FAFC] border-black/[0.06] opacity-85 hover:opacity-100'
+      : 'bg-white border-[#236CA9]/10 hover:border-[#4A9DE3]/60'
   }`;
 
   const inner = (
@@ -115,25 +115,24 @@ export function TimetableClassCard({
       <span className={`w-1.5 rounded-full shrink-0 my-0.5 ${theme.bar}`} />
 
       <div className="min-w-0 flex-1 space-y-2.5">
-        {/* Top Badges Row: Period + Theory/Lab + Section + Status */}
         <div className="flex flex-wrap items-center justify-between gap-1.5">
           <div className="flex flex-wrap items-center gap-1.5 min-w-0">
             {slot.period && (
-              <span className="px-2 py-0.5 rounded-md bg-[#1A1A1E] text-white text-[11px] font-extrabold tabular-nums">
+              <span className="px-2 py-0.5 rounded-md bg-[#202A35] text-white text-[11px] font-extrabold tabular-nums">
                 {slot.period}
               </span>
             )}
             <span
               className={`px-2 py-0.5 rounded-md text-[11px] font-bold ${
                 isLab
-                  ? 'bg-[#EFF6FF] text-[#1D4ED8]'
-                  : 'bg-[#F3F4F6] text-[#374151]'
+                  ? 'bg-[#EAF5FF] text-[#236CA9]'
+                  : 'bg-[#F1F5F9] text-[#334155]'
               }`}
             >
               {categoryLabel}
             </span>
             {slot.section && (
-              <span className="px-2 py-0.5 rounded-md bg-[#FAF9FA] border border-black/[0.08] text-[11px] font-bold text-[#1A1A1E]">
+              <span className="px-2 py-0.5 rounded-md bg-[#F5F7FA] border border-black/[0.08] text-[11px] font-bold text-[#202A35]">
                 {slot.section}
               </span>
             )}
@@ -146,11 +145,11 @@ export function TimetableClassCard({
               </span>
             )}
             {isNow ? (
-              <span className="px-3 py-0.5 rounded-full bg-[#C40D1B] text-white text-[11.5px] font-extrabold shadow-xs">
+              <span className="px-3 py-0.5 rounded-full bg-[#236CA9] text-white text-[11.5px] font-extrabold shadow-xs">
                 Now
               </span>
             ) : isNext ? (
-              <span className="px-2.5 py-0.5 rounded-full bg-[#FDECEF] text-[#C40D1B] border border-[#C40D1B]/25 text-[11px] font-extrabold">
+              <span className="px-2.5 py-0.5 rounded-full bg-[#EAF5FF] text-[#236CA9] border border-[#236CA9]/25 text-[11px] font-extrabold">
                 Up Next
               </span>
             ) : isDone ? (
@@ -162,11 +161,10 @@ export function TimetableClassCard({
           </div>
         </div>
 
-        {/* Subject Title (14-16px semibold) & Subject Code */}
         <div>
           <h3
             className={`font-display text-[15px] sm:text-[16px] font-semibold leading-snug break-words ${
-              isDone ? 'text-[#374151]' : 'text-[#1A1A1E]'
+              isDone ? 'text-[#5E6D7E]' : 'text-[#202A35]'
             }`}
           >
             {slot.subjectName}
@@ -180,26 +178,24 @@ export function TimetableClassCard({
           </p>
         </div>
 
-        {/* Prominent Class Time Range (16-18px Bold, Never Truncated) */}
-        <div className="flex items-center gap-2 text-[#1A1A1E]">
-          <Clock className="w-[18px] h-[18px] text-[#C40D1B] shrink-0" strokeWidth={2.4} />
+        <div className="flex items-center gap-2 text-[#202A35]">
+          <Clock className="w-[18px] h-[18px] text-[#236CA9] shrink-0" strokeWidth={2.4} />
           <span className="font-display text-[16px] sm:text-[17px] font-bold tracking-tight tabular-nums leading-tight break-words">
             {timeText}
           </span>
         </div>
 
-        {/* Highlighted Room Number Badge (16-18px Bold, Separate Badge, Never Truncated) */}
         <div>
           <div
             className={`inline-flex items-center gap-2 rounded-xl px-3.5 py-2 font-display text-[16px] sm:text-[18px] font-bold tracking-wide shadow-xs tabular-nums ${
               isNow
-                ? 'bg-[#C40D1B] text-white'
-                : 'bg-[#FFF0F2] text-[#C40D1B] border-2 border-[#C40D1B]/30'
+                ? 'bg-[#236CA9] text-white'
+                : 'bg-[#EAF5FF] text-[#236CA9] border-2 border-[#4A9DE3]/45'
             }`}
           >
             <MapPin
               className={`w-[18px] h-[18px] shrink-0 ${
-                isNow ? 'text-white' : 'text-[#C40D1B]'
+                isNow ? 'text-white' : 'text-[#236CA9]'
               }`}
               strokeWidth={2.5}
             />
@@ -207,11 +203,10 @@ export function TimetableClassCard({
           </div>
         </div>
 
-        {/* Faculty Row */}
-        <div className="flex items-start gap-2 pt-0.5 text-[13px] text-[#4B5563]">
-          <GraduationCap className="w-4 h-4 text-[#C40D1B] shrink-0 mt-0.5" />
+        <div className="flex items-start gap-2 pt-0.5 text-[13px] text-[#5E6D7E]">
+          <GraduationCap className="w-4 h-4 text-[#236CA9] shrink-0 mt-0.5" />
           <span className="font-medium break-words leading-snug">
-            <strong className="font-semibold text-[#1A1A1E]">{facultyText}</strong>
+            <strong className="font-semibold text-[#202A35]">{facultyText}</strong>
           </span>
         </div>
       </div>

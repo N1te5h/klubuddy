@@ -33,6 +33,17 @@ service cloud.firestore {
       return isVerified() && request.auth.uid == userId;
     }
 
+    function isSuperAdminEmail() {
+      return isVerified() && request.auth.token.email == 'localbuildhelp@gmail.com';
+    }
+
+    function isAdmin() {
+      return isVerified() && (
+        request.auth.token.email == 'localbuildhelp@gmail.com'
+        || exists(/databases/$(database)/documents/admins/$(request.auth.uid))
+      );
+    }
+
     function parentUserExists(userId) {
       return exists(/databases/$(database)/documents/users/$(userId));
     }
@@ -171,8 +182,404 @@ service cloud.firestore {
         && data.updatedAt is timestamp;
     }
 
+    function isValidBookmark(data, userId, paperId) {
+      return data.keys().hasAll(['ownerId', 'paperId', 'paperTitle', 'createdAt', 'updatedAt'])
+        && data.keys().hasOnly([
+          'ownerId', 'paperId', 'paperTitle', 'subjectCode', 'subjectName',
+          'examType', 'examYear', 'createdAt', 'updatedAt'
+        ])
+        && data.ownerId is string && data.ownerId == userId && isValidId(data.ownerId)
+        && data.paperId is string && data.paperId == paperId && isValidId(data.paperId)
+        && data.paperTitle is string && data.paperTitle.size() >= 1 && data.paperTitle.size() <= 180
+        && (!('subjectCode' in data) || (data.subjectCode is string && data.subjectCode.size() <= 32))
+        && (!('subjectName' in data) || (data.subjectName is string && data.subjectName.size() <= 140))
+        && (!('examType' in data) || (data.examType is string && data.examType.size() <= 40))
+        && (!('examYear' in data) || (data.examYear is string && data.examYear.size() <= 16))
+        && data.createdAt is timestamp
+        && data.updatedAt is timestamp;
+    }
+
+    function isValidAdminUser(data, adminUid) {
+      return data.keys().hasAll(['uid', 'email', 'role', 'createdAt', 'updatedAt'])
+        && data.keys().hasOnly(['uid', 'email', 'displayName', 'role', 'createdAt', 'updatedAt'])
+        && data.uid is string && data.uid == adminUid && isValidId(data.uid)
+        && data.email is string && data.email.size() >= 3 && data.email.size() <= 140
+        && (!('displayName' in data) || (data.displayName is string && data.displayName.size() <= 120))
+        && data.role in ['super_admin', 'academic_admin', 'pyq_moderator']
+        && data.createdAt is timestamp
+        && data.updatedAt is timestamp;
+    }
+
+    function isValidPyqPaper(data) {
+      return data.keys().hasAll([
+          'universityName', 'paperTitle', 'fileName', 'fileType', 'fileHash',
+          'ocrStatus', 'workflowStatus', 'approvalStatus', 'publicationStatus',
+          'uploadedByUid', 'createdAt', 'updatedAt'
+        ])
+        && data.keys().hasOnly([
+          'universityName', 'academicYear', 'program', 'branch', 'applicableBranches',
+          'semester', 'subjectName', 'subjectCode', 'examType', 'examYear', 'examDate',
+          'maximumMarks', 'duration', 'paperTitle', 'fileUrl', 'storagePath',
+          'fileName', 'fileType', 'fileSizeBytes', 'fileHash', 'extractedText',
+          'ocrConfidence', 'uncertainSpans', 'ocrStatus', 'workflowStatus',
+          'approvalStatus', 'publicationStatus', 'uploadedByUid', 'uploadedByEmail',
+          'createdAt', 'updatedAt'
+        ])
+        && data.universityName == 'KLEF'
+        && (!('academicYear' in data) || (data.academicYear is string && data.academicYear.size() <= 32))
+        && (!('program' in data) || (data.program is string && data.program.size() <= 64))
+        && (!('branch' in data) || (data.branch is string && data.branch.size() <= 64))
+        && (!('applicableBranches' in data) || (data.applicableBranches is list && data.applicableBranches.size() <= 20))
+        && (!('semester' in data) || (data.semester is string && data.semester.size() <= 32))
+        && (!('subjectName' in data) || (data.subjectName is string && data.subjectName.size() <= 140))
+        && (!('subjectCode' in data) || (data.subjectCode is string && data.subjectCode.size() <= 32))
+        && (!('examType' in data) || data.examType in ['Mid-Semester', 'End-Semester', 'Supplementary', 'Special Examination', 'Other', ''])
+        && (!('examYear' in data) || (data.examYear is string && data.examYear.size() <= 16))
+        && (!('examDate' in data) || (data.examDate is string && data.examDate.size() <= 32))
+        && (!('maximumMarks' in data) || data.maximumMarks == null || (data.maximumMarks is number && data.maximumMarks >= 0 && data.maximumMarks <= 500))
+        && (!('duration' in data) || (data.duration is string && data.duration.size() <= 40))
+        && data.paperTitle is string && data.paperTitle.size() >= 1 && data.paperTitle.size() <= 180
+        && (!('fileUrl' in data) || (data.fileUrl is string && data.fileUrl.size() <= 1200))
+        && (!('storagePath' in data) || (data.storagePath is string && data.storagePath.size() <= 512))
+        && data.fileName is string && data.fileName.size() >= 1 && data.fileName.size() <= 200
+        && data.fileType in ['pdf', 'image']
+        && (!('fileSizeBytes' in data) || (data.fileSizeBytes is number && data.fileSizeBytes >= 0 && data.fileSizeBytes <= 52428800))
+        && data.fileHash is string && data.fileHash.size() >= 8 && data.fileHash.size() <= 128
+        && (!('extractedText' in data) || (data.extractedText is string && data.extractedText.size() <= 120000))
+        && (!('ocrConfidence' in data) || data.ocrConfidence == null || (data.ocrConfidence is number && data.ocrConfidence >= 0 && data.ocrConfidence <= 100))
+        && (!('uncertainSpans' in data) || (data.uncertainSpans is list && data.uncertainSpans.size() <= 100))
+        && data.ocrStatus in ['pending', 'processing', 'completed', 'failed']
+        && data.workflowStatus in ['uploaded', 'ocr_processing', 'metadata_review', 'question_review', 'approved', 'published', 'archived']
+        && data.approvalStatus in ['pending', 'approved', 'rejected']
+        && data.publicationStatus in ['draft', 'published', 'unpublished', 'archived']
+        && data.uploadedByUid is string && isValidId(data.uploadedByUid)
+        && (!('uploadedByEmail' in data) || (data.uploadedByEmail is string && data.uploadedByEmail.size() <= 140))
+        && data.createdAt is timestamp
+        && data.updatedAt is timestamp;
+    }
+
+    function isValidPyqQuestion(data) {
+      return data.keys().hasAll([
+          'paperId', 'universityName', 'questionText', 'isUncertain',
+          'verificationStatus', 'publicationStatus', 'sortOrder', 'createdAt', 'updatedAt'
+        ])
+        && data.keys().hasOnly([
+          'paperId', 'paperTitle', 'universityName', 'subjectName', 'subjectCode',
+          'program', 'branch', 'semester', 'academicYear', 'examType', 'examYear',
+          'section', 'questionNumber', 'questionText', 'options', 'marks',
+          'equationsOrDiagramNotes', 'isUncertain', 'ocrConfidence',
+          'verificationStatus', 'publicationStatus', 'sortOrder', 'createdAt', 'updatedAt'
+        ])
+        && data.paperId is string && isValidId(data.paperId)
+        && (!('paperTitle' in data) || (data.paperTitle is string && data.paperTitle.size() <= 180))
+        && data.universityName == 'KLEF'
+        && (!('subjectName' in data) || (data.subjectName is string && data.subjectName.size() <= 140))
+        && (!('subjectCode' in data) || (data.subjectCode is string && data.subjectCode.size() <= 32))
+        && (!('program' in data) || (data.program is string && data.program.size() <= 64))
+        && (!('branch' in data) || (data.branch is string && data.branch.size() <= 64))
+        && (!('semester' in data) || (data.semester is string && data.semester.size() <= 32))
+        && (!('academicYear' in data) || (data.academicYear is string && data.academicYear.size() <= 32))
+        && (!('examType' in data) || (data.examType is string && data.examType.size() <= 40))
+        && (!('examYear' in data) || (data.examYear is string && data.examYear.size() <= 16))
+        && (!('section' in data) || (data.section is string && data.section.size() <= 40))
+        && (!('questionNumber' in data) || (data.questionNumber is string && data.questionNumber.size() <= 24))
+        && data.questionText is string && data.questionText.size() >= 1 && data.questionText.size() <= 6000
+        && (!('options' in data) || (data.options is list && data.options.size() <= 10))
+        && (!('marks' in data) || data.marks == null || (data.marks is number && data.marks >= 0 && data.marks <= 200))
+        && (!('equationsOrDiagramNotes' in data) || (data.equationsOrDiagramNotes is string && data.equationsOrDiagramNotes.size() <= 1000))
+        && data.isUncertain is bool
+        && (!('ocrConfidence' in data) || data.ocrConfidence == null || (data.ocrConfidence is number && data.ocrConfidence >= 0 && data.ocrConfidence <= 100))
+        && data.verificationStatus in ['pending', 'verified', 'rejected']
+        && data.publicationStatus in ['draft', 'published', 'archived']
+        && data.sortOrder is number && data.sortOrder >= 0 && data.sortOrder <= 500
+        && data.createdAt is timestamp
+        && data.updatedAt is timestamp;
+    }
+
+    function isValidStudyMaterial(data) {
+      return data.keys().hasAll([
+          'universityName', 'title', 'materialType', 'fileName', 'fileType',
+          'publicationStatus', 'uploadedByUid', 'createdAt', 'updatedAt'
+        ])
+        && data.keys().hasOnly([
+          'universityName', 'title', 'unitLabel', 'subjectCode', 'subjectName',
+          'program', 'branch', 'semester', 'academicYear', 'materialType',
+          'fileUrl', 'storagePath', 'fileName', 'fileType', 'fileSizeBytes',
+          'publicationStatus', 'uploadedByUid', 'createdAt', 'updatedAt'
+        ])
+        && data.universityName == 'KLEF'
+        && data.title is string && data.title.size() >= 1 && data.title.size() <= 180
+        && (!('unitLabel' in data) || (data.unitLabel is string && data.unitLabel.size() <= 64))
+        && (!('subjectCode' in data) || (data.subjectCode is string && data.subjectCode.size() <= 32))
+        && (!('subjectName' in data) || (data.subjectName is string && data.subjectName.size() <= 140))
+        && (!('program' in data) || (data.program is string && data.program.size() <= 64))
+        && (!('branch' in data) || (data.branch is string && data.branch.size() <= 64))
+        && (!('semester' in data) || (data.semester is string && data.semester.size() <= 32))
+        && (!('academicYear' in data) || (data.academicYear is string && data.academicYear.size() <= 32))
+        && data.materialType in ['Notes', 'Important Questions', 'Model Paper', 'Formula Sheet', 'Syllabus']
+        && (!('fileUrl' in data) || (data.fileUrl is string && data.fileUrl.size() <= 1200))
+        && (!('storagePath' in data) || (data.storagePath is string && data.storagePath.size() <= 512))
+        && data.fileName is string && data.fileName.size() >= 1 && data.fileName.size() <= 200
+        && data.fileType in ['pdf', 'image']
+        && (!('fileSizeBytes' in data) || (data.fileSizeBytes is number && data.fileSizeBytes >= 0 && data.fileSizeBytes <= 52428800))
+        && data.publicationStatus in ['draft', 'published', 'archived']
+        && data.uploadedByUid is string && isValidId(data.uploadedByUid)
+        && data.createdAt is timestamp
+        && data.updatedAt is timestamp;
+    }
+
+    function isValidPyqReport(data) {
+      return data.keys().hasAll(['paperId', 'reporterUid', 'reason', 'details', 'status', 'createdAt', 'updatedAt'])
+        && data.keys().hasOnly([
+          'paperId', 'paperTitle', 'reporterUid', 'reporterRegNo',
+          'reason', 'details', 'status', 'createdAt', 'updatedAt'
+        ])
+        && data.paperId is string && isValidId(data.paperId)
+        && (!('paperTitle' in data) || (data.paperTitle is string && data.paperTitle.size() <= 180))
+        && data.reporterUid is string && isValidId(data.reporterUid)
+        && (!('reporterRegNo' in data) || (data.reporterRegNo is string && data.reporterRegNo.size() <= 24))
+        && data.reason in ['wrong_subject', 'unreadable_scan', 'wrong_exam_year', 'duplicate', 'other']
+        && data.details is string && data.details.size() >= 1 && data.details.size() <= 1000
+        && data.status in ['open', 'resolved', 'dismissed']
+        && data.createdAt is timestamp
+        && data.updatedAt is timestamp;
+    }
+
+    function isValidUploadJob(data) {
+      return data.keys().hasAll([
+          'jobType', 'fileName', 'totalItems', 'processedItems', 'errorCount',
+          'status', 'createdByUid', 'createdAt', 'updatedAt'
+        ])
+        && data.keys().hasOnly([
+          'jobType', 'datasetType', 'fileName', 'totalItems', 'processedItems',
+          'errorCount', 'status', 'summary', 'createdByUid', 'createdAt', 'updatedAt'
+        ])
+        && data.jobType in ['pyq_single', 'pyq_batch', 'pyq_zip', 'data_import']
+        && (!('datasetType' in data) || (data.datasetType is string && data.datasetType.size() <= 40))
+        && data.fileName is string && data.fileName.size() >= 1 && data.fileName.size() <= 200
+        && data.totalItems is number && data.totalItems >= 0 && data.totalItems <= 100000
+        && data.processedItems is number && data.processedItems >= 0 && data.processedItems <= 100000
+        && data.errorCount is number && data.errorCount >= 0 && data.errorCount <= 100000
+        && data.status in ['pending', 'processing', 'completed', 'failed', 'rolled_back']
+        && (!('summary' in data) || (data.summary is string && data.summary.size() <= 1000))
+        && data.createdByUid is string && isValidId(data.createdByUid)
+        && data.createdAt is timestamp
+        && data.updatedAt is timestamp;
+    }
+
+    function isValidAuditLog(data) {
+      return data.keys().hasAll(['actorUid', 'action', 'targetType', 'createdAt'])
+        && data.keys().hasOnly(['actorUid', 'actorEmail', 'action', 'targetType', 'targetId', 'details', 'createdAt'])
+        && data.actorUid is string && isValidId(data.actorUid)
+        && (!('actorEmail' in data) || (data.actorEmail is string && data.actorEmail.size() <= 140))
+        && data.action is string && data.action.size() >= 2 && data.action.size() <= 80
+        && data.targetType is string && data.targetType.size() >= 2 && data.targetType.size() <= 40
+        && (!('targetId' in data) || (data.targetId is string && data.targetId.size() <= 128))
+        && (!('details' in data) || (data.details is string && data.details.size() <= 600))
+        && data.createdAt is timestamp;
+    }
+
+    function isValidCampusDataset(data) {
+      return data.keys().hasAll(['datasetType', 'title', 'publicationStatus', 'uploadedByUid', 'createdAt', 'updatedAt'])
+        && data.keys().hasOnly([
+          'datasetType', 'title', 'regNo', 'program', 'branch', 'semester', 'code',
+          'category', 'dateLabel', 'roomOrVenue', 'amountLabel', 'statusLabel',
+          'details', 'importJobId', 'publicationStatus', 'uploadedByUid',
+          'createdAt', 'updatedAt'
+        ])
+        && data.datasetType in ['subjects', 'fees', 'exams', 'seating', 'circulars']
+        && data.title is string && data.title.size() >= 1 && data.title.size() <= 180
+        && (!('regNo' in data) || (data.regNo is string && data.regNo.size() <= 24))
+        && (!('program' in data) || (data.program is string && data.program.size() <= 64))
+        && (!('branch' in data) || (data.branch is string && data.branch.size() <= 64))
+        && (!('semester' in data) || (data.semester is string && data.semester.size() <= 32))
+        && (!('code' in data) || (data.code is string && data.code.size() <= 32))
+        && (!('category' in data) || (data.category is string && data.category.size() <= 64))
+        && (!('dateLabel' in data) || (data.dateLabel is string && data.dateLabel.size() <= 48))
+        && (!('roomOrVenue' in data) || (data.roomOrVenue is string && data.roomOrVenue.size() <= 64))
+        && (!('amountLabel' in data) || (data.amountLabel is string && data.amountLabel.size() <= 48))
+        && (!('statusLabel' in data) || (data.statusLabel is string && data.statusLabel.size() <= 48))
+        && (!('details' in data) || (data.details is string && data.details.size() <= 2000))
+        && (!('importJobId' in data) || (data.importJobId is string && data.importJobId.size() <= 128))
+        && data.publicationStatus in ['draft', 'published', 'archived']
+        && data.uploadedByUid is string && isValidId(data.uploadedByUid)
+        && data.createdAt is timestamp
+        && data.updatedAt is timestamp;
+    }
+
     match /test/{docId} {
       allow get: if docId == 'connection';
+    }
+
+    match /admins/{adminUid} {
+      allow get: if isValidId(adminUid) && isVerified() && (request.auth.uid == adminUid || isSuperAdminEmail());
+      allow list: if isSuperAdminEmail();
+      allow create: if isValidId(adminUid)
+        && isSuperAdminEmail()
+        && isValidAdminUser(incoming(), adminUid)
+        && incoming().createdAt == request.time
+        && incoming().updatedAt == request.time;
+      allow update: if isValidId(adminUid)
+        && isSuperAdminEmail()
+        && isValidAdminUser(incoming(), adminUid)
+        && incoming().uid == existing().uid
+        && incoming().createdAt == existing().createdAt
+        && incoming().updatedAt == request.time
+        && incoming().diff(existing()).affectedKeys().hasOnly(['email', 'displayName', 'role', 'updatedAt']);
+      allow delete: if isValidId(adminUid) && isSuperAdminEmail();
+    }
+
+    match /pyqPapers/{paperId} {
+      allow get: if isValidId(paperId) && (
+        isAdmin()
+        || (resource.data.approvalStatus == 'approved' && resource.data.publicationStatus == 'published')
+      );
+      allow list: if isAdmin() || (resource.data.approvalStatus == 'approved' && resource.data.publicationStatus == 'published');
+      allow create: if isValidId(paperId)
+        && isAdmin()
+        && isValidPyqPaper(incoming())
+        && incoming().uploadedByUid == request.auth.uid
+        && incoming().createdAt == request.time
+        && incoming().updatedAt == request.time;
+      allow update: if isValidId(paperId)
+        && isAdmin()
+        && isValidPyqPaper(incoming())
+        && incoming().uploadedByUid == existing().uploadedByUid
+        && incoming().createdAt == existing().createdAt
+        && incoming().updatedAt == request.time
+        && incoming().diff(existing()).affectedKeys().hasOnly([
+          'academicYear', 'program', 'branch', 'applicableBranches', 'semester',
+          'subjectName', 'subjectCode', 'examType', 'examYear', 'examDate',
+          'maximumMarks', 'duration', 'paperTitle', 'fileUrl', 'storagePath',
+          'extractedText', 'ocrConfidence', 'uncertainSpans', 'ocrStatus',
+          'workflowStatus', 'approvalStatus', 'publicationStatus', 'updatedAt'
+        ]);
+      allow delete: if isValidId(paperId) && isAdmin();
+    }
+
+    match /pyqQuestions/{questionId} {
+      allow get: if isValidId(questionId) && (
+        isAdmin()
+        || (resource.data.verificationStatus == 'verified' && resource.data.publicationStatus == 'published')
+      );
+      allow list: if isAdmin() || (resource.data.verificationStatus == 'verified' && resource.data.publicationStatus == 'published');
+      allow create: if isValidId(questionId)
+        && isAdmin()
+        && isValidPyqQuestion(incoming())
+        && incoming().createdAt == request.time
+        && incoming().updatedAt == request.time;
+      allow update: if isValidId(questionId)
+        && isAdmin()
+        && isValidPyqQuestion(incoming())
+        && incoming().paperId == existing().paperId
+        && incoming().createdAt == existing().createdAt
+        && incoming().updatedAt == request.time
+        && incoming().diff(existing()).affectedKeys().hasOnly([
+          'paperTitle', 'subjectName', 'subjectCode', 'program', 'branch', 'semester',
+          'academicYear', 'examType', 'examYear', 'section', 'questionNumber',
+          'questionText', 'options', 'marks', 'equationsOrDiagramNotes',
+          'isUncertain', 'ocrConfidence', 'verificationStatus', 'publicationStatus',
+          'sortOrder', 'updatedAt'
+        ]);
+      allow delete: if isValidId(questionId) && isAdmin();
+    }
+
+    match /studyMaterials/{materialId} {
+      allow get: if isValidId(materialId) && (isAdmin() || resource.data.publicationStatus == 'published');
+      allow list: if isAdmin() || resource.data.publicationStatus == 'published';
+      allow create: if isValidId(materialId)
+        && isAdmin()
+        && isValidStudyMaterial(incoming())
+        && incoming().uploadedByUid == request.auth.uid
+        && incoming().createdAt == request.time
+        && incoming().updatedAt == request.time;
+      allow update: if isValidId(materialId)
+        && isAdmin()
+        && isValidStudyMaterial(incoming())
+        && incoming().uploadedByUid == existing().uploadedByUid
+        && incoming().createdAt == existing().createdAt
+        && incoming().updatedAt == request.time
+        && incoming().diff(existing()).affectedKeys().hasOnly([
+          'title', 'unitLabel', 'subjectCode', 'subjectName', 'program',
+          'branch', 'semester', 'academicYear', 'materialType', 'fileUrl',
+          'storagePath', 'publicationStatus', 'updatedAt'
+        ]);
+      allow delete: if isValidId(materialId) && isAdmin();
+    }
+
+    match /pyqReports/{reportId} {
+      allow get: if isValidId(reportId) && (isAdmin() || (isSignedIn() && resource.data.reporterUid == request.auth.uid));
+      allow list: if isAdmin() || (isSignedIn() && resource.data.reporterUid == request.auth.uid);
+      allow create: if isValidId(reportId)
+        && isVerified()
+        && isValidPyqReport(incoming())
+        && incoming().reporterUid == request.auth.uid
+        && incoming().status == 'open'
+        && incoming().createdAt == request.time
+        && incoming().updatedAt == request.time;
+      allow update: if isValidId(reportId)
+        && isAdmin()
+        && isValidPyqReport(incoming())
+        && incoming().reporterUid == existing().reporterUid
+        && incoming().createdAt == existing().createdAt
+        && incoming().updatedAt == request.time
+        && incoming().diff(existing()).affectedKeys().hasOnly(['status', 'details', 'updatedAt']);
+      allow delete: if isValidId(reportId) && isAdmin();
+    }
+
+    match /uploadJobs/{jobId} {
+      allow get: if isValidId(jobId) && isAdmin();
+      allow list: if isAdmin();
+      allow create: if isValidId(jobId)
+        && isAdmin()
+        && isValidUploadJob(incoming())
+        && incoming().createdByUid == request.auth.uid
+        && incoming().createdAt == request.time
+        && incoming().updatedAt == request.time;
+      allow update: if isValidId(jobId)
+        && isAdmin()
+        && isValidUploadJob(incoming())
+        && incoming().createdByUid == existing().createdByUid
+        && incoming().createdAt == existing().createdAt
+        && incoming().updatedAt == request.time
+        && incoming().diff(existing()).affectedKeys().hasOnly([
+          'processedItems', 'errorCount', 'status', 'summary', 'updatedAt'
+        ]);
+      allow delete: if isValidId(jobId) && isAdmin();
+    }
+
+    match /auditLogs/{logId} {
+      allow get: if isValidId(logId) && isAdmin();
+      allow list: if isAdmin();
+      allow create: if isValidId(logId)
+        && isAdmin()
+        && isValidAuditLog(incoming())
+        && incoming().actorUid == request.auth.uid
+        && incoming().createdAt == request.time;
+      allow update, delete: if false;
+    }
+
+    match /campusDatasets/{datasetId} {
+      allow get: if isValidId(datasetId) && (isAdmin() || resource.data.publicationStatus == 'published');
+      allow list: if isAdmin() || resource.data.publicationStatus == 'published';
+      allow create: if isValidId(datasetId)
+        && isAdmin()
+        && isValidCampusDataset(incoming())
+        && incoming().uploadedByUid == request.auth.uid
+        && incoming().createdAt == request.time
+        && incoming().updatedAt == request.time;
+      allow update: if isValidId(datasetId)
+        && isAdmin()
+        && isValidCampusDataset(incoming())
+        && incoming().uploadedByUid == existing().uploadedByUid
+        && incoming().createdAt == existing().createdAt
+        && incoming().updatedAt == request.time
+        && incoming().diff(existing()).affectedKeys().hasOnly([
+          'title', 'regNo', 'program', 'branch', 'semester', 'code', 'category',
+          'dateLabel', 'roomOrVenue', 'amountLabel', 'statusLabel', 'details',
+          'publicationStatus', 'updatedAt'
+        ]);
+      allow delete: if isValidId(datasetId) && isAdmin();
     }
 
     match /sharedStudentProfiles/{regNo} {
@@ -192,7 +599,8 @@ service cloud.firestore {
     }
 
     match /users/{userId} {
-      allow get: if isValidId(userId) && isOwner(userId);
+      allow get: if isValidId(userId) && (isOwner(userId) || isAdmin());
+      allow list: if isAdmin();
       allow create: if isValidId(userId)
         && isVerifiedOwner(userId)
         && isValidUserProfile(incoming(), userId)
@@ -299,6 +707,27 @@ service cloud.firestore {
           && incoming().updatedAt == request.time
           && incoming().diff(existing()).affectedKeys().hasOnly(['unread', 'updatedAt']);
         allow delete: if isValidId(userId) && isValidId(notifId) && isVerifiedOwner(userId) && parentUserExists(userId);
+      }
+
+      match /bookmarks/{paperId} {
+        allow get: if isValidId(userId) && isValidId(paperId) && isOwner(userId) && parentUserExists(userId);
+        allow list: if isOwner(userId) && resource.data.ownerId == request.auth.uid;
+        allow create: if isValidId(userId) && isValidId(paperId)
+          && isVerifiedOwner(userId)
+          && parentUserExists(userId)
+          && isValidBookmark(incoming(), userId, paperId)
+          && incoming().createdAt == request.time
+          && incoming().updatedAt == request.time;
+        allow update: if isValidId(userId) && isValidId(paperId)
+          && isVerifiedOwner(userId)
+          && parentUserExists(userId)
+          && isValidBookmark(incoming(), userId, paperId)
+          && incoming().ownerId == existing().ownerId
+          && incoming().paperId == existing().paperId
+          && incoming().createdAt == existing().createdAt
+          && incoming().updatedAt == request.time
+          && incoming().diff(existing()).affectedKeys().hasOnly(['paperTitle', 'subjectCode', 'subjectName', 'examType', 'examYear', 'updatedAt']);
+        allow delete: if isValidId(userId) && isValidId(paperId) && isVerifiedOwner(userId) && parentUserExists(userId);
       }
     }
   }

@@ -1,38 +1,49 @@
-# KLU Buddy – KL University Student Hub
+# KLU Buddy (KLEF Study Hub) – KL University Student Portal
 
-**Your Campus. Your Classes. Your Community.**
+**Your Campus. Your Classes. Your Study Hub.**
 
-KLU Buddy is a mobile-first Progressive Web App (PWA) built for KL University Y26 students, featuring dynamic Cluster-to-Section timetable generation, high-contrast class timings and room badges, subject attendance tracking, academic calendars, faculty lookup, and classmate schedule comparison with offline support.
+KLU Buddy is a mobile-first Progressive Web App (PWA) and full-stack portal for KL University (KLEF) Y26 students, featuring the **KLEF Study Hub (PYQ Management & Study Materials)**, **Admin PYQ & Bulk Import Console** with server-side Gemini OCR, dynamic Cluster-to-Section timetables, high-contrast room & timing badges, attendance tracking, campus services, and offline PWA support.
 
 ---
 
-## Implemented Features
+## Key Modules
 
-### Authentication & Student Profile
-- **Student ID Login**: Instant login against verified Y26 student records (`public/data/students.json`) with optional Google Sign-In linking via Firebase Authentication.
-- **Automatic Profile Hydration**: Automatically displays Student Name, Registration Number, Branch, Program (`Regular` / `Honors`), Cluster (`S1–S8`, `S9–S16`, etc.), and Section.
+### 1. KLEF Study Hub (Student PYQ & Materials Portal)
+- **Hierarchical PYQ Browser**: `KLEF → Academic Year → Program → Branch → Semester → Subject → Subject Code → Exam Type → Exam Year`
+- **Search & Question Bank**: Search published question papers and verified extracted questions across sections, MCQ options, equations, and marks.
+- **Integrated PDF.js & Image Viewer**: Zoom, page navigation, in-PDF text search, fullscreen reading, downloads, bookmarks, and issue reporting.
+- **Unit Notes & Model Papers**: Downloadable subject notes, formula sheets, syllabus docs, and model papers.
 
-### Dynamic Cluster → Section Timetable
-- **Hierarchical Selection**: Select a Cluster first, then pick any Section belonging to that Cluster across all 81 uploaded sections (`public/data/sections.json`).
-- **Automatic Weekly Generation**: Automatically loads Monday–Saturday classes (`public/data/timetables.json`), faculty assignments, Theory vs Practical/Lab filters, Break Time, and Free Periods without manual entry or duplicate classes.
-- **High-Contrast Timings & Room Badges**: Every class card across Daily Timetable, Weekly Timetable, Today's Classes, and Friend Timetables prominently shows the full `Start – End` time (`16–17px` bold) and a highlighted `ROOM:` badge (`16–18px` bold) without truncation.
-- **Live Class Indicators**: Highlights `Now`, `Up Next`, and `Done` periods in real time.
+### 2. Admin PYQ & Data Import Console (RBAC-Protected)
+- **Single / Multi PDF, JPG/PNG, Drag-and-Drop & Bulk ZIP Upload**: SHA-256 duplicate file detection, progress bar, and Firebase Storage persistence.
+- **Server-Side OCR & Question Extraction (`POST /api/pyq/ocr`)**: Extracts subject name/code, exam type/year, sections, marks, equations, and OCR confidence without inventing missing fields.
+- **Verification & Publishing**: Review OCR metadata, edit questions, publish/unpublish/archive/delete papers, resolve student reports, and track audit logs.
+- **CSV / XLSX Bulk Import Center**: Map columns, inspect validation previews, commit campus datasets (`subjects`, `fees`, `exams`, `seating`, `circulars`), or roll back import jobs.
 
-### Attendance, Friends & Campus Directory
-- **Attendance Tracking**: Overall attendance ring, subject-wise logs, detention/target calculator, and friends attendance comparison.
-- **Friends & Classmates**: Search Y26 students, add friends, compare matching class slots, and inspect shared friend timetables, courses, and attendance respecting privacy permissions.
-- **Offline PWA Support**: Pre-caches the app shell and student/section/timetable JSON datasets for full offline access after login, paired with a globally fixed mobile bottom navigation bar with safe-area support.
+### 3. Dynamic Cluster → Section Timetable & Student Hub
+- **Automated Mon–Sat Timetable**: Select Cluster and Section dynamically to load courses, faculty, and timings with live `Now`, `Up Next`, and `Done` highlights.
+- **High-Contrast Timings & Room Badges**: Every class card displays bold `16–18px` time ranges and high-contrast `ROOM:` badges without truncation.
+- **Campus Services & Offline PWA**: Fees ledger hub, Assessment Hub (Admit Card / Exam Form / Report Card / Seating Plan + Official Exam Dates), Student Request Services, Classmates & Friends comparison, and Workbox offline caching.
 
 ---
 
 ## Tech Stack
-- **Frontend**: React 19, TypeScript, Vite, Tailwind CSS v4, Lucide Icons
-- **Offline / PWA**: `vite-plugin-pwa` (Workbox) + IndexedDB + `localStorage`
-- **Backend / Sync**: Firebase Authentication & Cloud Firestore (`firestore.rules`)
+- **Frontend**: React 19, TypeScript, Vite, Tailwind CSS v4, PDF.js (`pdfjs-dist`), XLSX, JSZip
+- **Backend**: Express (`server.ts`) + `@google/genai` server-side OCR proxy (`/api/pyq/ocr`)
+- **Database, Auth & Storage**: Firebase Auth, Cloud Firestore (`firestore.rules`), Firebase Storage (`storage.rules`)
 
-## Local Development & Build
+---
+
+## Setup & Deployment
+
+1. **Environment Variables** (see `.env.example`):
+   - `GEMINI_API_KEY` (server-side Gemini OCR extraction in `/api/pyq/ocr`)
+2. **Firebase Rules**:
+   - Firestore rules are defined in `firestore.rules` and Storage rules in `storage.rules`. See `docs/FIREBASE_SETUP.md`.
+3. **Run Locally / Production**:
 ```bash
 npm install
-npm run dev
-npm run build
+npm run dev     # runs tsx server.ts on port 3000 with Vite middleware
+npm run build   # builds client bundle into dist/
+npm start       # runs node server.ts in production
 ```

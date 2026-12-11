@@ -10,7 +10,6 @@ export type ScreenName =
   | 'my-details'
   | 'section-picker'
   | 'privacy-permissions'
-  | 'all-pages'
   // 11-17: Subjects, Curriculum & Materials
   | 'subjects'
   | 'subject-detail'
@@ -39,10 +38,31 @@ export type ScreenName =
   | 'exam-schedule'
   | 'holidays-calendar'
   | 'notifications'
-  // 34-36: Classmates, Token Directory & Settings
+  // 34-36: Classmates & Settings
   | 'friends'
   | 'classmate-profile'
-  | 'help-support';
+  | 'help-support'
+  // 37-44: KLEF Study Hub (Student PYQ & Materials)
+  | 'study-hub'
+  | 'pyq-categories'
+  | 'pyq-subject'
+  | 'pyq-exam'
+  | 'pyq-viewer'
+  | 'pyq-search'
+  | 'pyq-bookmarks'
+  | 'study-materials'
+  // 45-51: KLEF Admin Console & PYQ Management
+  | 'admin-dashboard'
+  | 'admin-upload'
+  | 'admin-ocr-review'
+  | 'admin-question-review'
+  | 'admin-pyq-manage'
+  | 'admin-subjects'
+  | 'admin-data-import'
+  // 52-54: Campus Services (Fees, Assessment Hub, Student Requests)
+  | 'fees-hub'
+  | 'assessment-hub'
+  | 'student-services';
 
 export type DayOfWeek = 'Mon' | 'Tue' | 'Wed' | 'Thu' | 'Fri' | 'Sat';
 export type ProgramType = 'Regular' | 'Honors';
@@ -261,4 +281,209 @@ export interface NotificationItem {
   unread: boolean;
   detail?: string;
   termName?: string;
+}
+
+// --- KLEF Study Hub & PYQ Management Types ---
+
+export type ExamType =
+  | 'Mid-Semester'
+  | 'End-Semester'
+  | 'Supplementary'
+  | 'Special Examination'
+  | 'Other'
+  | '';
+
+export type PyqWorkflowStatus =
+  | 'uploaded'
+  | 'ocr_processing'
+  | 'metadata_review'
+  | 'question_review'
+  | 'approved'
+  | 'published'
+  | 'archived';
+
+export interface PyqPaper {
+  id: string;
+  universityName: 'KLEF';
+  academicYear: string;
+  program: string;
+  branch: string;
+  applicableBranches: string[];
+  semester: string;
+  subjectName: string;
+  subjectCode: string;
+  examType: ExamType;
+  examYear: string;
+  examDate: string;
+  maximumMarks: number | null;
+  duration: string;
+  paperTitle: string;
+  fileUrl: string;
+  storagePath: string;
+  fileName: string;
+  fileType: 'pdf' | 'image';
+  fileSizeBytes: number;
+  fileHash: string;
+  extractedText: string;
+  ocrConfidence: number | null;
+  uncertainSpans: string[];
+  ocrStatus: 'pending' | 'processing' | 'completed' | 'failed';
+  workflowStatus: PyqWorkflowStatus;
+  approvalStatus: 'pending' | 'approved' | 'rejected';
+  publicationStatus: 'draft' | 'published' | 'unpublished' | 'archived';
+  uploadedByUid: string;
+  uploadedByEmail: string;
+  createdAt?: string;
+  updatedAt?: string;
+}
+
+export interface PyqQuestion {
+  id: string;
+  paperId: string;
+  paperTitle: string;
+  universityName: 'KLEF';
+  subjectName: string;
+  subjectCode: string;
+  program: string;
+  branch: string;
+  semester: string;
+  academicYear: string;
+  examType: string;
+  examYear: string;
+  section: string;
+  questionNumber: string;
+  questionText: string;
+  options: string[];
+  marks: number | null;
+  equationsOrDiagramNotes: string;
+  isUncertain: boolean;
+  ocrConfidence: number | null;
+  verificationStatus: 'pending' | 'verified' | 'rejected';
+  publicationStatus: 'draft' | 'published' | 'archived';
+  sortOrder: number;
+  createdAt?: string;
+  updatedAt?: string;
+}
+
+export interface StudyMaterial {
+  id: string;
+  universityName: 'KLEF';
+  title: string;
+  unitLabel: string;
+  subjectCode: string;
+  subjectName: string;
+  program: string;
+  branch: string;
+  semester: string;
+  academicYear: string;
+  materialType: 'Notes' | 'Important Questions' | 'Model Paper' | 'Formula Sheet' | 'Syllabus';
+  fileUrl: string;
+  storagePath: string;
+  fileName: string;
+  fileType: 'pdf' | 'image';
+  fileSizeBytes: number;
+  publicationStatus: 'draft' | 'published' | 'archived';
+  uploadedByUid: string;
+  createdAt?: string;
+  updatedAt?: string;
+}
+
+export interface BookmarkRecord {
+  id: string;
+  ownerId: string;
+  paperId: string;
+  paperTitle: string;
+  subjectCode: string;
+  subjectName: string;
+  examType: string;
+  examYear: string;
+  createdAt?: string;
+}
+
+export interface PyqReport {
+  id: string;
+  paperId: string;
+  paperTitle: string;
+  reporterUid: string;
+  reporterRegNo: string;
+  reason: 'wrong_subject' | 'unreadable_scan' | 'wrong_exam_year' | 'duplicate' | 'other';
+  details: string;
+  status: 'open' | 'resolved' | 'dismissed';
+  createdAt?: string;
+}
+
+export interface UploadJob {
+  id: string;
+  jobType: 'pyq_single' | 'pyq_batch' | 'pyq_zip' | 'data_import';
+  datasetType: string;
+  fileName: string;
+  totalItems: number;
+  processedItems: number;
+  errorCount: number;
+  status: 'pending' | 'processing' | 'completed' | 'failed' | 'rolled_back';
+  summary: string;
+  createdByUid: string;
+  createdAt?: string;
+}
+
+export interface AuditLogEntry {
+  id: string;
+  actorUid: string;
+  actorEmail: string;
+  action: string;
+  targetType: string;
+  targetId: string;
+  details: string;
+  createdAt?: string;
+}
+
+export interface CampusDatasetRecord {
+  id: string;
+  datasetType: 'subjects' | 'fees' | 'exams' | 'seating' | 'circulars';
+  title: string;
+  regNo: string;
+  program: string;
+  branch: string;
+  semester: string;
+  code: string;
+  category: string;
+  dateLabel: string;
+  roomOrVenue: string;
+  amountLabel: string;
+  statusLabel: string;
+  details: string;
+  importJobId: string;
+  publicationStatus: 'draft' | 'published' | 'archived';
+  uploadedByUid: string;
+  createdAt?: string;
+}
+
+export interface OcrExtractedQuestion {
+  section: string;
+  questionNumber: string;
+  questionText: string;
+  options: string[];
+  marks: number | null;
+  equationsOrDiagramNotes: string;
+  isUncertain: boolean;
+  confidence: number;
+}
+
+export interface OcrExtractionResult {
+  subjectName: string;
+  subjectCode: string;
+  program: string;
+  branch: string;
+  semester: string;
+  academicYear: string;
+  examType: ExamType;
+  examYear: string;
+  examDate: string;
+  maximumMarks: number | null;
+  duration: string;
+  paperTitle: string;
+  extractedText: string;
+  overallConfidence: number;
+  uncertainSpans: string[];
+  questions: OcrExtractedQuestion[];
 }

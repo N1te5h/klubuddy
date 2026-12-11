@@ -1,0 +1,44 @@
+rules_version = '2';
+service firebase.storage {
+  match /b/{bucket}/o {
+    function isSignedIn() {
+      return request.auth != null;
+    }
+
+    function isVerified() {
+      return isSignedIn() && request.auth.token.email_verified == true;
+    }
+
+    function isSuperAdmin() {
+      return isVerified() && request.auth.token.email == 'localbuildhelp@gmail.com';
+    }
+
+    function isValidUploadSize() {
+      return request.resource != null && request.resource.size <= 25 * 1024 * 1024;
+    }
+
+    function isAllowedStudyFile() {
+      return request.resource != null && (
+        request.resource.contentType == 'application/pdf'
+        || request.resource.contentType == 'image/jpeg'
+        || request.resource.contentType == 'image/png'
+      );
+    }
+
+    // Published PYQ papers & study materials are readable by students; uploads restricted to verified admin
+    match /pyqs/{allPaths=**} {
+      allow read: if true;
+      allow write: if isSuperAdmin() && isValidUploadSize() && isAllowedStudyFile();
+    }
+
+    match /study-materials/{allPaths=**} {
+      allow read: if true;
+      allow write: if isSuperAdmin() && isValidUploadSize() && isAllowedStudyFile();
+    }
+
+    match /user-docs/{uid}/{allPaths=**} {
+      allow read: if isSignedIn() && request.auth.uid == uid;
+      allow write: if isVerified() && request.auth.uid == uid && isValidUploadSize() && isAllowedStudyFile();
+    }
+  }
+}

@@ -22,7 +22,32 @@ const NAV_ITEMS: {
   label: string;
   icon: typeof Home | typeof NavBarsIcon;
 }[] = [
-  { id: 'home', match: ['home', 'all-pages'], label: 'Home', icon: Home },
+  {
+    id: 'home',
+    match: [
+      'home',
+      'study-hub',
+      'pyq-categories',
+      'pyq-subject',
+      'pyq-exam',
+      'pyq-viewer',
+      'pyq-search',
+      'pyq-bookmarks',
+      'study-materials',
+      'fees-hub',
+      'assessment-hub',
+      'student-services',
+      'admin-dashboard',
+      'admin-upload',
+      'admin-ocr-review',
+      'admin-question-review',
+      'admin-pyq-manage',
+      'admin-subjects',
+      'admin-data-import',
+    ],
+    label: 'Home',
+    icon: Home,
+  },
   {
     id: 'timetable',
     match: ['timetable', 'timetable-week', 'section-timetable', 'free-slots'],
@@ -53,7 +78,7 @@ export function BottomNav({ activeScreen, onNavigate }: BottomNavProps) {
   return (
     <nav
       aria-label="Primary Navigation"
-      className="lg:hidden fixed bottom-0 left-0 right-0 z-40 w-full bg-white/95 backdrop-blur-md border-t border-black/[0.08] shadow-[0_-6px_24px_rgba(0,0,0,0.07)] px-2 pt-1.5 pb-[max(0.5rem,env(safe-area-inset-bottom))]"
+      className="lg:hidden fixed bottom-0 left-0 right-0 z-40 w-full bg-white/95 backdrop-blur-md border-t border-[#236CA9]/12 shadow-[0_-6px_24px_rgba(35,108,169,0.08)] px-2 pt-1.5 pb-[max(0.5rem,env(safe-area-inset-bottom))]"
     >
       <div className="grid grid-cols-5 items-center gap-1 max-w-[640px] mx-auto">
         {NAV_ITEMS.map(({ id, match, label, icon: Icon }) => {
@@ -65,8 +90,8 @@ export function BottomNav({ activeScreen, onNavigate }: BottomNavProps) {
               onClick={() => onNavigate(id)}
               className={`min-h-[48px] flex flex-col items-center justify-center rounded-2xl py-1 px-1 transition-all duration-150 ${
                 isActive
-                  ? 'bg-[#FDECEF] text-[#E51926]'
-                  : 'text-[#6B7280] hover:text-[#1A1A1E] active:bg-black/[0.03]'
+                  ? 'bg-[#EAF5FF] text-[#236CA9]'
+                  : 'text-[#778391] hover:text-[#202A35] active:bg-[#EAF5FF]/50'
               }`}
             >
               <Icon
@@ -80,7 +105,7 @@ export function BottomNav({ activeScreen, onNavigate }: BottomNavProps) {
               />
               <span
                 className={`text-[10.5px] leading-tight mt-0.5 whitespace-nowrap ${
-                  isActive ? 'font-bold text-[#C40D1B]' : 'font-medium text-[#4B5563]'
+                  isActive ? 'font-bold text-[#236CA9]' : 'font-medium text-[#5E6D7E]'
                 }`}
               >
                 {label}

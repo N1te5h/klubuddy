@@ -35,7 +35,7 @@ export function TokenVerifyScreen({
   );
 
   return (
-    <div className="flex-1 bg-[#FAF9FA] pb-6 lg:pb-8">
+    <div className="flex-1 bg-[#F5F7FA] pb-6 lg:pb-8">
       <PageHeader
         title="Token & ID Lookup"
         subtitle={`${kluDb.students.length.toLocaleString()} Y26 Trimester-02 registrations`}
@@ -51,7 +51,7 @@ export function TokenVerifyScreen({
               value={queryText}
               onChange={(e) => setQueryText(e.target.value)}
               placeholder="Search by Name, Reg.No. (2600...), or Token #"
-              className="w-full h-11 rounded-xl bg-[#F5F4F6] pl-10 pr-3.5 text-[13.5px] text-[#1A1A1E] outline-none focus:ring-2 focus:ring-[#C40D1B]/20"
+              className="w-full h-11 rounded-xl bg-[#EFF4F9] pl-10 pr-3.5 text-[13.5px] text-[#202A35] outline-none focus:ring-2 focus:ring-[#236CA9]/20"
             />
           </div>
 
@@ -63,8 +63,8 @@ export function TokenVerifyScreen({
                 onClick={() => setProgramFilter(p)}
                 className={`h-8 px-3.5 rounded-full text-[12px] font-semibold transition-colors ${
                   programFilter === p
-                    ? 'bg-[#C40D1B] text-white'
-                    : 'bg-[#FAF9FA] text-[#4B5563] border border-black/[0.06]'
+                    ? 'bg-[#236CA9] text-white'
+                    : 'bg-[#F5F7FA] text-[#4B5563] border border-black/[0.06]'
                 }`}
               >
                 {p}
@@ -75,7 +75,7 @@ export function TokenVerifyScreen({
               aria-label="Filter by branch"
               value={branchFilter}
               onChange={(e) => setBranchFilter(e.target.value)}
-              className="h-8 px-3 rounded-full bg-[#FAF9FA] border border-black/[0.06] text-[12px] font-semibold text-[#1A1A1E] outline-none"
+              className="h-8 px-3 rounded-full bg-[#F5F7FA] border border-black/[0.06] text-[12px] font-semibold text-[#202A35] outline-none"
             >
               {BRANCH_OPTIONS.map((b) => (
                 <option key={b} value={b}>
@@ -104,14 +104,14 @@ export function TokenVerifyScreen({
               >
                 <div className="flex items-start justify-between gap-2">
                   <div className="min-w-0">
-                    <p className="font-display text-[13.5px] font-bold text-[#1A1A1E] truncate">
+                    <p className="font-display text-[13.5px] font-bold text-[#202A35] truncate">
                       {st.name}
                     </p>
                     <p className="text-[12px] text-[#4B5563] tabular-nums mt-0.5">
                       {st.regNo} · {st.branch} ({st.program})
                     </p>
                   </div>
-                  <span className="px-2.5 py-1 rounded-xl bg-[#FDECEF] text-[#C40D1B] text-[11.5px] font-bold tabular-nums shrink-0">
+                  <span className="px-2.5 py-1 rounded-xl bg-[#EAF5FF] text-[#236CA9] text-[11.5px] font-bold tabular-nums shrink-0">
                     Token #{st.tokenNumber ?? 'N/A'}
                   </span>
                 </div>
@@ -120,7 +120,7 @@ export function TokenVerifyScreen({
                   <button
                     type="button"
                     onClick={() => onSelectForLogin(st.regNo)}
-                    className="w-full h-9 rounded-xl bg-[#C40D1B] text-white text-[12.5px] font-semibold flex items-center justify-center gap-1.5 active:scale-[0.98]"
+                    className="w-full h-9 rounded-xl bg-[#236CA9] text-white text-[12.5px] font-semibold flex items-center justify-center gap-1.5 active:scale-[0.98]"
                   >
                     <CheckCircle2 className="w-3.5 h-3.5" />
                     <span>Sign In with This ID</span>
@@ -129,7 +129,7 @@ export function TokenVerifyScreen({
                   <button
                     type="button"
                     onClick={() => onOpenClassmate(st)}
-                    className="w-full h-9 rounded-xl bg-[#FAF9FA] hover:bg-[#FDECEF] text-[#C40D1B] text-[12.5px] font-semibold flex items-center justify-center gap-1.5 transition-colors"
+                    className="w-full h-9 rounded-xl bg-[#F5F7FA] hover:bg-[#EAF5FF] text-[#236CA9] text-[12.5px] font-semibold flex items-center justify-center gap-1.5 transition-colors"
                   >
                     <span>View Classmate</span>
                     <ArrowRight className="w-3.5 h-3.5" />

@@ -29,17 +29,7 @@
         "createdAt": { "type": "string", "format": "date-time" },
         "updatedAt": { "type": "string", "format": "date-time" }
       },
-      "required": [
-        "uid",
-        "name",
-        "regNo",
-        "branch",
-        "program",
-        "yearBatch",
-        "erpConnected",
-        "createdAt",
-        "updatedAt"
-      ]
+      "required": ["uid", "name", "regNo", "branch", "program", "yearBatch", "erpConnected", "createdAt", "updatedAt"]
     },
     "SharedStudentProfile": {
       "title": "SharedStudentProfile",
@@ -138,6 +128,212 @@
         "updatedAt": { "type": "string", "format": "date-time" }
       },
       "required": ["ownerId", "title", "subtitle", "category", "timeLabel", "unread", "createdAt", "updatedAt"]
+    },
+    "AdminUser": {
+      "title": "AdminUser",
+      "description": "Verified KLEF Study Hub administrator account.",
+      "type": "object",
+      "properties": {
+        "uid": { "type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "email": { "type": "string", "format": "email", "maxLength": 140 },
+        "displayName": { "type": "string", "maxLength": 120 },
+        "role": { "type": "string", "enum": ["super_admin", "academic_admin", "pyq_moderator"] },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["uid", "email", "role", "createdAt", "updatedAt"]
+    },
+    "PyqPaper": {
+      "title": "PyqPaper",
+      "description": "Previous Year Question Paper metadata, OCR status, and verification state.",
+      "type": "object",
+      "properties": {
+        "universityName": { "type": "string", "enum": ["KLEF"] },
+        "academicYear": { "type": "string", "maxLength": 32 },
+        "program": { "type": "string", "maxLength": 64 },
+        "branch": { "type": "string", "maxLength": 64 },
+        "applicableBranches": { "type": "array", "items": { "type": "string" } },
+        "semester": { "type": "string", "maxLength": 32 },
+        "subjectName": { "type": "string", "maxLength": 140 },
+        "subjectCode": { "type": "string", "maxLength": 32 },
+        "examType": { "type": "string", "enum": ["Mid-Semester", "End-Semester", "Supplementary", "Special Examination", "Other", ""] },
+        "examYear": { "type": "string", "maxLength": 16 },
+        "examDate": { "type": "string", "maxLength": 32 },
+        "maximumMarks": { "type": ["number", "null"] },
+        "duration": { "type": "string", "maxLength": 40 },
+        "paperTitle": { "type": "string", "minLength": 1, "maxLength": 180 },
+        "fileUrl": { "type": "string", "maxLength": 1200 },
+        "storagePath": { "type": "string", "maxLength": 512 },
+        "fileName": { "type": "string", "minLength": 1, "maxLength": 200 },
+        "fileType": { "type": "string", "enum": ["pdf", "image"] },
+        "fileSizeBytes": { "type": "number" },
+        "fileHash": { "type": "string", "minLength": 8, "maxLength": 128 },
+        "extractedText": { "type": "string", "maxLength": 120000 },
+        "ocrConfidence": { "type": ["number", "null"] },
+        "uncertainSpans": { "type": "array", "items": { "type": "string" } },
+        "ocrStatus": { "type": "string", "enum": ["pending", "processing", "completed", "failed"] },
+        "workflowStatus": { "type": "string", "enum": ["uploaded", "ocr_processing", "metadata_review", "question_review", "approved", "published", "archived"] },
+        "approvalStatus": { "type": "string", "enum": ["pending", "approved", "rejected"] },
+        "publicationStatus": { "type": "string", "enum": ["draft", "published", "unpublished", "archived"] },
+        "uploadedByUid": { "type": "string", "minLength": 1, "maxLength": 128 },
+        "uploadedByEmail": { "type": "string", "maxLength": 140 },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["universityName", "paperTitle", "fileName", "fileType", "fileHash", "ocrStatus", "workflowStatus", "approvalStatus", "publicationStatus", "uploadedByUid", "createdAt", "updatedAt"]
+    },
+    "PyqQuestion": {
+      "title": "PyqQuestion",
+      "description": "Structured question extracted from a KLEF PYQ paper.",
+      "type": "object",
+      "properties": {
+        "paperId": { "type": "string", "minLength": 1, "maxLength": 128 },
+        "paperTitle": { "type": "string", "maxLength": 180 },
+        "universityName": { "type": "string", "enum": ["KLEF"] },
+        "subjectName": { "type": "string", "maxLength": 140 },
+        "subjectCode": { "type": "string", "maxLength": 32 },
+        "program": { "type": "string", "maxLength": 64 },
+        "branch": { "type": "string", "maxLength": 64 },
+        "semester": { "type": "string", "maxLength": 32 },
+        "academicYear": { "type": "string", "maxLength": 32 },
+        "examType": { "type": "string", "maxLength": 40 },
+        "examYear": { "type": "string", "maxLength": 16 },
+        "section": { "type": "string", "maxLength": 40 },
+        "questionNumber": { "type": "string", "maxLength": 24 },
+        "questionText": { "type": "string", "minLength": 1, "maxLength": 6000 },
+        "options": { "type": "array", "items": { "type": "string" } },
+        "marks": { "type": ["number", "null"] },
+        "equationsOrDiagramNotes": { "type": "string", "maxLength": 1000 },
+        "isUncertain": { "type": "boolean" },
+        "ocrConfidence": { "type": ["number", "null"] },
+        "verificationStatus": { "type": "string", "enum": ["pending", "verified", "rejected"] },
+        "publicationStatus": { "type": "string", "enum": ["draft", "published", "archived"] },
+        "sortOrder": { "type": "number" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["paperId", "universityName", "questionText", "isUncertain", "verificationStatus", "publicationStatus", "sortOrder", "createdAt", "updatedAt"]
+    },
+    "StudyMaterial": {
+      "title": "StudyMaterial",
+      "description": "Unit-wise study notes, formula sheets, and model papers uploaded by admins.",
+      "type": "object",
+      "properties": {
+        "universityName": { "type": "string", "enum": ["KLEF"] },
+        "title": { "type": "string", "minLength": 1, "maxLength": 180 },
+        "unitLabel": { "type": "string", "maxLength": 64 },
+        "subjectCode": { "type": "string", "maxLength": 32 },
+        "subjectName": { "type": "string", "maxLength": 140 },
+        "program": { "type": "string", "maxLength": 64 },
+        "branch": { "type": "string", "maxLength": 64 },
+        "semester": { "type": "string", "maxLength": 32 },
+        "academicYear": { "type": "string", "maxLength": 32 },
+        "materialType": { "type": "string", "enum": ["Notes", "Important Questions", "Model Paper", "Formula Sheet", "Syllabus"] },
+        "fileUrl": { "type": "string", "maxLength": 1200 },
+        "storagePath": { "type": "string", "maxLength": 512 },
+        "fileName": { "type": "string", "minLength": 1, "maxLength": 200 },
+        "fileType": { "type": "string", "enum": ["pdf", "image"] },
+        "fileSizeBytes": { "type": "number" },
+        "publicationStatus": { "type": "string", "enum": ["draft", "published", "archived"] },
+        "uploadedByUid": { "type": "string", "minLength": 1, "maxLength": 128 },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["universityName", "title", "materialType", "fileName", "fileType", "publicationStatus", "uploadedByUid", "createdAt", "updatedAt"]
+    },
+    "BookmarkRecord": {
+      "title": "BookmarkRecord",
+      "description": "Student saved PYQ paper bookmark.",
+      "type": "object",
+      "properties": {
+        "ownerId": { "type": "string", "minLength": 1, "maxLength": 128 },
+        "paperId": { "type": "string", "minLength": 1, "maxLength": 128 },
+        "paperTitle": { "type": "string", "maxLength": 180 },
+        "subjectCode": { "type": "string", "maxLength": 32 },
+        "subjectName": { "type": "string", "maxLength": 140 },
+        "examType": { "type": "string", "maxLength": 40 },
+        "examYear": { "type": "string", "maxLength": 16 },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["ownerId", "paperId", "paperTitle", "createdAt", "updatedAt"]
+    },
+    "PyqReport": {
+      "title": "PyqReport",
+      "description": "Student-submitted report for an incorrect, unreadable, or duplicate paper.",
+      "type": "object",
+      "properties": {
+        "paperId": { "type": "string", "minLength": 1, "maxLength": 128 },
+        "paperTitle": { "type": "string", "maxLength": 180 },
+        "reporterUid": { "type": "string", "minLength": 1, "maxLength": 128 },
+        "reporterRegNo": { "type": "string", "maxLength": 24 },
+        "reason": { "type": "string", "enum": ["wrong_subject", "unreadable_scan", "wrong_exam_year", "duplicate", "other"] },
+        "details": { "type": "string", "minLength": 1, "maxLength": 1000 },
+        "status": { "type": "string", "enum": ["open", "resolved", "dismissed"] },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["paperId", "reporterUid", "reason", "details", "status", "createdAt", "updatedAt"]
+    },
+    "UploadJob": {
+      "title": "UploadJob",
+      "description": "Admin batch/ZIP/CSV/XLSX upload and import job log.",
+      "type": "object",
+      "properties": {
+        "jobType": { "type": "string", "enum": ["pyq_single", "pyq_batch", "pyq_zip", "data_import"] },
+        "datasetType": { "type": "string", "maxLength": 40 },
+        "fileName": { "type": "string", "maxLength": 200 },
+        "totalItems": { "type": "number" },
+        "processedItems": { "type": "number" },
+        "errorCount": { "type": "number" },
+        "status": { "type": "string", "enum": ["pending", "processing", "completed", "failed", "rolled_back"] },
+        "summary": { "type": "string", "maxLength": 1000 },
+        "createdByUid": { "type": "string", "minLength": 1, "maxLength": 128 },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["jobType", "fileName", "totalItems", "processedItems", "errorCount", "status", "createdByUid", "createdAt", "updatedAt"]
+    },
+    "AuditLog": {
+      "title": "AuditLog",
+      "description": "Immutable admin action audit trail.",
+      "type": "object",
+      "properties": {
+        "actorUid": { "type": "string", "minLength": 1, "maxLength": 128 },
+        "actorEmail": { "type": "string", "maxLength": 140 },
+        "action": { "type": "string", "minLength": 2, "maxLength": 80 },
+        "targetType": { "type": "string", "maxLength": 40 },
+        "targetId": { "type": "string", "maxLength": 128 },
+        "details": { "type": "string", "maxLength": 600 },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["actorUid", "action", "targetType", "createdAt"]
+    },
+    "CampusDatasetRecord": {
+      "title": "CampusDatasetRecord",
+      "description": "Verified admin-imported KLEF campus records (fees, exams, seating, subjects, circulars).",
+      "type": "object",
+      "properties": {
+        "datasetType": { "type": "string", "enum": ["subjects", "fees", "exams", "seating", "circulars"] },
+        "title": { "type": "string", "minLength": 1, "maxLength": 180 },
+        "regNo": { "type": "string", "maxLength": 24 },
+        "program": { "type": "string", "maxLength": 64 },
+        "branch": { "type": "string", "maxLength": 64 },
+        "semester": { "type": "string", "maxLength": 32 },
+        "code": { "type": "string", "maxLength": 32 },
+        "category": { "type": "string", "maxLength": 64 },
+        "dateLabel": { "type": "string", "maxLength": 48 },
+        "roomOrVenue": { "type": "string", "maxLength": 64 },
+        "amountLabel": { "type": "string", "maxLength": 48 },
+        "statusLabel": { "type": "string", "maxLength": 48 },
+        "details": { "type": "string", "maxLength": 2000 },
+        "importJobId": { "type": "string", "maxLength": 128 },
+        "publicationStatus": { "type": "string", "enum": ["draft", "published", "archived"] },
+        "uploadedByUid": { "type": "string", "minLength": 1, "maxLength": 128 },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["datasetType", "title", "publicationStatus", "uploadedByUid", "createdAt", "updatedAt"]
     }
   },
   "firestore": {
@@ -164,6 +360,42 @@
     "/users/{userId}/notifications/{notifId}": {
       "schema": { "$ref": "#/entities/NotificationItem" },
       "description": "Student notification read flags."
+    },
+    "/users/{userId}/bookmarks/{paperId}": {
+      "schema": { "$ref": "#/entities/BookmarkRecord" },
+      "description": "Student saved PYQ paper bookmarks."
+    },
+    "/admins/{adminUid}": {
+      "schema": { "$ref": "#/entities/AdminUser" },
+      "description": "Verified KLEF Study Hub admin accounts."
+    },
+    "/pyqPapers/{paperId}": {
+      "schema": { "$ref": "#/entities/PyqPaper" },
+      "description": "KLEF PYQ question papers with OCR & approval status."
+    },
+    "/pyqQuestions/{questionId}": {
+      "schema": { "$ref": "#/entities/PyqQuestion" },
+      "description": "Extracted & verified questions for Searchable Question Bank."
+    },
+    "/studyMaterials/{materialId}": {
+      "schema": { "$ref": "#/entities/StudyMaterial" },
+      "description": "Unit-wise study notes & resources."
+    },
+    "/pyqReports/{reportId}": {
+      "schema": { "$ref": "#/entities/PyqReport" },
+      "description": "Student reports for inaccurate or unreadable PYQs."
+    },
+    "/uploadJobs/{jobId}": {
+      "schema": { "$ref": "#/entities/UploadJob" },
+      "description": "Admin batch upload and import jobs."
+    },
+    "/auditLogs/{logId}": {
+      "schema": { "$ref": "#/entities/AuditLog" },
+      "description": "Admin activity audit logs."
+    },
+    "/campusDatasets/{datasetId}": {
+      "schema": { "$ref": "#/entities/CampusDatasetRecord" },
+      "description": "Admin-imported verified KLEF campus datasets."
     }
   }
 }

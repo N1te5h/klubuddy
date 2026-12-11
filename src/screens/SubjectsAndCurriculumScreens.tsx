@@ -113,10 +113,10 @@ export function SubjectsAndCurriculumScreens({
         : null;
 
     return (
-      <div className="flex-1 bg-[#FAF9FA] pb-6 lg:pb-8">
+      <div className="flex-1 bg-[#F5F7FA] pb-6 lg:pb-8">
         <PageHeader
           variant="wave-brand"
-          brandIcon={<BookOpen className="w-6 h-6 text-[#C40D1B] shrink-0" />}
+          brandIcon={<BookOpen className="w-6 h-6 text-[#236CA9] shrink-0" />}
           title="Class Details"
           subtitle="Complete information about this course"
           onBack={onBack}
@@ -135,7 +135,7 @@ export function SubjectsAndCurriculumScreens({
                   <div className="flex items-start gap-3 min-w-0">
                     <span className="w-1.5 h-12 rounded-full bg-[#F59E0B] shrink-0 mt-0.5" />
                     <div className="min-w-0">
-                      <h2 className="font-display text-[18.5px] font-extrabold text-[#1A1A1E] leading-snug">
+                      <h2 className="font-display text-[18.5px] font-extrabold text-[#202A35] leading-snug">
                         {activeSubject.name}
                       </h2>
                       <p className="text-[12.5px] font-medium text-[#4B5563] mt-0.5 tabular-nums">
@@ -152,28 +152,28 @@ export function SubjectsAndCurriculumScreens({
                 <div className="grid grid-cols-3 gap-2 pt-3 border-t border-black/[0.05] text-[12px]">
                   <div className="min-w-0">
                     <p className="text-[#6B7280] flex items-center gap-1">
-                      <User className="w-3.5 h-3.5 text-[#E51926] shrink-0" />
+                      <User className="w-3.5 h-3.5 text-[#4A9DE3] shrink-0" />
                       <span>Faculty</span>
                     </p>
-                    <p className="font-bold text-[#1A1A1E] truncate mt-0.5">
+                    <p className="font-bold text-[#202A35] truncate mt-0.5">
                       {activeSubject.faculty}
                     </p>
                   </div>
                   <div className="min-w-0 border-l border-black/[0.06] pl-2.5">
                     <p className="text-[#6B7280] flex items-center gap-1">
-                      <MapPin className="w-3.5 h-3.5 text-[#E51926] shrink-0" />
+                      <MapPin className="w-3.5 h-3.5 text-[#4A9DE3] shrink-0" />
                       <span>Room</span>
                     </p>
-                    <p className="font-bold text-[#1A1A1E] truncate mt-0.5">
+                    <p className="font-bold text-[#202A35] truncate mt-0.5">
                       {activeSubject.room || 'Data N/A'}
                     </p>
                   </div>
                   <div className="min-w-0 border-l border-black/[0.06] pl-2.5">
                     <p className="text-[#6B7280] flex items-center gap-1">
-                      <Clock className="w-3.5 h-3.5 text-[#E51926] shrink-0" />
+                      <Clock className="w-3.5 h-3.5 text-[#4A9DE3] shrink-0" />
                       <span>Section</span>
                     </p>
-                    <p className="font-bold text-[#1A1A1E] truncate mt-0.5">
+                    <p className="font-bold text-[#202A35] truncate mt-0.5">
                       {profile.section || 'Not Set'}
                     </p>
                   </div>
@@ -182,19 +182,19 @@ export function SubjectsAndCurriculumScreens({
 
               {/* Course Information Card with pink header strip matching image_6ce6d8c0.png */}
               <div className="bg-white rounded-[24px] shadow-[0_6px_22px_rgba(0,0,0,0.04)] border border-black/[0.03] overflow-hidden">
-                <div className="bg-[#FFF2F4] px-4 py-2.5 flex items-center gap-2">
-                  <FileText className="w-4.5 h-4.5 text-[#C40D1B]" />
-                  <h3 className="font-display text-[15px] font-extrabold text-[#C40D1B]">
+                <div className="bg-[#EAF5FF] px-4 py-2.5 flex items-center gap-2">
+                  <FileText className="w-4.5 h-4.5 text-[#236CA9]" />
+                  <h3 className="font-display text-[15px] font-extrabold text-[#236CA9]">
                     Course Information
                   </h3>
                 </div>
                 <div className="divide-y divide-black/[0.05] text-[13px]">
                   <div className="px-4 py-3 flex items-center justify-between gap-4">
                     <span className="inline-flex items-center gap-2.5 text-[#4B5563]">
-                      <GraduationCap className="w-4 h-4 text-[#E51926]" />
+                      <GraduationCap className="w-4 h-4 text-[#4A9DE3]" />
                       Credits
                     </span>
-                    <span className="font-bold text-[#1A1A1E]">
+                    <span className="font-bold text-[#202A35]">
                       {activeSubject.credits !== null
                         ? activeSubject.credits
                         : 'Data Not Available'}
@@ -202,28 +202,28 @@ export function SubjectsAndCurriculumScreens({
                   </div>
                   <div className="px-4 py-3 flex items-center justify-between gap-4">
                     <span className="inline-flex items-center gap-2.5 text-[#4B5563]">
-                      <Target className="w-4 h-4 text-[#E51926]" />
+                      <Target className="w-4 h-4 text-[#4A9DE3]" />
                       Course Code
                     </span>
-                    <span className="font-bold text-[#C40D1B] tabular-nums">
+                    <span className="font-bold text-[#236CA9] tabular-nums">
                       {activeSubject.code}
                     </span>
                   </div>
                   <div className="px-4 py-3 flex items-center justify-between gap-4">
                     <span className="inline-flex items-center gap-2.5 text-[#4B5563]">
-                      <Layers className="w-4 h-4 text-[#E51926]" />
+                      <Layers className="w-4 h-4 text-[#4A9DE3]" />
                       Department
                     </span>
-                    <span className="font-bold text-[#1A1A1E] text-right">
+                    <span className="font-bold text-[#202A35] text-right">
                       B.Tech {profile.branch} ({profile.program})
                     </span>
                   </div>
                   <div className="px-4 py-3 flex items-center justify-between gap-4">
                     <span className="inline-flex items-center gap-2.5 text-[#4B5563]">
-                      <Calendar className="w-4 h-4 text-[#E51926]" />
+                      <Calendar className="w-4 h-4 text-[#4A9DE3]" />
                       Semester
                     </span>
-                    <span className="font-bold text-[#1A1A1E]">{profile.trimester} (Y26)</span>
+                    <span className="font-bold text-[#202A35]">{profile.trimester} (Y26)</span>
                   </div>
                 </div>
               </div>
@@ -241,10 +241,10 @@ export function SubjectsAndCurriculumScreens({
                     key={label}
                     type="button"
                     onClick={() => onNavigate(target)}
-                    className="rounded-2xl bg-[#FFF4F6] hover:bg-[#FDECEF] border border-[#FDE4E7] py-3 px-1 flex flex-col items-center justify-center text-center gap-1.5 transition-colors"
+                    className="rounded-2xl bg-[#EAF5FF] hover:bg-[#EAF5FF] border border-[#D7ECFF] py-3 px-1 flex flex-col items-center justify-center text-center gap-1.5 transition-colors"
                   >
-                    <Icon className="w-5 h-5 text-[#E51926]" />
-                    <span className="text-[10.5px] font-bold text-[#1A1A1E] leading-tight">
+                    <Icon className="w-5 h-5 text-[#4A9DE3]" />
+                    <span className="text-[10.5px] font-bold text-[#202A35] leading-tight">
                       {label}
                     </span>
                   </button>
@@ -256,12 +256,12 @@ export function SubjectsAndCurriculumScreens({
                 <div className="flex items-center gap-3 min-w-0">
                   <StudentAvatar name={activeSubject.faculty} sizeClass="w-13 h-13" />
                   <div className="min-w-0">
-                    <p className="font-display text-[15px] font-extrabold text-[#1A1A1E] truncate">
+                    <p className="font-display text-[15px] font-extrabold text-[#202A35] truncate">
                       {activeSubject.faculty}
                     </p>
                     <p className="text-[12px] text-[#6B7280] mt-0.5 tabular-nums">
                       Emp ID:{' '}
-                      <strong className="text-[#1A1A1E]">
+                      <strong className="text-[#202A35]">
                         {activeSubject.facultyEmpId || 'Data Not Available'}
                       </strong>
                     </p>
@@ -273,7 +273,7 @@ export function SubjectsAndCurriculumScreens({
                 <button
                   type="button"
                   onClick={() => onNavigate('faculty-directory')}
-                  className="px-3.5 py-2 rounded-full border border-[#C40D1B]/35 text-[#C40D1B] text-[12px] font-bold hover:bg-[#FFF4F6] shrink-0"
+                  className="px-3.5 py-2 rounded-full border border-[#236CA9]/35 text-[#236CA9] text-[12px] font-bold hover:bg-[#EAF5FF] shrink-0"
                 >
                   Faculty Directory
                 </button>
@@ -282,15 +282,15 @@ export function SubjectsAndCurriculumScreens({
               {/* Optional Personal Attendance Self-Tracker */}
               <div className="bg-white rounded-[24px] p-4 shadow-[0_6px_22px_rgba(0,0,0,0.04)] border border-black/[0.03] space-y-3">
                 <div className="flex items-center justify-between">
-                  <h3 className="font-display text-[15px] font-extrabold text-[#C40D1B]">
+                  <h3 className="font-display text-[15px] font-extrabold text-[#236CA9]">
                     Course Attendance Log
                   </h3>
-                  <span className="text-[12px] font-bold text-[#1A1A1E] tabular-nums">
+                  <span className="text-[12px] font-bold text-[#202A35] tabular-nums">
                     {subPct !== null ? `${subPct}% (${activeSubject.presentCount}/${totalSub})` : 'Data Not Available'}
                   </span>
                 </div>
                 <div className="grid grid-cols-2 gap-3">
-                  <div className="rounded-2xl bg-[#FAF9FA] p-3 flex items-center justify-between">
+                  <div className="rounded-2xl bg-[#F5F7FA] p-3 flex items-center justify-between">
                     <span className="text-[12.5px] font-semibold text-[#374151]">Present</span>
                     <div className="flex items-center gap-2">
                       <button
@@ -324,7 +324,7 @@ export function SubjectsAndCurriculumScreens({
                       </button>
                     </div>
                   </div>
-                  <div className="rounded-2xl bg-[#FAF9FA] p-3 flex items-center justify-between">
+                  <div className="rounded-2xl bg-[#F5F7FA] p-3 flex items-center justify-between">
                     <span className="text-[12.5px] font-semibold text-[#374151]">Absent</span>
                     <div className="flex items-center gap-2">
                       <button
@@ -352,7 +352,7 @@ export function SubjectsAndCurriculumScreens({
                             activeSubject.absentCount + 1,
                           )
                         }
-                        className="w-7 h-7 rounded-full bg-[#C40D1B] text-white flex items-center justify-center"
+                        className="w-7 h-7 rounded-full bg-[#236CA9] text-white flex items-center justify-center"
                       >
                         <Plus className="w-3 h-3" />
                       </button>
@@ -363,9 +363,9 @@ export function SubjectsAndCurriculumScreens({
 
               {/* Quick Links Card matching image_6ce6d8c0.png */}
               <div className="bg-white rounded-[24px] shadow-[0_6px_22px_rgba(0,0,0,0.04)] border border-black/[0.03] overflow-hidden">
-                <div className="bg-[#FFF2F4] px-4 py-2.5 flex items-center gap-2">
-                  <FolderOpen className="w-4 h-4 text-[#C40D1B]" />
-                  <h3 className="font-display text-[15px] font-extrabold text-[#C40D1B]">
+                <div className="bg-[#EAF5FF] px-4 py-2.5 flex items-center gap-2">
+                  <FolderOpen className="w-4 h-4 text-[#236CA9]" />
+                  <h3 className="font-display text-[15px] font-extrabold text-[#236CA9]">
                     Quick Links
                   </h3>
                 </div>
@@ -380,9 +380,9 @@ export function SubjectsAndCurriculumScreens({
                       key={item.target}
                       type="button"
                       onClick={() => onNavigate(item.target)}
-                      className="w-full px-4 py-3 flex items-center justify-between hover:bg-[#FFF9FA] text-left"
+                      className="w-full px-4 py-3 flex items-center justify-between hover:bg-[#F5FAFF] text-left"
                     >
-                      <span className="text-[13.5px] font-semibold text-[#1A1A1E]">
+                      <span className="text-[13.5px] font-semibold text-[#202A35]">
                         {item.label}
                       </span>
                       <ChevronRight className="w-4 h-4 text-[#6B7280]" />
@@ -399,7 +399,7 @@ export function SubjectsAndCurriculumScreens({
 
   if (screen === 'course-materials') {
     return (
-      <div className="flex-1 bg-[#FAF9FA] pb-6 lg:pb-8">
+      <div className="flex-1 bg-[#F5F7FA] pb-6 lg:pb-8">
         <PageHeader
           title="Course Materials"
           subtitle={`B.Tech ${profile.branch} (${profile.program})`}
@@ -419,8 +419,8 @@ export function SubjectsAndCurriculumScreens({
                   className="bg-white rounded-2xl p-3.5 border border-black/[0.04] flex items-center justify-between gap-2"
                 >
                   <div className="min-w-0">
-                    <p className="text-[11px] font-bold text-[#C40D1B] tabular-nums">{sub.code}</p>
-                    <p className="font-display text-[13.5px] font-bold text-[#1A1A1E] truncate">
+                    <p className="text-[11px] font-bold text-[#236CA9] tabular-nums">{sub.code}</p>
+                    <p className="font-display text-[13.5px] font-bold text-[#202A35] truncate">
                       {sub.name}
                     </p>
                   </div>
@@ -438,14 +438,14 @@ export function SubjectsAndCurriculumScreens({
 
   if (screen === 'syllabus-view') {
     return (
-      <div className="flex-1 bg-[#FAF9FA] pb-6 lg:pb-8">
+      <div className="flex-1 bg-[#F5F7FA] pb-6 lg:pb-8">
         <PageHeader
           title="Syllabus & Credits"
           subtitle={`Y26 Trimester-02 · ${profile.branch} (${profile.program})`}
           onBack={onBack}
         />
         <div className="px-4 lg:px-0 space-y-3.5">
-          <div className="rounded-2xl bg-[#FDECEF]/70 px-4 py-3 text-[12px] text-[#6E0D14]">
+          <div className="rounded-2xl bg-[#EAF5FF]/70 px-4 py-3 text-[12px] text-[#184F80]">
             Course codes and titles come directly from the official Registration Option Forms. Detailed unit-wise syllabus text and credit weights are <strong>Data Not Available</strong> in the uploaded PDFs.
           </div>
           {subjects.length === 0 ? (
@@ -460,8 +460,8 @@ export function SubjectsAndCurriculumScreens({
                   className="bg-white rounded-2xl p-3.5 border border-black/[0.04] flex items-center justify-between gap-3"
                 >
                   <div className="min-w-0">
-                    <p className="text-[11.5px] font-bold text-[#C40D1B] tabular-nums">{sub.code}</p>
-                    <p className="font-display text-[14px] font-bold text-[#1A1A1E]">{sub.name}</p>
+                    <p className="text-[11.5px] font-bold text-[#236CA9] tabular-nums">{sub.code}</p>
+                    <p className="font-display text-[14px] font-bold text-[#202A35]">{sub.name}</p>
                     <p className="text-[11.5px] text-[#6B7280] mt-0.5">
                       Syllabus Units: Data Not Available · Credits: Data Not Available
                     </p>
@@ -478,7 +478,7 @@ export function SubjectsAndCurriculumScreens({
 
   if (screen === 'reg-option-forms') {
     return (
-      <div className="flex-1 bg-[#FAF9FA] pb-6 lg:pb-8">
+      <div className="flex-1 bg-[#F5F7FA] pb-6 lg:pb-8">
         <PageHeader
           title="Registration Option Forms"
           subtitle={`${kluDb.sections.length} section offerings across 9 uploaded PDFs`}
@@ -493,7 +493,7 @@ export function SubjectsAndCurriculumScreens({
                 onClick={() => setFormProgram(p)}
                 className={`h-8 px-3.5 rounded-full text-[12px] font-semibold ${
                   formProgram === p
-                    ? 'bg-[#C40D1B] text-white'
+                    ? 'bg-[#236CA9] text-white'
                     : 'bg-white text-[#4B5563] border border-black/[0.06]'
                 }`}
               >
@@ -504,7 +504,7 @@ export function SubjectsAndCurriculumScreens({
               aria-label="Filter branch group"
               value={formBranchGroup}
               onChange={(e) => setFormBranchGroup(e.target.value)}
-              className="h-8 px-3 rounded-full bg-white border border-black/[0.06] text-[12px] font-semibold text-[#1A1A1E]"
+              className="h-8 px-3 rounded-full bg-white border border-black/[0.06] text-[12px] font-semibold text-[#202A35]"
             >
               {branchGroups.map((bg) => (
                 <option key={bg} value={bg}>
@@ -522,19 +522,19 @@ export function SubjectsAndCurriculumScreens({
               >
                 <div className="flex items-center justify-between gap-2 pb-2 border-b border-black/[0.05]">
                   <div>
-                    <span className="font-display text-[15px] font-extrabold text-[#C40D1B]">
+                    <span className="font-display text-[15px] font-extrabold text-[#236CA9]">
                       {sec.section}
                     </span>
                     <span className="ml-2 text-[11px] font-semibold text-[#4B5563]">
                       {sec.program} · {sec.studentType}
                     </span>
                   </div>
-                  <span className="text-[11px] font-bold text-[#1A1A1E]">{sec.branchLabel}</span>
+                  <span className="text-[11px] font-bold text-[#202A35]">{sec.branchLabel}</span>
                 </div>
                 <div className="mt-2 space-y-1.5">
                   {sec.courses.map((c) => (
                     <div key={`${sec.id}-${c.courseName}`} className="text-[11.5px]">
-                      <p className="font-semibold text-[#1A1A1E] truncate">
+                      <p className="font-semibold text-[#202A35] truncate">
                         {c.courseCode ? `${c.courseCode} · ` : ''}
                         {c.shortName}
                       </p>
@@ -562,7 +562,7 @@ export function SubjectsAndCurriculumScreens({
     );
 
     return (
-      <div className="flex-1 bg-[#FAF9FA] pb-6 lg:pb-8">
+      <div className="flex-1 bg-[#F5F7FA] pb-6 lg:pb-8">
         <PageHeader
           title="Foreign Language Proficiency"
           subtitle={`${filtered.length} section language allocations from PDFs`}
@@ -577,7 +577,7 @@ export function SubjectsAndCurriculumScreens({
                 onClick={() => setLangFilter(l)}
                 className={`h-8 px-3.5 rounded-full text-[12px] font-semibold ${
                   langFilter === l
-                    ? 'bg-[#C40D1B] text-white'
+                    ? 'bg-[#236CA9] text-white'
                     : 'bg-white text-[#4B5563] border border-black/[0.06]'
                 }`}
               >
@@ -592,14 +592,14 @@ export function SubjectsAndCurriculumScreens({
                 key={`${item.section}-${item.branchLabel}-${idx}`}
                 className="bg-white rounded-2xl p-3.5 border border-black/[0.04] flex items-center gap-3"
               >
-                <div className="w-10 h-10 rounded-xl bg-[#FDECEF] text-[#C40D1B] flex items-center justify-center shrink-0">
+                <div className="w-10 h-10 rounded-xl bg-[#EAF5FF] text-[#236CA9] flex items-center justify-center shrink-0">
                   <Globe className="w-5 h-5" />
                 </div>
                 <div className="min-w-0">
-                  <p className="font-display text-[13.5px] font-bold text-[#1A1A1E] truncate">
+                  <p className="font-display text-[13.5px] font-bold text-[#202A35] truncate">
                     {item.facultyName} {item.empId ? `(${item.empId})` : ''}
                   </p>
-                  <p className="text-[12px] font-semibold text-[#C40D1B]">{item.language}</p>
+                  <p className="text-[12px] font-semibold text-[#236CA9]">{item.language}</p>
                   <p className="text-[11px] text-[#6B7280] truncate">
                     {item.section} · {item.branchLabel} · {item.studentType}
                   </p>
@@ -614,7 +614,7 @@ export function SubjectsAndCurriculumScreens({
 
   if (screen === 'branch-curriculum') {
     return (
-      <div className="flex-1 bg-[#FAF9FA] pb-6 lg:pb-8">
+      <div className="flex-1 bg-[#F5F7FA] pb-6 lg:pb-8">
         <PageHeader
           title="Branch & Program Overview"
           subtitle={`${kluDb.students.length.toLocaleString()} Y26 Trimester-02 students`}
@@ -627,12 +627,12 @@ export function SubjectsAndCurriculumScreens({
                 key={`${st.program}-${st.branch}`}
                 className={`bg-white rounded-2xl p-3.5 border ${
                   st.program === profile.program && st.branch === profile.branch
-                    ? 'border-[#C40D1B] bg-[#FFF9FA]'
+                    ? 'border-[#236CA9] bg-[#F5FAFF]'
                     : 'border-black/[0.04]'
                 }`}
               >
-                <p className="text-[11px] font-bold text-[#C40D1B]">{st.program}</p>
-                <p className="font-display text-[15px] font-bold text-[#1A1A1E] mt-0.5">
+                <p className="text-[11px] font-bold text-[#236CA9]">{st.program}</p>
+                <p className="font-display text-[15px] font-bold text-[#202A35] mt-0.5">
                   B.Tech {st.branch}
                 </p>
                 <p className="text-[12.5px] text-[#4B5563] tabular-nums mt-1">
@@ -643,7 +643,7 @@ export function SubjectsAndCurriculumScreens({
           </div>
 
           <div className="bg-white rounded-3xl p-4 border border-black/[0.04] space-y-2 text-[12.5px] text-[#4B5563]">
-            <h3 className="font-display text-[15px] font-bold text-[#C40D1B]">
+            <h3 className="font-display text-[15px] font-bold text-[#236CA9]">
               Trimester-02 Course Structure Summary
             </h3>
             <p>
@@ -669,7 +669,7 @@ export function SubjectsAndCurriculumScreens({
   const totalHeld = subjects.reduce((a, s) => a + s.presentCount + s.absentCount, 0);
 
   return (
-    <div className="flex-1 bg-[#FAF9FA] pb-6 lg:pb-8">
+    <div className="flex-1 bg-[#F5F7FA] pb-6 lg:pb-8">
       <PageHeader
         title="Subjects"
         subtitle={`B.Tech ${profile.branch} (${profile.program})`}
@@ -678,7 +678,7 @@ export function SubjectsAndCurriculumScreens({
           <button
             type="button"
             onClick={() => onNavigate('reg-option-forms')}
-            className="px-3 py-1.5 rounded-full bg-[#FDECEF] text-[#C40D1B] text-[12px] font-bold"
+            className="px-3 py-1.5 rounded-full bg-[#EAF5FF] text-[#236CA9] text-[12px] font-bold"
           >
             All Forms
           </button>
@@ -687,13 +687,13 @@ export function SubjectsAndCurriculumScreens({
 
       <div className="px-4 lg:px-0 space-y-3.5">
         {/* Soft-pink Top Banner Card matching image_3510ff14.png */}
-        <div className="rounded-[22px] bg-[#FFF2F4] border border-[#FDE4E7] p-3.5 flex items-center justify-between gap-3">
+        <div className="rounded-[22px] bg-[#EAF5FF] border border-[#D7ECFF] p-3.5 flex items-center justify-between gap-3">
           <div className="flex items-center gap-3 min-w-0">
-            <div className="w-11 h-11 rounded-full bg-[#C40D1B] text-white flex items-center justify-center shrink-0 shadow-xs">
+            <div className="w-11 h-11 rounded-full bg-[#236CA9] text-white flex items-center justify-center shrink-0 shadow-xs">
               <BookOpen className="w-5 h-5" />
             </div>
             <div className="min-w-0">
-              <h2 className="font-display text-[17px] font-extrabold text-[#C40D1B] leading-tight">
+              <h2 className="font-display text-[17px] font-extrabold text-[#236CA9] leading-tight">
                 My Subjects ({subjects.length})
               </h2>
               <p className="text-[12px] text-[#4B5563] font-medium truncate">
@@ -707,19 +707,19 @@ export function SubjectsAndCurriculumScreens({
             type="button"
             aria-label="Branch & Program Details"
             onClick={() => onNavigate('branch-curriculum')}
-            className="w-8 h-8 rounded-full border border-[#C40D1B]/30 text-[#C40D1B] flex items-center justify-center shrink-0 hover:bg-white"
+            className="w-8 h-8 rounded-full border border-[#236CA9]/30 text-[#236CA9] flex items-center justify-center shrink-0 hover:bg-white"
           >
             <Info className="w-4 h-4" />
           </button>
         </div>
 
         {!profile.section && (
-          <div className="rounded-2xl bg-white border border-[#C40D1B]/20 px-4 py-3 flex items-center justify-between gap-2 text-[12px] text-[#6E0D14]">
+          <div className="rounded-2xl bg-white border border-[#236CA9]/20 px-4 py-3 flex items-center justify-between gap-2 text-[12px] text-[#184F80]">
             <span>Pick your section to populate assigned faculty names.</span>
             <button
               type="button"
               onClick={() => onNavigate('section-picker')}
-              className="px-3 py-1 rounded-full bg-[#C40D1B] text-white font-semibold shrink-0"
+              className="px-3 py-1 rounded-full bg-[#236CA9] text-white font-semibold shrink-0"
             >
               Pick Section
             </button>
@@ -743,13 +743,13 @@ export function SubjectsAndCurriculumScreens({
                     onSelectSubject(subject);
                     onNavigate('subject-detail');
                   }}
-                  className="w-full text-left bg-white rounded-[20px] p-3.5 shadow-[0_4px_14px_rgba(0,0,0,0.04)] border border-black/[0.03] flex items-center gap-3.5 hover:bg-[#FFF9FA] active:scale-[0.99] transition-all"
+                  className="w-full text-left bg-white rounded-[20px] p-3.5 shadow-[0_4px_14px_rgba(0,0,0,0.04)] border border-black/[0.03] flex items-center gap-3.5 hover:bg-[#F5FAFF] active:scale-[0.99] transition-all"
                 >
-                  <div className="w-11 h-11 rounded-2xl bg-[#FDECEF] text-[#E51926] flex items-center justify-center shrink-0">
+                  <div className="w-11 h-11 rounded-2xl bg-[#EAF5FF] text-[#4A9DE3] flex items-center justify-center shrink-0">
                     <BookOpen className="w-5 h-5" strokeWidth={2.1} />
                   </div>
                   <div className="flex-1 min-w-0">
-                    <p className="font-display text-[14.5px] font-extrabold text-[#1A1A1E] truncate">
+                    <p className="font-display text-[14.5px] font-extrabold text-[#202A35] truncate">
                       {subject.name}
                     </p>
                     <p className="text-[11.5px] font-semibold text-[#6B7280] tabular-nums truncate mt-0.5">
@@ -767,7 +767,7 @@ export function SubjectsAndCurriculumScreens({
                   >
                     {pct !== null ? `${pct}%` : 'Data N/A'}
                   </span>
-                  <ChevronRight className="w-4 h-4 text-[#C40D1B] shrink-0" />
+                  <ChevronRight className="w-4 h-4 text-[#236CA9] shrink-0" />
                 </button>
               );
             })}
@@ -775,10 +775,10 @@ export function SubjectsAndCurriculumScreens({
         )}
 
         {/* Bottom 3-Column Summary Card matching image_3510ff14.png */}
-        <div className="rounded-[22px] bg-[#FFF4F6] border border-[#FDE4E7] p-4 grid grid-cols-3 gap-2 items-center divide-x divide-[#C40D1B]/10 text-center">
+        <div className="rounded-[22px] bg-[#EAF5FF] border border-[#D7ECFF] p-4 grid grid-cols-3 gap-2 items-center divide-x divide-[#236CA9]/10 text-center">
           <div className="px-1">
-            <Layers className="w-5 h-5 text-[#E51926] mx-auto" />
-            <p className="font-display text-[19px] font-extrabold text-[#1A1A1E] tabular-nums mt-1">
+            <Layers className="w-5 h-5 text-[#4A9DE3] mx-auto" />
+            <p className="font-display text-[19px] font-extrabold text-[#202A35] tabular-nums mt-1">
               {subjects.length}
             </p>
             <p className="text-[11px] text-[#4B5563]">Total Subjects</p>
@@ -789,13 +789,13 @@ export function SubjectsAndCurriculumScreens({
               hasData={overallPct !== null}
               size={64}
               strokeWidth={6}
-              textClassName="text-[14px] text-[#1A1A1E]"
+              textClassName="text-[14px] text-[#202A35]"
             />
             <p className="text-[11px] text-[#4B5563] mt-1">Avg. Attendance</p>
           </div>
           <div className="px-1">
-            <Calendar className="w-5 h-5 text-[#E51926] mx-auto" />
-            <p className="font-display text-[19px] font-extrabold text-[#1A1A1E] tabular-nums mt-1">
+            <Calendar className="w-5 h-5 text-[#4A9DE3] mx-auto" />
+            <p className="font-display text-[19px] font-extrabold text-[#202A35] tabular-nums mt-1">
               {totalHeld > 0 ? totalHeld : 'N/A'}
             </p>
             <p className="text-[11px] text-[#4B5563]">Logged Classes</p>
@@ -806,21 +806,21 @@ export function SubjectsAndCurriculumScreens({
           <button
             type="button"
             onClick={() => onNavigate('foreign-languages')}
-            className="h-10 rounded-xl bg-white border border-black/[0.06] text-[11.5px] font-semibold text-[#1A1A1E] hover:text-[#C40D1B]"
+            className="h-10 rounded-xl bg-white border border-black/[0.06] text-[11.5px] font-semibold text-[#202A35] hover:text-[#236CA9]"
           >
             Foreign Languages
           </button>
           <button
             type="button"
             onClick={() => onNavigate('syllabus-view')}
-            className="h-10 rounded-xl bg-white border border-black/[0.06] text-[11.5px] font-semibold text-[#1A1A1E] hover:text-[#C40D1B]"
+            className="h-10 rounded-xl bg-white border border-black/[0.06] text-[11.5px] font-semibold text-[#202A35] hover:text-[#236CA9]"
           >
             Syllabus Info
           </button>
           <button
             type="button"
             onClick={() => onNavigate('faculty-directory')}
-            className="h-10 rounded-xl bg-white border border-black/[0.06] text-[11.5px] font-semibold text-[#1A1A1E] hover:text-[#C40D1B]"
+            className="h-10 rounded-xl bg-white border border-black/[0.06] text-[11.5px] font-semibold text-[#202A35] hover:text-[#236CA9]"
           >
             Faculty List
           </button>

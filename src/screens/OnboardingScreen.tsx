@@ -49,7 +49,7 @@ export function OnboardingScreen({ onComplete }: OnboardingScreenProps) {
   return (
     <div className="min-h-dvh w-full bg-white flex flex-col lg:grid lg:grid-cols-2 relative overflow-hidden">
       {/* Left Desktop Showcase */}
-      <div className="hidden lg:flex flex-col justify-between bg-[#FFF6F7] p-12 border-r border-black/[0.05] relative overflow-hidden">
+      <div className="hidden lg:flex flex-col justify-between bg-[#F2F8FF] p-12 border-r border-black/[0.05] relative overflow-hidden">
         <div className="relative z-10 flex items-center gap-3">
           <KluLogo className="w-10 h-10" />
           <KluWordmark size="md" />
@@ -73,7 +73,7 @@ export function OnboardingScreen({ onComplete }: OnboardingScreenProps) {
             <button
               type="button"
               onClick={onComplete}
-              className="min-h-[44px] px-3 text-[15px] font-bold text-[#C40D1B] hover:opacity-80 active:scale-[0.97] transition-all"
+              className="min-h-[44px] px-3 text-[15px] font-bold text-[#236CA9] hover:opacity-80 active:scale-[0.97] transition-all"
             >
               Skip
             </button>
@@ -86,9 +86,9 @@ export function OnboardingScreen({ onComplete }: OnboardingScreenProps) {
             <CampusIllustration />
           </div>
 
-          <h1 className="font-display text-[29px] lg:text-[36px] font-extrabold text-[#1A1A1E] leading-[1.15] text-balance">
+          <h1 className="font-display text-[29px] lg:text-[36px] font-extrabold text-[#202A35] leading-[1.15] text-balance">
             {current.lead}
-            <span className="block text-[#C40D1B] mt-0.5">{current.accent}</span>
+            <span className="block text-[#236CA9] mt-0.5">{current.accent}</span>
           </h1>
           <SimplifiedUnderlineSwash className="w-36 h-4 mt-1" />
 
@@ -106,7 +106,7 @@ export function OnboardingScreen({ onComplete }: OnboardingScreenProps) {
                 aria-label={`Slide ${idx + 1}`}
                 onClick={() => setStep(idx)}
                 className={`h-2.5 rounded-full transition-all duration-200 ${
-                  idx === step ? 'w-6 bg-[#C40D1B]' : 'w-2.5 bg-[#D8D4DA]'
+                  idx === step ? 'w-6 bg-[#236CA9]' : 'w-2.5 bg-[#D8D4DA]'
                 }`}
               />
             ))}
@@ -116,7 +116,7 @@ export function OnboardingScreen({ onComplete }: OnboardingScreenProps) {
           <button
             type="button"
             onClick={handleNext}
-            className="mt-7 w-full h-12 rounded-full bg-[#C40D1B] hover:bg-[#AD0B17] text-white font-display font-bold text-[15.5px] flex items-center justify-center gap-2 shadow-[0_8px_20px_rgba(196,13,27,0.28)] active:scale-[0.98] transition-all"
+            className="mt-7 w-full h-12 rounded-full bg-[#236CA9] hover:bg-[#1B5587] text-white font-display font-bold text-[15.5px] flex items-center justify-center gap-2 shadow-[0_8px_20px_rgba(35,108,169,0.28)] active:scale-[0.98] transition-all"
           >
             <span>{step === SLIDES.length - 1 ? 'Get Started' : 'Next'}</span>
             <ArrowRight className="w-4.5 h-4.5" />
